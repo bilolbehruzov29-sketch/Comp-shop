@@ -1,0 +1,22 @@
+{% extends "cabinet/base.html" %}{% load i18n store %}
+{% block title %}{% translate "Delivery addresses" %}{% endblock %}
+{% block cabinet %}
+<div class="d-flex justify-content-between align-items-center mb-3"><h1 class="h3 mb-0">{% translate "Delivery addresses" %}</h1><a class="btn btn-accent btn-sm" href="{% url 'accounts:address_add' %}"><i class="bi bi-plus-lg"></i> {% translate "Add address" %}</a></div>
+<div class="row g-3 row-cols-1 row-cols-md-2">
+{% for a in addresses %}
+  <div class="col"><div class="surface p-4 h-100 d-flex flex-column">
+    <div class="d-flex justify-content-between align-items-center mb-2"><b>{{ a.label|default:_("Address") }}</b>{% if a.is_default %}<span class="badge-soft badge-new">{% translate "Default" %}</span>{% endif %}</div>
+    <div class="text-2">{{ a.one_line }}</div>
+    {% if a.landmark %}<div class="small text-muted-2">{% translate "Landmark" %}: {{ a.landmark }}</div>{% endif %}
+    <div class="small text-muted-2 mt-1">{{ a.recipient }} · {{ a.phone|phone }}</div>
+    <div class="d-flex gap-2 mt-auto pt-3">
+      <a class="btn btn-ghost btn-sm" href="{% url 'accounts:address_edit' a.pk %}">{% translate "Edit" %}</a>
+      {% if not a.is_default %}<form method="post" action="{% url 'accounts:address_default' a.pk %}">{% csrf_token %}<button class="btn btn-soft btn-sm" type="submit">{% translate "Make default" %}</button></form>{% endif %}
+      <form method="post" action="{% url 'accounts:address_delete' a.pk %}" data-confirm="{% translate 'Delete this address?' %}" class="ms-auto">{% csrf_token %}<button class="btn btn-icon sm btn-soft" type="submit" aria-label="{% translate 'Delete' %}"><i class="bi bi-trash3"></i></button></form>
+    </div>
+  </div></div>
+{% empty %}
+  <div class="col-12"><div class="surface empty-state"><div class="ico"><i class="bi bi-geo-alt"></i></div><h2 class="h5">{% translate "No saved addresses" %}</h2><p class="text-muted-2">{% translate "Save an address to check out faster." %}</p><a class="btn btn-accent" href="{% url 'accounts:address_add' %}">{% translate "Add address" %}</a></div></div>
+{% endfor %}
+</div>
+{% endblock %}

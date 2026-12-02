@@ -1,0 +1,10 @@
+{% extends "dashboard/base.html" %}{% load i18n %}
+{% block title %}{% translate "Category" %}{% endblock %}
+{% block dash %}
+<a class="small" href="{% url 'dashboard:categories' %}"><i class="bi bi-arrow-left"></i> {% translate "Categories" %}</a>
+<h1 class="h3 my-2">{% if category %}{{ category.name }}{% else %}{% translate "New category" %}{% endif %}</h1>
+<form class="surface p-4" method="post" novalidate>{% csrf_token %}
+  <div class="row">{% for f in form %}<div class="col-md-{% if 'description' in f.name %}12{% else %}4{% endif %}">{% include "forms/field.html" with field=f %}</div>{% endfor %}</div>
+  <button class="btn btn-accent" type="submit">{% translate "Save" %}</button>
+</form>
+{% endblock %}

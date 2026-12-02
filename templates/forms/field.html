@@ -1,0 +1,28 @@
+{% load store %}{% with wt=field|widget_type %}
+{% if wt == "checkboxinput" %}
+<div class="form-check mb-3">
+  {{ field|bs }}
+  <label class="form-check-label" for="{{ field.id_for_label }}">{{ field.label }}</label>
+  {% for e in field.errors %}<div class="invalid-feedback d-block">{{ e }}</div>{% endfor %}
+</div>
+{% elif wt == "radioselect" %}
+<fieldset class="mb-3">
+  <legend class="form-label">{{ field.label }}</legend>
+  <div class="choice-grid">
+  {% for radio in field %}
+    <label class="choice-card" for="{{ radio.id_for_label }}">
+      {{ radio.tag }}<span>{{ radio.choice_label }}</span>
+    </label>
+  {% endfor %}
+  </div>
+  {% for e in field.errors %}<div class="invalid-feedback d-block">{{ e }}</div>{% endfor %}
+</fieldset>
+{% elif wt == "hiddeninput" %}{{ field }}
+{% else %}
+<div class="mb-3">
+  <label class="form-label" for="{{ field.id_for_label }}">{{ field.label }}{% if field.field.required %} <span class="text-accent">*</span>{% endif %}</label>
+  {{ field|bs }}
+  {% if field.help_text %}<div class="form-text">{{ field.help_text|safe }}</div>{% endif %}
+  {% for e in field.errors %}<div class="invalid-feedback d-block">{{ e }}</div>{% endfor %}
+</div>
+{% endif %}{% endwith %}

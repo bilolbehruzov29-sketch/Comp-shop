@@ -1,0 +1,3620 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 13:23+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: tg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: apps/accounts/admin.py:21
+msgid "Personal info"
+msgstr "Маълумоти шахсӣ"
+
+#: apps/accounts/admin.py:22
+msgid "Permissions"
+msgstr "Ҳуқуқҳои дастрасӣ"
+
+#: apps/accounts/admin.py:23
+msgid "Important dates"
+msgstr "Санаҳои муҳим"
+
+#: apps/accounts/forms.py:28 apps/orders/forms.py:11
+msgid "First name"
+msgstr "Ном"
+
+#: apps/accounts/forms.py:30 apps/orders/forms.py:13
+msgid "Last name"
+msgstr "Насаб"
+
+#: apps/accounts/forms.py:32
+msgid "Phone (optional)"
+msgstr "Телефон (ихтиёрӣ)"
+
+#: apps/accounts/forms.py:65 templates/cabinet/profile.html:25
+msgid "Phone number"
+msgstr "Рақами телефон"
+
+#: apps/accounts/forms.py:69 templates/cabinet/phone.html:22
+msgid "Code from SMS"
+msgstr "Рамз аз SMS"
+
+#: apps/accounts/forms.py:74 apps/orders/forms.py:15
+#: templates/core/contacts.html:7 templates/dashboard/users.html:12
+msgid "Phone"
+msgstr "Телефон"
+
+#: apps/accounts/forms.py:79 apps/orders/forms.py:23
+msgid "e.g. near the Sadbarg shopping center"
+msgstr "масалан, назди маркази савдои «Садбарг»"
+
+#: apps/accounts/models.py:37
+msgid "email address"
+msgstr "суроғаи почтаи электронӣ"
+
+#: apps/accounts/models.py:38 apps/accounts/models.py:102
+#: apps/orders/models.py:52
+msgid "phone"
+msgstr "телефон"
+
+#: apps/accounts/models.py:39
+msgid "phone verified"
+msgstr "телефон тасдиқ шудааст"
+
+#: apps/accounts/models.py:47
+msgid "user"
+msgstr "корбар"
+
+#: apps/accounts/models.py:48
+msgid "users"
+msgstr "корбарон"
+
+#: apps/accounts/models.py:61
+msgid "Sand"
+msgstr "Регӣ"
+
+#: apps/accounts/models.py:62
+msgid "Blue"
+msgstr "Кабуд"
+
+#: apps/accounts/models.py:63
+msgid "Pink"
+msgstr "Гулобӣ"
+
+#: apps/accounts/models.py:64
+msgid "Red"
+msgstr "Сурх"
+
+#: apps/accounts/models.py:65
+msgid "Purple"
+msgstr "Бунафш"
+
+#: apps/accounts/models.py:66
+#| msgid "Change"
+msgid "Orange"
+msgstr "Норинҷӣ"
+
+#: apps/accounts/models.py:67
+#| msgid "Screen"
+msgid "Green"
+msgstr "Сабз"
+
+#: apps/accounts/models.py:68
+msgid "Turquoise"
+msgstr "Фирӯзаӣ"
+
+#: apps/accounts/models.py:69
+msgid "Monochrome"
+msgstr "Якранга"
+
+#: apps/accounts/models.py:77
+msgid "Dark"
+msgstr "Торик"
+
+#: apps/accounts/models.py:78
+msgid "Light"
+msgstr "Равшан"
+
+#: apps/accounts/models.py:81
+msgid "language"
+msgstr "забон"
+
+#: apps/accounts/models.py:82
+msgid "theme"
+msgstr "мавзӯъ"
+
+#: apps/accounts/models.py:83
+msgid "colour scheme"
+msgstr "нақшаи ранг"
+
+#: apps/accounts/models.py:84
+msgid "date of birth"
+msgstr "санаи таваллуд"
+
+#: apps/accounts/models.py:85
+msgid "email notifications"
+msgstr "огоҳиномаҳо тавассути email"
+
+#: apps/accounts/models.py:86
+msgid "SMS notifications"
+msgstr "огоҳиномаҳои SMS"
+
+#: apps/accounts/models.py:89
+msgid "user profile"
+msgstr "профили корбар"
+
+#: apps/accounts/models.py:90
+msgid "user profiles"
+msgstr "профилҳои корбарон"
+
+#: apps/accounts/models.py:100
+msgid "label"
+msgstr "номгузорӣ"
+
+#: apps/accounts/models.py:100
+msgid "e.g. Home, Office"
+msgstr "масалан, Хона, Офис"
+
+#: apps/accounts/models.py:101 apps/payments/models.py:31
+msgid "recipient"
+msgstr "гиранда"
+
+#: apps/accounts/models.py:103 apps/core/models.py:39 apps/orders/models.py:54
+msgid "city"
+msgstr "шаҳр"
+
+#: apps/accounts/models.py:104 apps/orders/models.py:55
+msgid "district / microdistrict"
+msgstr "ноҳия / микроноҳия"
+
+#: apps/accounts/models.py:105 apps/orders/models.py:56
+msgid "street, house"
+msgstr "кӯча, хона"
+
+#: apps/accounts/models.py:106 apps/orders/models.py:57
+msgid "apartment / office"
+msgstr "ҳуҷра / офис"
+
+#: apps/accounts/models.py:107 apps/orders/models.py:58
+msgid "landmark"
+msgstr "нишона"
+
+#: apps/accounts/models.py:108
+msgid "default address"
+msgstr "суроғаи асосӣ"
+
+#: apps/accounts/models.py:112
+msgid "address"
+msgstr "суроға"
+
+#: apps/accounts/models.py:113
+msgid "addresses"
+msgstr "суроғаҳо"
+
+#: apps/accounts/models.py:146
+msgid "phone verification"
+msgstr "тасдиқи телефон"
+
+#: apps/accounts/models.py:147
+msgid "phone verifications"
+msgstr "тасдиқҳои телефон"
+
+#: apps/accounts/phone.py:55
+msgid ""
+"SMS service is not connected yet. Please try again later or contact support."
+msgstr ""
+"Хидмати SMS ҳанӯз пайваст нашудааст. Баъдтар кӯшиш кунед ё ба дастгирӣ "
+"муроҷиат намоед."
+
+#: apps/accounts/phone.py:61
+#, python-format
+msgid "Please wait %(sec)s seconds before requesting a new code."
+msgstr "Пеш аз дархости рамзи нав %(sec)s сония интизор шавед."
+
+#: apps/accounts/phone.py:69
+msgid "Too many code requests. Please try again in an hour."
+msgstr "Дархостҳои рамз аз ҳад зиёд. Пас аз як соат кӯшиш кунед."
+
+#: apps/accounts/phone.py:82
+#, python-format
+msgid "%(store)s verification code: %(code)s. Do not share it with anyone."
+msgstr "Рамзи тасдиқи %(store)s: %(code)s. Онро ба касе нагӯед."
+
+#: apps/accounts/phone.py:91
+#, python-format
+msgid "Could not send SMS: %(err)s"
+msgstr "SMS фиристода нашуд: %(err)s"
+
+#: apps/accounts/phone.py:105
+msgid "No active code. Request a new code."
+msgstr "Рамзи фаъол нест. Рамзи нав дархост кунед."
+
+#: apps/accounts/phone.py:109
+msgid "The code has expired. Request a new code."
+msgstr "Мӯҳлати рамз гузашт. Рамзи нав дархост кунед."
+
+#: apps/accounts/phone.py:113 apps/accounts/phone.py:129
+msgid "Too many wrong attempts. Request a new code."
+msgstr "Кӯшишҳои нодуруст аз ҳад зиёд. Рамзи нав дархост кунед."
+
+#: apps/accounts/phone.py:131
+#, python-format
+msgid "Wrong code. Attempts left: %(n)s."
+msgstr "Рамз нодуруст аст. Кӯшишҳои боқимонда: %(n)s."
+
+#: apps/accounts/views.py:35
+msgid "Your data has been saved."
+msgstr "Маълумоти шумо нигоҳ дошта шуд."
+
+#: apps/accounts/views.py:70
+msgid ""
+"Development mode: SMS provider is not connected, no SMS was sent. The code "
+"was written to the server log."
+msgstr ""
+"Реҷаи таҳия: провайдери SMS пайваст нест, SMS фиристода нашуд. Рамз дар "
+"журнали сервер навишта шуд."
+
+#: apps/accounts/views.py:73
+#, python-format
+msgid "We have sent a 6-digit code to %(phone)s."
+msgstr "Мо рамзи 6-рақама ба %(phone)s фиристодем."
+
+#: apps/accounts/views.py:85
+msgid "Phone number confirmed."
+msgstr "Рақами телефон тасдиқ шуд."
+
+#: apps/accounts/views.py:108
+msgid "Address saved."
+msgstr "Суроға нигоҳ дошта шуд."
+
+#: apps/accounts/views.py:129
+msgid "Address deleted."
+msgstr "Суроға нест карда шуд."
+
+#: apps/accounts/views.py:149
+msgid "Settings saved."
+msgstr "Танзимот нигоҳ дошта шуд."
+
+#: apps/builder/compatibility.py:127
+#, python-format
+msgid "Processor socket %(cpu)s does not match motherboard socket %(mb)s."
+msgstr "Сокети протсессор %(cpu)s ба сокети платаи асосӣ %(mb)s мувофиқ нест."
+
+#: apps/builder/compatibility.py:132
+#, python-format
+msgid "Memory type %(ram)s is not supported by the motherboard (%(mb)s)."
+msgstr ""
+"Навъи хотираи %(ram)s аз ҷониби платаи асосӣ (%(mb)s) дастгирӣ намешавад."
+
+#: apps/builder/compatibility.py:140
+#, python-format
+msgid "Too many memory modules: %(n)s, the motherboard has %(s)s slots."
+msgstr "Модулҳои хотира аз ҳад зиёд: %(n)s, дар плата %(s)s ковок ҳаст."
+
+#: apps/builder/compatibility.py:146
+#, python-format
+msgid "Total memory %(t)s GB exceeds the motherboard maximum of %(m)s GB."
+msgstr "Ҳаҷми умумии хотира %(t)s GB аз ҳадди аксари плата %(m)s GB зиёд аст."
+
+#: apps/builder/compatibility.py:154
+#, python-format
+msgid "The %(ff)s motherboard does not fit in this case (supports: %(list)s)."
+msgstr "Платаи %(ff)s ба ин корпус намеғунҷад (дастгирӣ: %(list)s)."
+
+#: apps/builder/compatibility.py:161
+#, python-format
+msgid ""
+"The graphics card (%(l)s mm) is longer than the case allows (%(m)s mm)."
+msgstr "Видеокарта (%(l)s мм) аз иҷозати корпус (%(m)s мм) дарозтар аст."
+
+#: apps/builder/compatibility.py:166
+msgid "The motherboard has no M.2 slot for an NVMe SSD."
+msgstr "Дар платаи асосӣ ковоки M.2 барои NVMe SSD нест."
+
+#: apps/builder/compatibility.py:172
+#, python-format
+msgid "The cooler does not support socket %(s)s."
+msgstr "Кулер сокети %(s)s-ро дастгирӣ намекунад."
+
+#: apps/builder/compatibility.py:176
+#, python-format
+msgid ""
+"The cooler is rated for %(r)s W, the processor can dissipate up to %(t)s W —"
+" expect throttling."
+msgstr ""
+"Кулер барои %(r)s Вт ҳисоб шудааст, протсессор то %(t)s Вт гармӣ медиҳад — "
+"паст шудани басомад имкон дорад."
+
+#: apps/builder/compatibility.py:184
+#, python-format
+msgid "The cooler (%(h)s mm) is taller than the case allows (%(m)s mm)."
+msgstr "Кулер (%(h)s мм) аз иҷозати корпус (%(m)s мм) баландтар аст."
+
+#: apps/builder/compatibility.py:191
+#, python-format
+msgid "The case does not support a %(r)s mm radiator."
+msgstr "Корпус радиатори %(r)s мм-ро дастгирӣ намекунад."
+
+#: apps/builder/compatibility.py:212
+#, python-format
+msgid ""
+"The power supply (%(w)s W) is weaker than the estimated consumption (%(p)s "
+"W)."
+msgstr "Блоки барқ (%(w)s Вт) аз истеъмоли ҳисобшуда (%(p)s Вт) заифтар аст."
+
+#: apps/builder/compatibility.py:216
+#, python-format
+msgid ""
+"The power supply (%(w)s W) has little headroom. Recommended: %(r)s W or "
+"more."
+msgstr "Захираи блоки барқ (%(w)s Вт) кам аст. Тавсия: %(r)s Вт ва зиёдтар."
+
+#: apps/builder/compatibility.py:221
+msgid "This processor has no integrated graphics — add a graphics card."
+msgstr "Ин протсессор графикаи дарунсохт надорад — видеокарта илова кунед."
+
+#: apps/builder/compatibility.py:224
+msgid "This processor is sold without a cooler — choose a cooling system."
+msgstr ""
+"Ин протсессор бе кулер фурӯхта мешавад — системаи хунуккуниро интихоб кунед."
+
+#: apps/builder/compatibility.py:228
+#, python-format
+msgid "Choose a component: %(slot)s."
+msgstr "Ҷузъро интихоб кунед: %(slot)s."
+
+#: apps/builder/compatibility.py:235
+#, python-format
+msgid "%(name)s is out of stock."
+msgstr "%(name)s дар анбор нест."
+
+#: apps/builder/models.py:12 apps/catalog/models.py:19
+msgid "Processor"
+msgstr "Протсессор"
+
+#: apps/builder/models.py:13 apps/catalog/models.py:20
+msgid "Graphics card"
+msgstr "Видеокарта"
+
+#: apps/builder/models.py:14 apps/catalog/models.py:21
+msgid "Motherboard"
+msgstr "Платаи асосӣ"
+
+#: apps/builder/models.py:15 apps/catalog/models.py:22
+msgid "Memory"
+msgstr "Хотираи оперативӣ"
+
+#: apps/builder/models.py:16 apps/catalog/models.py:23
+msgid "SSD"
+msgstr "SSD"
+
+#: apps/builder/models.py:17 apps/catalog/models.py:25
+msgid "Power supply"
+msgstr "Блоки барқ"
+
+#: apps/builder/models.py:18 apps/catalog/models.py:26
+msgid "Case"
+msgstr "Корпус"
+
+#: apps/builder/models.py:19 apps/catalog/models.py:27
+msgid "Cooling"
+msgstr "Хунуккунӣ"
+
+#: apps/builder/models.py:27
+msgid "Saved"
+msgstr "Нигоҳ дошта шуд"
+
+#: apps/builder/models.py:28
+msgid "In cart"
+msgstr "Дар сабад"
+
+#: apps/builder/models.py:29
+msgid "Ordered"
+msgstr "Фармоиш дода шуд"
+
+#: apps/builder/models.py:35 apps/catalog/models.py:77
+#: apps/catalog/models.py:104
+msgid "name"
+msgstr "ном"
+
+#: apps/builder/models.py:36 apps/orders/models.py:44
+#: apps/orders/models.py:154 apps/payments/models.py:56
+#: apps/payments/models.py:84
+msgid "status"
+msgstr "ҳолат"
+
+#: apps/builder/models.py:37
+msgid "estimated power, W"
+msgstr "тавоноии ҳисобшуда, Вт"
+
+#: apps/builder/models.py:41 apps/orders/models.py:136
+#: templates/cart/cart.html:15 templates/orders/_items.html:11
+msgid "PC build"
+msgstr "Ҷамъоварии компютер"
+
+#: apps/builder/models.py:42 templates/cabinet/profile.html:8
+msgid "PC builds"
+msgstr "Ҷамъовариҳои компютер"
+
+#: apps/builder/models.py:78
+msgid "slot"
+msgstr "ковок"
+
+#: apps/builder/models.py:80 apps/cart/models.py:48 apps/orders/models.py:134
+msgid "quantity"
+msgstr "миқдор"
+
+#: apps/builder/models.py:81
+msgid "price at the moment of saving"
+msgstr "нарх дар лаҳзаи нигоҳдорӣ"
+
+#: apps/builder/models.py:86
+msgid "build component"
+msgstr "ҷузъи ҷамъоварӣ"
+
+#: apps/builder/models.py:87
+msgid "build components"
+msgstr "ҷузъҳои ҷамъоварӣ"
+
+#: apps/builder/views.py:89 templates/builder/builder.html:28
+msgid "Not selected"
+msgstr "Интихоб нашудааст"
+
+#: apps/builder/views.py:89 templates/cabinet/builds.html:8
+msgid "W"
+msgstr "Вт"
+
+#: apps/builder/views.py:89
+msgid "of"
+msgstr "аз"
+
+#: apps/builder/views.py:89
+msgid "Choose a power supply"
+msgstr "Блоки барқро интихоб кунед"
+
+#: apps/builder/views.py:90
+msgid "Choose components — compatibility is checked automatically."
+msgstr "Ҷузъҳоро интихоб кунед — мутобиқат худкор санҷида мешавад."
+
+#: apps/builder/views.py:91
+msgid "All selected components are compatible."
+msgstr "Ҳамаи ҷузъҳои интихобшуда мутобиқанд."
+
+#: apps/builder/views.py:92
+msgid "Fix compatibility errors to continue."
+msgstr "Барои идома хатоҳои мутобиқатро ислоҳ кунед."
+
+#: apps/builder/views.py:93
+msgid ""
+"Choose the required components: CPU, motherboard, memory, SSD, PSU, case."
+msgstr ""
+"Ҷузъҳои ҳатмиро интихоб кунед: протсессор, плата, хотира, SSD, блоки барқ, "
+"корпус."
+
+#: apps/builder/views.py:94 templates/catalog/_results.html:19
+msgid "Nothing found"
+msgstr "Ҳеҷ чиз ёфт нашуд"
+
+#: apps/builder/views.py:94
+msgid "Selected"
+msgstr "Интихоб шуд"
+
+#: apps/builder/views.py:94 templates/catalog/product.html:40
+#: templates/dashboard/products.html:9 templates/includes/product_card.html:6
+#: templates/includes/product_card.html:23
+msgid "Out of stock"
+msgstr "Дар анбор нест"
+
+#: apps/builder/views.py:95 templates/base.html:195
+msgid "Something went wrong. Please try again."
+msgstr "Хатогӣ рух дод. Бори дигар кӯшиш кунед."
+
+#: apps/builder/views.py:96
+msgid "Clear the whole build?"
+msgstr "Тамоми ҷамъовариро тоза кунем?"
+
+#: apps/builder/views.py:97
+msgid ""
+"3D preview is not supported by this browser, but the configurator still "
+"works."
+msgstr ""
+"Ин браузер намоиши 3D-ро дастгирӣ намекунад, аммо конфигуратор кор мекунад."
+
+#: apps/builder/views.py:159
+msgid "My PC"
+msgstr "Компютери ман"
+
+#: apps/builder/views.py:167
+msgid "Choose all required components first."
+msgstr "Аввал ҳамаи ҷузъҳои ҳатмиро интихоб кунед."
+
+#: apps/builder/views.py:169
+msgid "Fix compatibility errors before adding the build to cart."
+msgstr ""
+"Пеш аз илова кардани ҷамъоварӣ ба сабад хатоҳои мутобиқатро ислоҳ кунед."
+
+#: apps/builder/views.py:177 apps/builder/views.py:239
+msgid "The build has been added to your cart."
+msgstr "Ҷамъоварӣ ба сабад илова шуд."
+
+#: apps/builder/views.py:184
+msgid "Sign in to save builds."
+msgstr "Барои нигоҳ доштани ҷамъовариҳо ворид шавед."
+
+#: apps/builder/views.py:189
+msgid "The build is empty."
+msgstr "Ҷамъоварӣ холӣ аст."
+
+#: apps/builder/views.py:204
+msgid "Build saved to your account."
+msgstr "Ҷамъоварӣ дар ҳисоби шумо нигоҳ дошта шуд."
+
+#: apps/builder/views.py:225
+msgid "Build deleted."
+msgstr "Ҷамъоварӣ нест карда шуд."
+
+#: apps/builder/views.py:235
+msgid ""
+"This build has compatibility or availability problems. Open it in the "
+"configurator."
+msgstr ""
+"Дар ин ҷамъоварӣ мушкилоти мутобиқат ё мавҷудият ҳаст. Онро дар конфигуратор"
+" кушоед."
+
+#: apps/cart/models.py:22
+msgid "cart"
+msgstr "сабад"
+
+#: apps/cart/models.py:23
+msgid "carts"
+msgstr "сабадҳо"
+
+#: apps/cart/models.py:60
+msgid "cart item"
+msgstr "мавқеи сабад"
+
+#: apps/cart/models.py:61
+msgid "cart items"
+msgstr "мавқеҳои сабад"
+
+#: apps/cart/views.py:34
+#, python-format
+msgid "Sorry, %(name)s is out of stock."
+msgstr "Мутаассифона, %(name)s дар анбор нест."
+
+#: apps/cart/views.py:38
+#, python-format
+msgid "%(name)s added to cart."
+msgstr "%(name)s ба сабад илова шуд."
+
+#: apps/cart/views.py:88
+msgid "Item removed from cart."
+msgstr "Мавқеъ аз сабад нест карда шуд."
+
+#: apps/catalog/filters.py:9 apps/catalog/filters.py:11
+msgid "Socket"
+msgstr "Сокет"
+
+#: apps/catalog/filters.py:9
+msgid "Cores"
+msgstr "Ядроҳо"
+
+#: apps/catalog/filters.py:10
+msgid "GPU vendor"
+msgstr "Истеҳсолкунандаи GPU"
+
+#: apps/catalog/filters.py:10
+msgid "Video memory, GB"
+msgstr "Хотираи видео, GB"
+
+#: apps/catalog/filters.py:11
+msgid "Form factor"
+msgstr "Форм-фактор"
+
+#: apps/catalog/filters.py:11 apps/catalog/filters.py:12
+msgid "Memory type"
+msgstr "Навъи хотира"
+
+#: apps/catalog/filters.py:12
+msgid "Kit capacity, GB"
+msgstr "Ҳаҷми маҷмӯа, GB"
+
+#: apps/catalog/filters.py:13
+msgid "Interface"
+msgstr "Интерфейс"
+
+#: apps/catalog/filters.py:13 apps/catalog/filters.py:14
+msgid "Capacity, GB"
+msgstr "Ҳаҷм, GB"
+
+#: apps/catalog/filters.py:14
+msgid "Spindle speed, rpm"
+msgstr "Суръати гардиш, гардиш/дақ"
+
+#: apps/catalog/filters.py:15
+msgid "Power, W"
+msgstr "Тавоноӣ, Вт"
+
+#: apps/catalog/filters.py:15
+msgid "Certificate"
+msgstr "Сертификат"
+
+#: apps/catalog/filters.py:16
+msgid "Case type"
+msgstr "Навъи корпус"
+
+#: apps/catalog/filters.py:17
+msgid "Cooler type"
+msgstr "Навъи хунуккунӣ"
+
+#: apps/catalog/filters.py:18
+msgid "Diagonal"
+msgstr "Диагонал"
+
+#: apps/catalog/filters.py:18
+msgid "Refresh rate, Hz"
+msgstr "Басомади навсозӣ, Гс"
+
+#: apps/catalog/filters.py:18
+msgid "Panel"
+msgstr "Матритса"
+
+#: apps/catalog/filters.py:19
+msgid "Switches"
+msgstr "Переключателҳо"
+
+#: apps/catalog/filters.py:19 apps/catalog/filters.py:20
+msgid "Connection"
+msgstr "Пайвастшавӣ"
+
+#: apps/catalog/filters.py:21 apps/catalog/filters.py:22
+#: apps/catalog/filters.py:23 apps/catalog/filters.py:24
+#: apps/catalog/filters.py:25
+msgid "Memory, GB"
+msgstr "Хотира, GB"
+
+#: apps/catalog/filters.py:21
+msgid "Screen"
+msgstr "Экран"
+
+#: apps/catalog/filters.py:22 apps/catalog/filters.py:23
+msgid "Graphics"
+msgstr "Графика"
+
+#: apps/catalog/filters.py:36
+msgid "Popular"
+msgstr "Маъмул"
+
+#: apps/catalog/filters.py:37 templates/dashboard/orders.html:10
+#: templates/dashboard/products.html:11 templates/dashboard/users.html:8
+msgid "Newest"
+msgstr "Навтаринҳо"
+
+#: apps/catalog/filters.py:38 templates/builder/builder.html:37
+msgid "Cheaper first"
+msgstr "Аввал арзонтар"
+
+#: apps/catalog/filters.py:39 templates/builder/builder.html:37
+msgid "More expensive first"
+msgstr "Аввал гаронтар"
+
+#: apps/catalog/filters.py:40
+msgid "Top rated"
+msgstr "Бо баҳои баланд"
+
+#: apps/catalog/forms.py:8
+msgid "Rating"
+msgstr "Баҳо"
+
+#: apps/catalog/models.py:24
+msgid "HDD"
+msgstr "HDD"
+
+#: apps/catalog/models.py:28
+msgid "Monitor"
+msgstr "Монитор"
+
+#: apps/catalog/models.py:29
+msgid "Keyboard"
+msgstr "Клавиатура"
+
+#: apps/catalog/models.py:30
+msgid "Mouse"
+msgstr "Муш"
+
+#: apps/catalog/models.py:31
+msgid "Gaming PC"
+msgstr "Компютери бозӣ"
+
+#: apps/catalog/models.py:32
+msgid "Office PC"
+msgstr "Компютери офисӣ"
+
+#: apps/catalog/models.py:33
+msgid "Laptop"
+msgstr "Ноутбук"
+
+#: apps/catalog/models.py:34
+msgid "Gaming laptop"
+msgstr "Ноутбуки бозӣ"
+
+#: apps/catalog/models.py:35
+msgid "Workstation"
+msgstr "Истгоҳи корӣ"
+
+#: apps/catalog/models.py:39 templates/base.html:101 templates/base.html:128
+msgid "Components & peripherals"
+msgstr "Ҷузъҳо ва дастгоҳҳои канорӣ"
+
+#: apps/catalog/models.py:40 templates/base.html:105 templates/base.html:130
+msgid "Ready-made systems"
+msgstr "Системаҳои тайёр"
+
+#: apps/catalog/models.py:44 apps/catalog/models.py:78
+#: apps/catalog/models.py:105
+msgid "slug"
+msgstr "slug"
+
+#: apps/catalog/models.py:45
+msgid "type"
+msgstr "навъ"
+
+#: apps/catalog/models.py:46
+msgid "group"
+msgstr "гурӯҳ"
+
+#: apps/catalog/models.py:47 apps/catalog/models.py:213 apps/core/models.py:26
+msgid "name (Tajik)"
+msgstr "ном (тоҷикӣ)"
+
+#: apps/catalog/models.py:48 apps/catalog/models.py:214 apps/core/models.py:27
+msgid "name (Russian)"
+msgstr "ном (русӣ)"
+
+#: apps/catalog/models.py:49 apps/catalog/models.py:215 apps/core/models.py:28
+msgid "name (English)"
+msgstr "ном (англисӣ)"
+
+#: apps/catalog/models.py:50 apps/catalog/models.py:110
+msgid "description (Tajik)"
+msgstr "тавсиф (тоҷикӣ)"
+
+#: apps/catalog/models.py:51 apps/catalog/models.py:111
+msgid "description (Russian)"
+msgstr "тавсиф (русӣ)"
+
+#: apps/catalog/models.py:52 apps/catalog/models.py:112
+msgid "description (English)"
+msgstr "тавсиф (англисӣ)"
+
+#: apps/catalog/models.py:53
+msgid "icon"
+msgstr "нишонак"
+
+#: apps/catalog/models.py:53
+msgid "Bootstrap Icons name"
+msgstr "номи нишонаки Bootstrap Icons"
+
+#: apps/catalog/models.py:54 apps/catalog/models.py:196
+#: apps/catalog/models.py:219 apps/core/models.py:33 apps/orders/models.py:69
+#: apps/payments/models.py:39
+msgid "order"
+msgstr "тартиб"
+
+#: apps/catalog/models.py:55 apps/core/models.py:32 apps/payments/models.py:38
+msgid "active"
+msgstr "фаъол"
+
+#: apps/catalog/models.py:62 apps/catalog/models.py:102
+msgid "category"
+msgstr "категория"
+
+#: apps/catalog/models.py:63
+msgid "categories"
+msgstr "категорияҳо"
+
+#: apps/catalog/models.py:79
+msgid "country"
+msgstr "кишвар"
+
+#: apps/catalog/models.py:83 apps/catalog/models.py:103
+msgid "manufacturer"
+msgstr "истеҳсолкунанда"
+
+#: apps/catalog/models.py:84
+msgid "manufacturers"
+msgstr "истеҳсолкунандагон"
+
+#: apps/catalog/models.py:106 apps/orders/models.py:132
+#: templates/catalog/product.html:30
+msgid "SKU"
+msgstr "Рамзи мол"
+
+#: apps/catalog/models.py:107
+msgid "short description (Tajik)"
+msgstr "тавсифи кӯтоҳ (тоҷикӣ)"
+
+#: apps/catalog/models.py:108
+msgid "short description (Russian)"
+msgstr "тавсифи кӯтоҳ (русӣ)"
+
+#: apps/catalog/models.py:109
+msgid "short description (English)"
+msgstr "тавсифи кӯтоҳ (англисӣ)"
+
+#: apps/catalog/models.py:114
+msgid "price, TJS"
+msgstr "нарх, смн"
+
+#: apps/catalog/models.py:117
+msgid "old price, TJS"
+msgstr "нархи пешина, смн"
+
+#: apps/catalog/models.py:118
+msgid "Filled in → the product is shown as a special offer"
+msgstr "Агар пур карда шавад — мол ҳамчун пешниҳоди махсус нишон дода мешавад"
+
+#: apps/catalog/models.py:120
+msgid "in stock"
+msgstr "дар анбор"
+
+#: apps/catalog/models.py:121
+msgid "published"
+msgstr "нашр шудааст"
+
+#: apps/catalog/models.py:122
+msgid "popular"
+msgstr "маъмул"
+
+#: apps/catalog/models.py:123
+msgid "new arrival"
+msgstr "навовард"
+
+#: apps/catalog/models.py:124
+msgid "warranty, months"
+msgstr "кафолат, моҳ"
+
+#: apps/catalog/models.py:127
+msgid "compatibility attributes"
+msgstr "хусусиятҳои мутобиқат"
+
+#: apps/catalog/models.py:128
+msgid "power draw, W"
+msgstr "истеъмоли барқ, Вт"
+
+#: apps/catalog/models.py:130
+msgid "3D model (GLB/GLTF)"
+msgstr "Модели 3D (GLB/GLTF)"
+
+#: apps/catalog/models.py:132
+msgid "accent color"
+msgstr "ранги аксент"
+
+#: apps/catalog/models.py:133 apps/catalog/models.py:248
+msgid "rating"
+msgstr "рейтинг"
+
+#: apps/catalog/models.py:134 apps/catalog/models.py:257
+msgid "reviews"
+msgstr "тақризҳо"
+
+#: apps/catalog/models.py:135 templates/dashboard/products.html:17
+msgid "sold"
+msgstr "фурӯхта шуд"
+
+#: apps/catalog/models.py:144 apps/orders/models.py:131
+msgid "product"
+msgstr "мол"
+
+#: apps/catalog/models.py:145
+msgid "products"
+msgstr "молҳо"
+
+#: apps/catalog/models.py:194
+msgid "image"
+msgstr "тасвир"
+
+#: apps/catalog/models.py:195
+msgid "alt text"
+msgstr "матни алтернативӣ"
+
+#: apps/catalog/models.py:198
+msgid "3D render"
+msgstr "Рендери 3D"
+
+#: apps/catalog/models.py:199
+msgid ""
+"Generated studio render; replaced automatically when real photos are "
+"uploaded."
+msgstr ""
+"Рендери студиявии тавлидшуда; бо боркунии аксҳои воқеӣ худкор иваз мешавад."
+
+#: apps/catalog/models.py:204
+msgid "product image"
+msgstr "акси мол"
+
+#: apps/catalog/models.py:205
+msgid "product images"
+msgstr "аксҳои мол"
+
+#: apps/catalog/models.py:216
+msgid "value (Tajik)"
+msgstr "қимат (тоҷикӣ)"
+
+#: apps/catalog/models.py:217
+msgid "value (Russian)"
+msgstr "қимат (русӣ)"
+
+#: apps/catalog/models.py:218
+msgid "value (English)"
+msgstr "қимат (англисӣ)"
+
+#: apps/catalog/models.py:226
+msgid "specification"
+msgstr "хусусият"
+
+#: apps/catalog/models.py:227
+msgid "specifications"
+msgstr "хусусиятҳо"
+
+#: apps/catalog/models.py:241
+msgid "favorite"
+msgstr "писандида"
+
+#: apps/catalog/models.py:242
+msgid "favorites"
+msgstr "писандидаҳо"
+
+#: apps/catalog/models.py:249 apps/catalog/models.py:256
+msgid "review"
+msgstr "тақриз"
+
+#: apps/catalog/models.py:250
+msgid "verified purchase"
+msgstr "хариди тасдиқшуда"
+
+#: apps/catalog/models.py:251
+msgid "approved"
+msgstr "тасдиқ шудааст"
+
+#: apps/catalog/views.py:59 templates/base.html:50 templates/base.html:155
+#: templates/base.html:181 templates/catalog/list.html:8
+#: templates/catalog/list.html:9
+msgid "Catalog"
+msgstr "Каталог"
+
+#: apps/catalog/views.py:61
+msgid "Search results"
+msgstr "Натиҷаҳои ҷустуҷӯ"
+
+#: apps/catalog/views.py:94 templates/base.html:196
+msgid "Sign in to add products to favorites."
+msgstr "Барои илова кардани мол ба писандидаҳо ворид шавед."
+
+#: apps/catalog/views.py:101
+msgid "Added to favorites"
+msgstr "Ба писандидаҳо илова шуд"
+
+#: apps/catalog/views.py:101
+msgid "Removed from favorites"
+msgstr "Аз писандидаҳо хориҷ шуд"
+
+#: apps/catalog/views.py:130
+msgid "Thank you for your review!"
+msgstr "Ташаккур барои тақриз!"
+
+#: apps/catalog/views.py:132
+msgid "Please check the review form."
+msgstr "Шакли тақризро санҷед."
+
+#: apps/core/models.py:8
+msgid "created"
+msgstr "сохта шуд"
+
+#: apps/core/models.py:9
+msgid "updated"
+msgstr "навсозӣ шуд"
+
+#: apps/core/models.py:16
+msgid "Dushanbe"
+msgstr "Душанбе"
+
+#: apps/core/models.py:17
+msgid "Sughd region"
+msgstr "Вилояти Суғд"
+
+#: apps/core/models.py:18
+msgid "Khatlon region"
+msgstr "Вилояти Хатлон"
+
+#: apps/core/models.py:19
+msgid "Districts of Republican Subordination"
+msgstr "Ноҳияҳои тобеи ҷумҳурӣ"
+
+#: apps/core/models.py:20
+msgid "Gorno-Badakhshan Autonomous Region"
+msgstr "Вилояти Мухтори Кӯҳистони Бадахшон"
+
+#: apps/core/models.py:29
+msgid "region"
+msgstr "минтақа"
+
+#: apps/core/models.py:30
+msgid "delivery cost, TJS"
+msgstr "арзиши расонидан, смн"
+
+#: apps/core/models.py:31
+msgid "delivery time"
+msgstr "мӯҳлати расонидан"
+
+#: apps/core/models.py:40
+msgid "cities"
+msgstr "шаҳрҳо"
+
+#: apps/core/validators.py:22
+#, python-format
+msgid "The file is too large. Maximum size is %(mb)s MB."
+msgstr "Файл хеле калон аст. Андозаи ниҳоӣ — %(mb)s MB."
+
+#: apps/core/validators.py:34
+msgid "The file is not a valid image."
+msgstr "Файл тасвири дуруст нест."
+
+#: apps/core/validators.py:38 apps/core/validators.py:46
+msgid "Allowed image formats: JPG, PNG, WEBP."
+msgstr "Форматҳои иҷозатдодашуда: JPG, PNG, WEBP."
+
+#: apps/core/validators.py:40
+msgid "The image resolution is too large."
+msgstr "Ҳалнокии тасвир хеле калон аст."
+
+#: apps/core/validators.py:59
+msgid "The file is not a valid PDF document."
+msgstr "Файл ҳуҷҷати дурусти PDF нест."
+
+#: apps/core/validators.py:62
+msgid "Upload a JPG, PNG, WEBP image or a PDF file."
+msgstr "Тасвири JPG, PNG, WEBP ё файли PDF бор кунед."
+
+#: apps/core/validators.py:76
+msgid "Upload a GLB or GLTF 3D model."
+msgstr "Модели 3D-и GLB ё GLTF бор кунед."
+
+#: apps/core/validators.py:96
+msgid "Enter a valid Tajikistan phone number, e.g. +992 90 123 4567."
+msgstr "Рақами дурусти Тоҷикистонро ворид кунед, масалан +992 90 123 4567."
+
+#: apps/dashboard/forms.py:65
+msgid "New status"
+msgstr "Ҳолати нав"
+
+#: apps/dashboard/forms.py:66 apps/payments/forms.py:15
+#: templates/dashboard/order_detail.html:20
+#: templates/dashboard/order_detail.html:64 templates/orders/detail.html:53
+#: templates/orders/detail.html:65
+msgid "Comment"
+msgstr "Шарҳ"
+
+#: apps/dashboard/forms.py:86 templates/dashboard/orders.html:14
+msgid "Customer"
+msgstr "Харидор"
+
+#: apps/dashboard/forms.py:86
+msgid "Manager"
+msgstr "Менеҷер"
+
+#: apps/dashboard/forms.py:86
+msgid "Courier"
+msgstr "Курер"
+
+#: apps/dashboard/forms.py:87
+msgid "Administrator"
+msgstr "Маъмур"
+
+#: apps/dashboard/forms.py:88 templates/dashboard/users.html:12
+msgid "Role"
+msgstr "Нақш"
+
+#: apps/dashboard/views.py:146
+msgid "Order status updated."
+msgstr "Ҳолати фармоиш навсозӣ шуд."
+
+#: apps/dashboard/views.py:150 apps/orders/services.py:184
+msgid "This status change is not allowed."
+msgstr "Чунин тағйири ҳолат иҷозат дода намешавад."
+
+#: apps/dashboard/views.py:163
+msgid "Payment confirmed."
+msgstr "Пардохт тасдиқ шуд."
+
+#: apps/dashboard/views.py:166
+msgid "Payment rejected. The customer has been notified."
+msgstr "Пардохт рад шуд. Ба харидор хабар дода шуд."
+
+#: apps/dashboard/views.py:178
+msgid "Cash payment marked as received."
+msgstr "Пардохти нақд ҳамчун гирифташуда қайд шуд."
+
+#: apps/dashboard/views.py:194
+msgid "Delivery details saved."
+msgstr "Маълумоти расонидан нигоҳ дошта шуд."
+
+#: apps/dashboard/views.py:196
+msgid "Please check the delivery form."
+msgstr "Шакли расониданро санҷед."
+
+#: apps/dashboard/views.py:242
+msgid "Saved."
+msgstr "Нигоҳ дошта шуд."
+
+#: apps/dashboard/views.py:244
+msgid "Please check the form."
+msgstr "Шаклро санҷед."
+
+#: apps/dashboard/views.py:288
+msgid "Invalid price"
+msgstr "Нархи нодуруст"
+
+#: apps/dashboard/views.py:293
+msgid "Invalid old price"
+msgstr "Нархи пешинаи нодуруст"
+
+#: apps/dashboard/views.py:297
+msgid "Invalid stock"
+msgstr "Боқимондаи нодуруст"
+
+#: apps/dashboard/views.py:303
+#, python-format
+msgid "%(name)s updated."
+msgstr "%(name)s навсозӣ шуд."
+
+#: apps/dashboard/views.py:319
+msgid "Product saved."
+msgstr "Мол нигоҳ дошта шуд."
+
+#: apps/dashboard/views.py:337
+msgid "Category saved."
+msgstr "Категория нигоҳ дошта шуд."
+
+#: apps/dashboard/views.py:373
+msgid "You cannot change your own role or status."
+msgstr "Шумо нақш ё ҳолати худро иваз карда наметавонед."
+
+#: apps/dashboard/views.py:376 apps/orders/services.py:252
+#: apps/payments/services.py:26 apps/payments/services.py:47
+msgid "You are not allowed to do this."
+msgstr "Шумо ҳуқуқи иҷрои ин амалро надоред."
+
+#: apps/dashboard/views.py:393
+#, python-format
+msgid "User %(email)s updated."
+msgstr "Корбар %(email)s навсозӣ шуд."
+
+#: apps/dashboard/views.py:404
+msgid "Payment details saved."
+msgstr "Реквизитҳо нигоҳ дошта шуданд."
+
+#: apps/notifications/models.py:8
+msgid "Registration"
+msgstr "Бақайдгирӣ"
+
+#: apps/notifications/models.py:9
+msgid "Phone verified"
+msgstr "Телефон тасдиқ шуд"
+
+#: apps/notifications/models.py:10
+msgid "Order created"
+msgstr "Фармоиш сохта шуд"
+
+#: apps/notifications/models.py:11
+msgid "Order status changed"
+msgstr "Ҳолати фармоиш тағйир ёфт"
+
+#: apps/notifications/models.py:12 apps/notifications/services.py:37
+#: apps/orders/models.py:16
+msgid "Payment confirmed"
+msgstr "Пардохт тасдиқ шуд"
+
+#: apps/notifications/models.py:13
+msgid "Payment rejected"
+msgstr "Пардохт рад шуд"
+
+#: apps/notifications/models.py:14
+msgid "Order shipped"
+msgstr "Фармоиш фиристода шуд"
+
+#: apps/notifications/models.py:15
+msgid "Order delivered"
+msgstr "Фармоиш расонида шуд"
+
+#: apps/notifications/models.py:29
+msgid "notification"
+msgstr "огоҳинома"
+
+#: apps/notifications/models.py:30
+msgid "notifications"
+msgstr "огоҳиномаҳо"
+
+#: apps/notifications/services.py:27
+#, python-format
+msgid "Welcome to %(store)s!"
+msgstr "Хуш омадед ба %(store)s!"
+
+#: apps/notifications/services.py:28
+msgid ""
+"Your account has been created. Build your dream PC in our 3D configurator."
+msgstr ""
+"Ҳисоби шумо сохта шуд. Компютери орзуи худро дар конфигуратори 3D-и мо ҷамъ "
+"кунед."
+
+#: apps/notifications/services.py:31
+msgid "Phone number confirmed"
+msgstr "Рақами телефон тасдиқ шуд"
+
+#: apps/notifications/services.py:31
+msgid "Your phone number has been successfully verified."
+msgstr "Рақами телефони шумо бомуваффақият тасдиқ шуд."
+
+#: apps/notifications/services.py:33
+#, python-format
+msgid "Order %(num)s placed"
+msgstr "Фармоиши %(num)s расмӣ шуд"
+
+#: apps/notifications/services.py:34
+#, python-format
+msgid "Thank you! Your order %(num)s has been placed. Total: %(total)s TJS."
+msgstr "Ташаккур! Фармоиши %(num)s расмӣ шуд. Маблағ: %(total)s смн."
+
+#: apps/notifications/services.py:37
+#, python-format
+msgid "Payment for order %(num)s has been confirmed."
+msgstr "Пардохти фармоиши %(num)s тасдиқ шуд."
+
+#: apps/notifications/services.py:39
+msgid "Payment not confirmed"
+msgstr "Пардохт тасдиқ нашуд"
+
+#: apps/notifications/services.py:40
+#, python-format
+msgid "We could not confirm the payment for order %(num)s. Comment: %(c)s"
+msgstr ""
+"Мо пардохти фармоиши %(num)s-ро тасдиқ карда натавонистем. Шарҳ: %(c)s"
+
+#: apps/notifications/services.py:43
+#, python-format
+msgid "Order %(num)s is on its way"
+msgstr "Фармоиши %(num)s дар роҳ аст"
+
+#: apps/notifications/services.py:44
+#, python-format
+msgid "Your order %(num)s has been handed to the courier."
+msgstr "Фармоиши %(num)s ба курер супорида шуд."
+
+#: apps/notifications/services.py:47
+#, python-format
+msgid "Order %(num)s delivered"
+msgstr "Фармоиши %(num)s расонида шуд"
+
+#: apps/notifications/services.py:48
+#, python-format
+msgid "Your order %(num)s has been delivered. Thank you for shopping with us!"
+msgstr "Фармоиши %(num)s расонида шуд. Ташаккур барои харид!"
+
+#: apps/notifications/services.py:51
+#, python-format
+msgid "Order %(num)s: status updated"
+msgstr "Фармоиши %(num)s: ҳолат навсозӣ шуд"
+
+#: apps/notifications/services.py:52
+#, python-format
+msgid "New status of order %(num)s: %(status)s."
+msgstr "Ҳолати нави фармоиши %(num)s: %(status)s."
+
+#: apps/orders/forms.py:16 templates/core/delivery.html:10
+#: templates/dashboard/cities.html:6 templates/dashboard/orders.html:14
+msgid "City"
+msgstr "Шаҳр"
+
+#: apps/orders/forms.py:16
+msgid "Choose a city"
+msgstr "Шаҳрро интихоб кунед"
+
+#: apps/orders/forms.py:17
+msgid "District / microdistrict"
+msgstr "Ноҳия / микроноҳия"
+
+#: apps/orders/forms.py:18
+msgid "Street, house"
+msgstr "Кӯча, хона"
+
+#: apps/orders/forms.py:19
+msgid "e.g. Rudaki Ave, 45"
+msgstr "масалан, хиёбони Рӯдакӣ, 45"
+
+#: apps/orders/forms.py:21
+msgid "Apartment / office"
+msgstr "Ҳуҷра / офис"
+
+#: apps/orders/forms.py:22 templates/cabinet/addresses.html:10
+#: templates/dashboard/order_detail.html:63 templates/orders/detail.html:62
+msgid "Landmark"
+msgstr "Нишона"
+
+#: apps/orders/forms.py:24
+msgid "Comment for the order"
+msgstr "Шарҳ ба фармоиш"
+
+#: apps/orders/forms.py:26 templates/orders/checkout.html:37
+#: templates/orders/detail.html:63
+msgid "Payment method"
+msgstr "Тарзи пардохт"
+
+#: apps/orders/forms.py:28
+msgid "Save this address to my account"
+msgstr "Суроғаро дар ҳисобам нигоҳ дорам"
+
+#: apps/orders/models.py:13
+msgid "New order"
+msgstr "Фармоиши нав"
+
+#: apps/orders/models.py:14
+msgid "Awaiting payment"
+msgstr "Интизори пардохт"
+
+#: apps/orders/models.py:15
+msgid "Payment under review"
+msgstr "Пардохт дар санҷиш аст"
+
+#: apps/orders/models.py:17
+msgid "Order confirmed"
+msgstr "Фармоиш тасдиқ шуд"
+
+#: apps/orders/models.py:18
+msgid "Being assembled"
+msgstr "Ҷамъ карда мешавад"
+
+#: apps/orders/models.py:19
+msgid "Handed to courier"
+msgstr "Ба курер супорида шуд"
+
+#: apps/orders/models.py:20
+msgid "Out for delivery"
+msgstr "Дар роҳи расонидан"
+
+#: apps/orders/models.py:21 apps/orders/models.py:171
+msgid "Delivered"
+msgstr "Расонида шуд"
+
+#: apps/orders/models.py:22
+msgid "Completed"
+msgstr "Анҷом ёфт"
+
+#: apps/orders/models.py:23
+msgid "Cancelled"
+msgstr "Бекор карда шуд"
+
+#: apps/orders/models.py:27 templates/base.html:150
+#: templates/core/delivery.html:16
+msgid "Bank transfer"
+msgstr "Интиқоли бонкӣ"
+
+#: apps/orders/models.py:28 templates/base.html:151
+#: templates/core/delivery.html:17
+msgid "Cash on delivery"
+msgstr "Нақд ҳангоми гирифтан"
+
+#: apps/orders/models.py:32
+msgid "Not paid"
+msgstr "Пардохт нашудааст"
+
+#: apps/orders/models.py:33 apps/payments/models.py:74
+#: templates/dashboard/payments.html:6 templates/payments/pay.html:67
+msgid "Awaiting verification"
+msgstr "Интизори санҷиш"
+
+#: apps/orders/models.py:34
+msgid "Paid"
+msgstr "Пардохт шуд"
+
+#: apps/orders/models.py:35 apps/payments/models.py:76
+msgid "Rejected"
+msgstr "Рад шуд"
+
+#: apps/orders/models.py:36
+msgid "Refunded"
+msgstr "Баргардонида шуд"
+
+#: apps/orders/models.py:40
+msgid "order number"
+msgstr "рақами фармоиш"
+
+#: apps/orders/models.py:46
+msgid "payment method"
+msgstr "тарзи пардохт"
+
+#: apps/orders/models.py:47 apps/orders/models.py:155
+msgid "payment status"
+msgstr "ҳолати пардохт"
+
+#: apps/orders/models.py:50
+msgid "first name"
+msgstr "ном"
+
+#: apps/orders/models.py:51
+msgid "last name"
+msgstr "насаб"
+
+#: apps/orders/models.py:53
+msgid "email"
+msgstr "email"
+
+#: apps/orders/models.py:59 apps/orders/models.py:156
+#: apps/payments/models.py:91
+msgid "comment"
+msgstr "шарҳ"
+
+#: apps/orders/models.py:61
+msgid "goods"
+msgstr "мол"
+
+#: apps/orders/models.py:62 apps/orders/models.py:186
+msgid "delivery"
+msgstr "расонидан"
+
+#: apps/orders/models.py:63
+msgid "total"
+msgstr "ҳамагӣ"
+
+#: apps/orders/models.py:70
+msgid "orders"
+msgstr "фармоишҳо"
+
+#: apps/orders/models.py:133
+msgid "price"
+msgstr "нарх"
+
+#: apps/orders/models.py:141
+msgid "order item"
+msgstr "мавқеи фармоиш"
+
+#: apps/orders/models.py:142
+msgid "order items"
+msgstr "мавқеҳои фармоиш"
+
+#: apps/orders/models.py:162
+msgid "status change"
+msgstr "тағйири ҳолат"
+
+#: apps/orders/models.py:163
+msgid "status history"
+msgstr "таърихи ҳолатҳо"
+
+#: apps/orders/models.py:168
+msgid "Not assigned"
+msgstr "Таъин нашудааст"
+
+#: apps/orders/models.py:169
+msgid "Courier assigned"
+msgstr "Курер таъин шуд"
+
+#: apps/orders/models.py:170
+msgid "On the way"
+msgstr "Дар роҳ"
+
+#: apps/orders/models.py:172
+msgid "Delivery failed"
+msgstr "Расонидан муяссар нашуд"
+
+#: apps/orders/models.py:177
+msgid "courier"
+msgstr "курер"
+
+#: apps/orders/models.py:179
+msgid "delivery status"
+msgstr "ҳолати расонидан"
+
+#: apps/orders/models.py:180
+msgid "planned date"
+msgstr "санаи нақшавӣ"
+
+#: apps/orders/models.py:181
+msgid "delivered at"
+msgstr "расонида шуд"
+
+#: apps/orders/models.py:182 templates/dashboard/order_detail.html:65
+msgid "cash received"
+msgstr "пули нақд гирифта шуд"
+
+#: apps/orders/models.py:183
+msgid "courier notes"
+msgstr "қайдҳои курер"
+
+#: apps/orders/models.py:187
+msgid "deliveries"
+msgstr "расониданҳо"
+
+#: apps/orders/services.py:71 apps/orders/views.py:25
+msgid "Your cart is empty."
+msgstr "Сабади шумо холӣ аст."
+
+#: apps/orders/services.py:86
+#, python-format
+msgid "Not enough stock for: %(items)s"
+msgstr "Дар анбор кофӣ нест: %(items)s"
+
+#: apps/orders/services.py:138
+msgid "Order placed"
+msgstr "Фармоиш расмӣ шуд"
+
+#: apps/orders/services.py:200
+msgid "Refund required."
+msgstr "Баргардонидани маблағ лозим аст."
+
+#: apps/orders/services.py:233
+msgid "This order can no longer be cancelled."
+msgstr "Ин фармоишро дигар бекор кардан мумкин нест."
+
+#: apps/orders/services.py:237
+msgid "Cancelled by customer"
+msgstr "Аз ҷониби харидор бекор шуд"
+
+#: apps/orders/services.py:246
+msgid "Payment cannot be marked as received for this order."
+msgstr ""
+"Барои ин фармоиш пардохтро ҳамчун гирифташуда қайд кардан мумкин нест."
+
+#: apps/orders/services.py:248
+msgid "Cash can be marked as received only during or after delivery."
+msgstr ""
+"Пули нақдро танҳо ҳангоми расонидан ё баъд аз он қайд кардан мумкин аст."
+
+#: apps/orders/services.py:262
+msgid "Cash received from the customer"
+msgstr "Пули нақд аз харидор гирифта шуд"
+
+#: apps/orders/views.py:39
+msgid "Some items are not available in the requested quantity."
+msgstr "Баъзе молҳо ба миқдори лозимӣ мавҷуд нестанд."
+
+#: apps/orders/views.py:58
+#, python-format
+msgid "Order %(num)s has been placed!"
+msgstr "Фармоиши %(num)s расмӣ шуд!"
+
+#: apps/orders/views.py:123
+msgid "The order has been cancelled."
+msgstr "Фармоиш бекор карда шуд."
+
+#: apps/payments/forms.py:8
+msgid "Photo or screenshot of the receipt"
+msgstr "Акс ё скриншоти чек"
+
+#: apps/payments/forms.py:10
+msgid "Note (optional)"
+msgstr "Эзоҳ (ихтиёрӣ)"
+
+#: apps/payments/forms.py:11
+msgid "e.g. paid from a card ending in 1234"
+msgstr "масалан, аз корти …1234 пардохт шуд"
+
+#: apps/payments/models.py:30
+msgid "bank"
+msgstr "бонк"
+
+#: apps/payments/models.py:32
+msgid "card number"
+msgstr "рақами корт"
+
+#: apps/payments/models.py:33
+msgid "account number"
+msgstr "рақами суратҳисоб"
+
+#: apps/payments/models.py:34
+msgid "phone for transfer"
+msgstr "телефон барои интиқол"
+
+#: apps/payments/models.py:35
+msgid "instructions (Tajik)"
+msgstr "дастур (тоҷикӣ)"
+
+#: apps/payments/models.py:36
+msgid "instructions (Russian)"
+msgstr "дастур (русӣ)"
+
+#: apps/payments/models.py:37
+msgid "instructions (English)"
+msgstr "дастур (англисӣ)"
+
+#: apps/payments/models.py:45 apps/payments/models.py:46
+msgid "bank details"
+msgstr "реквизитҳои бонкӣ"
+
+#: apps/payments/models.py:54
+msgid "method"
+msgstr "тарз"
+
+#: apps/payments/models.py:55
+msgid "amount, TJS"
+msgstr "маблағ, смн"
+
+#: apps/payments/models.py:58
+msgid "paid to"
+msgstr "гирандаи пардохт"
+
+#: apps/payments/models.py:62
+msgid "administrator comment"
+msgstr "шарҳи маъмур"
+
+#: apps/payments/models.py:65
+msgid "payment"
+msgstr "пардохт"
+
+#: apps/payments/models.py:66
+msgid "payments"
+msgstr "пардохтҳо"
+
+#: apps/payments/models.py:75
+msgid "Accepted"
+msgstr "Қабул шуд"
+
+#: apps/payments/models.py:79
+msgid "receipt"
+msgstr "чек"
+
+#: apps/payments/models.py:83
+msgid "note for the manager"
+msgstr "эзоҳ барои менеҷер"
+
+#: apps/payments/models.py:95
+msgid "payment receipt"
+msgstr "чеки пардохт"
+
+#: apps/payments/models.py:96
+msgid "payment receipts"
+msgstr "чекҳои пардохт"
+
+#: apps/payments/services.py:28
+msgid "A receipt cannot be uploaded for this order now."
+msgstr "Ҳоло барои ин фармоиш чек бор кардан мумкин нест."
+
+#: apps/payments/services.py:41
+msgid "Payment receipt uploaded"
+msgstr "Чеки пардохт бор карда шуд"
+
+#: apps/payments/services.py:55
+msgid "Only bank transfers are verified here."
+msgstr "Дар ин ҷо танҳо интиқолҳои бонкӣ санҷида мешаванд."
+
+#: apps/payments/services.py:57
+msgid "The payment cannot be confirmed in its current state."
+msgstr "Пардохтро дар ҳолати ҷорӣ тасдиқ кардан мумкин нест."
+
+#: apps/payments/services.py:59
+msgid "The order is cancelled."
+msgstr "Фармоиш бекор шудааст."
+
+#: apps/payments/services.py:72
+msgid "Payment verified"
+msgstr "Пардохт санҷида шуд"
+
+#: apps/payments/services.py:83
+msgid "Please specify the reason for rejection."
+msgstr "Сабаби радкуниро нишон диҳед."
+
+#: apps/payments/services.py:86
+msgid "There is no payment awaiting verification."
+msgstr "Пардохте, ки интизори санҷиш бошад, нест."
+
+#: apps/payments/views.py:32
+msgid ""
+"The receipt has been sent. Payment status: awaiting verification. We will "
+"notify you after the manager checks the transfer."
+msgstr ""
+"Чек фиристода шуд. Ҳолати пардохт: интизори санҷиш. Пас аз санҷиши интиқол "
+"аз ҷониби менеҷер ба шумо хабар медиҳем."
+
+#: config/settings.py:164
+msgid "Tajik"
+msgstr "Тоҷикӣ"
+
+#: config/settings.py:165
+msgid "Russian"
+msgstr "Русӣ"
+
+#: config/settings.py:166
+msgid "English"
+msgstr "Англисӣ"
+
+#: templates/account/login.html:2 templates/account/login.html:19
+#: templates/account/signup.html:21 templates/base.html:86
+#: templates/base.html:87 templates/catalog/product.html:100
+msgid "Sign in"
+msgstr "Даромадан"
+
+#: templates/account/login.html:6
+msgid "Welcome back"
+msgstr "Хуш омадед"
+
+#: templates/account/login.html:7
+msgid "Sign in to track orders and save PC builds"
+msgstr "Ворид шавед, то фармоишҳоро пайгирӣ ва ҷамъовариҳоро нигоҳ доред"
+
+#: templates/account/login.html:11
+msgid "Continue with Google"
+msgstr "Идома бо Google"
+
+#: templates/account/login.html:13 templates/account/signup.html:13
+msgid "or with email"
+msgstr "ё бо email"
+
+#: templates/account/login.html:18
+msgid "Forgot password?"
+msgstr "Паролро фаромӯш кардед?"
+
+#: templates/account/login.html:21
+msgid "No account yet?"
+msgstr "Ҳанӯз ҳисоб надоред?"
+
+#: templates/account/login.html:21
+msgid "Create one"
+msgstr "Онро созед"
+
+#: templates/account/signup.html:2
+msgid "Sign up"
+msgstr "Бақайдгирӣ"
+
+#: templates/account/signup.html:6
+msgid "Create an account"
+msgstr "Ҳисоб созед"
+
+#: templates/account/signup.html:7
+msgid "Orders, PC builds and favorites in one place"
+msgstr "Фармоишҳо, ҷамъовариҳо ва писандидаҳо дар як ҷо"
+
+#: templates/account/signup.html:11
+msgid "Sign up with Google"
+msgstr "Бақайдгирӣ тавассути Google"
+
+#: templates/account/signup.html:18
+msgid "Create account"
+msgstr "Сохтани ҳисоб"
+
+#: templates/account/signup.html:19
+msgid ""
+"You can verify your phone number by SMS in your account after registration."
+msgstr ""
+"Пас аз бақайдгирӣ рақами телефонро тавассути SMS дар кабинет тасдиқ карда "
+"метавонед."
+
+#: templates/account/signup.html:21
+msgid "Already have an account?"
+msgstr "Аллакай ҳисоб доред?"
+
+#: templates/base.html:7
+msgid "Computers and components"
+msgstr "Компютерҳо ва ҷузъҳо"
+
+#: templates/base.html:8
+msgid ""
+"TECHSTORE — premium computers, laptops and PC components in Tajikistan. 3D "
+"PC configurator, delivery across the country."
+msgstr ""
+"TECHSTORE — компютерҳо, ноутбукҳо ва ҷузъҳои премиум дар Тоҷикистон. "
+"Конфигуратори 3D, расонидан дар саросари кишвар."
+
+#: templates/base.html:30
+msgid "Skip to content"
+msgstr "Гузаштан ба мундариҷа"
+
+#: templates/base.html:36 templates/catalog/product.html:56
+#: templates/core/home.html:128
+msgid "Delivery across Tajikistan"
+msgstr "Расонидан дар саросари Тоҷикистон"
+
+#: templates/base.html:37 templates/base.html:133 templates/base.html:169
+#: templates/core/delivery.html:2 templates/core/delivery.html:5
+msgid "Delivery & payment"
+msgstr "Расонидан ва пардохт"
+
+#: templates/base.html:38 templates/base.html:134 templates/base.html:164
+#: templates/core/contacts.html:2 templates/core/contacts.html:5
+msgid "Contacts"
+msgstr "Тамос"
+
+#: templates/base.html:42 templates/base.html:168
+#: templates/core/contacts.html:7
+msgid "Mon–Sat 9:00–20:00"
+msgstr "Дш–Шб 9:00–20:00"
+
+#: templates/base.html:48
+msgid "Menu"
+msgstr "Меню"
+
+#: templates/base.html:53
+msgid "Search: RTX 4070, Ryzen 7, SSD 1TB…"
+msgstr "Ҷустуҷӯ: RTX 4070, Ryzen 7, SSD 1TB…"
+
+#: templates/base.html:53 templates/base.html:121
+msgid "Search"
+msgstr "Ҷустуҷӯ"
+
+#: templates/base.html:56
+msgid "Language"
+msgstr "Забон"
+
+#: templates/base.html:61 templates/base.html:63
+msgid "Colour scheme"
+msgstr "Нақшаи ранг"
+
+#: templates/base.html:67
+msgid "Switch theme"
+msgstr "Иваз кардани мавзӯъ"
+
+#: templates/base.html:68 templates/cabinet/base.html:16
+#: templates/cabinet/favorites.html:2 templates/cabinet/favorites.html:4
+#: templates/cabinet/profile.html:9
+msgid "Favorites"
+msgstr "Писандидаҳо"
+
+#: templates/base.html:69 templates/base.html:183 templates/cart/cart.html:2
+#: templates/cart/cart.html:5
+msgid "Cart"
+msgstr "Сабад"
+
+#: templates/base.html:72 templates/base.html:184
+#: templates/cabinet/base.html:11
+msgid "Account"
+msgstr "Ҳисоб"
+
+#: templates/base.html:76
+msgid "My account"
+msgstr "Кабинети шахсӣ"
+
+#: templates/base.html:77 templates/cabinet/base.html:13
+#: templates/cabinet/orders.html:2 templates/cabinet/orders.html:4
+#: templates/payments/pay.html:6
+msgid "My orders"
+msgstr "Фармоишҳои ман"
+
+#: templates/base.html:78 templates/cabinet/base.html:15
+#: templates/cabinet/builds.html:2 templates/cabinet/builds.html:4
+msgid "My PC builds"
+msgstr "Ҷамъовариҳои ман"
+
+#: templates/base.html:79 templates/cabinet/base.html:18
+#: templates/cabinet/settings.html:15 templates/notifications/list.html:2
+#: templates/notifications/list.html:4
+msgid "Notifications"
+msgstr "Огоҳиномаҳо"
+
+#: templates/base.html:80 templates/cabinet/base.html:20
+#: templates/dashboard/base.html:6
+msgid "Admin panel"
+msgstr "Панели идоракунӣ"
+
+#: templates/base.html:82 templates/cabinet/base.html:21
+msgid "Sign out"
+msgstr "Баромадан"
+
+#: templates/base.html:91 templates/dashboard/base.html:16
+#: templates/dashboard/categories.html:2 templates/dashboard/categories.html:4
+#: templates/dashboard/category_form.html:4
+msgid "Categories"
+msgstr "Категорияҳо"
+
+#: templates/base.html:92 templates/base.html:107 templates/base.html:127
+msgid "Build your PC in 3D"
+msgstr "Компютерро дар 3D ҷамъ кунед"
+
+#: templates/base.html:94 templates/catalog/list.html:46
+#: templates/core/home.html:72 templates/core/home.html:85
+msgid "Special offers"
+msgstr "Пешниҳодҳои махсус"
+
+#: templates/base.html:117
+msgid "Close"
+msgstr "Пӯшидан"
+
+#: templates/base.html:148
+msgid ""
+"Premium computers, laptops and components. Assembly, testing and delivery "
+"across Tajikistan."
+msgstr ""
+"Компютерҳо, ноутбукҳо ва ҷузъҳои премиум. Ҷамъоварӣ, санҷиш ва расонидан дар"
+" саросари Тоҷикистон."
+
+#: templates/base.html:159
+msgid "Systems"
+msgstr "Системаҳо"
+
+#: templates/base.html:161 templates/builder/builder.html:2
+#: templates/builder/builder.html:8 templates/core/home.html:63
+msgid "PC configurator"
+msgstr "Конфигуратори компютер"
+
+#: templates/base.html:167 templates/core/contacts.html:9
+msgid "Dushanbe, Tajikistan"
+msgstr "Душанбе, Тоҷикистон"
+
+#: templates/base.html:173
+msgid "All prices are in Tajik somoni (TJS)."
+msgstr "Ҳамаи нархҳо бо сомонии тоҷикӣ (TJS) нишон дода шудаанд."
+
+#: templates/base.html:174
+msgid "Made in Tajikistan"
+msgstr "Дар Тоҷикистон сохта шудааст"
+
+#: templates/base.html:179
+msgid "Mobile navigation"
+msgstr "Навигатсияи мобилӣ"
+
+#: templates/base.html:180 templates/builder/builder.html:8
+#: templates/catalog/list.html:7 templates/catalog/product.html:8
+msgid "Home"
+msgstr "Асосӣ"
+
+#: templates/base.html:182
+msgid "3D build"
+msgstr "3D сохтан"
+
+#: templates/base.html:195
+msgid "Added to cart"
+msgstr "Ба сабад илова шуд"
+
+#: templates/base.html:196
+msgid "Copied"
+msgstr "Нусхабардорӣ шуд"
+
+#: templates/base.html:196 templates/payments/pay.html:15
+#: templates/payments/pay.html:19 templates/payments/pay.html:25
+#: templates/payments/pay.html:26 templates/payments/pay.html:27
+#: templates/payments/pay.html:28
+msgid "Copy"
+msgstr "Нусха гирифтан"
+
+#: templates/builder/builder.html:3
+msgid ""
+"Build your own PC in 3D: choose components, check compatibility and power, "
+"and order the whole build in one click."
+msgstr ""
+"Компютери худро дар 3D ҷамъ кунед: ҷузъҳоро интихоб кунед, мутобиқат ва "
+"тавоноиро санҷед ва бо як клик фармоиш диҳед."
+
+#: templates/builder/builder.html:9
+msgid "Build your PC"
+msgstr "Компютери худро ҷамъ кунед"
+
+#: templates/builder/builder.html:10
+#, python-format
+msgid "Editing build “%(name)s”"
+msgstr "Таҳрири ҷамъоварии «%(name)s»"
+
+#: templates/builder/builder.html:13
+msgid "My builds"
+msgstr "Ҷамъовариҳои ман"
+
+#: templates/builder/builder.html:14 templates/catalog/list.html:68
+msgid "Reset"
+msgstr "Аз нав"
+
+#: templates/builder/builder.html:18 templates/builder/builder.html:24
+msgid "Components"
+msgstr "Ҷузъҳо"
+
+#: templates/builder/builder.html:29 templates/cart/cart.html:35
+msgid "Remove"
+msgstr "Хориҷ кардан"
+
+#: templates/builder/builder.html:36 templates/catalog/_results.html:5
+msgid "Sort"
+msgstr "Тартиб"
+
+#: templates/builder/builder.html:40
+msgid "Search by name or brand"
+msgstr "Ҷустуҷӯ аз рӯи ном ё бренд"
+
+#: templates/builder/builder.html:45
+msgid "3D preview of the computer"
+msgstr "Намоиши 3D-и компютер"
+
+#: templates/builder/builder.html:46
+msgid "Loading 3D…"
+msgstr "Боркунии 3D…"
+
+#: templates/builder/builder.html:47
+msgid "Rotate · zoom · tap a component"
+msgstr "Гардонед · наздик кунед · ҷузъро интихоб кунед"
+
+#: templates/builder/builder.html:47
+msgid "Parts"
+msgstr "Ҷузъҳо"
+
+#: templates/builder/builder.html:50
+msgid "Auto-rotate"
+msgstr "Гардиши худкор"
+
+#: templates/builder/builder.html:51
+msgid "Remove side panel"
+msgstr "Панели паҳлӯиро бардоштан"
+
+#: templates/builder/builder.html:52
+msgid "Exploded view"
+msgstr "Намуди ҷудошуда"
+
+#: templates/builder/builder.html:53
+msgid "Labels"
+msgstr "Тамғаҳо"
+
+#: templates/builder/builder.html:54
+msgid "Reset view"
+msgstr "Барқарор кардани намуд"
+
+#: templates/builder/builder.html:59
+msgid "Build total"
+msgstr "Арзиши ҷамъоварӣ"
+
+#: templates/builder/builder.html:61
+msgid "Prices are fixed at the moment of checkout."
+msgstr "Нархҳо дар лаҳзаи расмикунии фармоиш собит мешаванд."
+
+#: templates/builder/builder.html:63
+msgid "Estimated power"
+msgstr "Тавоноии ҳисобшуда"
+
+#: templates/builder/builder.html:65
+msgid "Recommended PSU"
+msgstr "Блоки барқи тавсияшуда"
+
+#: templates/builder/builder.html:69
+msgid "Suggested power supply"
+msgstr "Блоки барқи мувофиқ"
+
+#: templates/builder/builder.html:74
+msgid "Memory kits"
+msgstr "Маҷмӯаҳои хотира"
+
+#: templates/builder/builder.html:78
+msgid "Compatibility"
+msgstr "Мутобиқат"
+
+#: templates/builder/builder.html:81
+msgid "Build name"
+msgstr "Номи ҷамъоварӣ"
+
+#: templates/builder/builder.html:82
+msgid "My gaming PC"
+msgstr "Компютери бозии ман"
+
+#: templates/builder/builder.html:84
+msgid "Add the build to cart"
+msgstr "Ҷамъовариро ба сабад илова кардан"
+
+#: templates/builder/builder.html:86
+msgid "Save to my account"
+msgstr "Дар ҳисоб нигоҳ доштан"
+
+#: templates/builder/builder.html:88
+msgid "We assemble and test every build before delivery."
+msgstr "Мо ҳар як ҷамъовариро пеш аз расонидан ҷамъ ва санҷиш мекунем."
+
+#: templates/cabinet/address_form.html:2 templates/orders/checkout.html:19
+msgid "Delivery address"
+msgstr "Суроғаи расонидан"
+
+#: templates/cabinet/address_form.html:4
+msgid "Edit address"
+msgstr "Таҳрири суроға"
+
+#: templates/cabinet/address_form.html:4
+msgid "New address"
+msgstr "Суроғаи нав"
+
+#: templates/cabinet/address_form.html:17 templates/cabinet/profile.html:19
+#: templates/cabinet/settings.html:18
+#: templates/dashboard/bank_accounts.html:15
+#: templates/dashboard/category_form.html:8
+#: templates/dashboard/products.html:23
+msgid "Save"
+msgstr "Нигоҳ доштан"
+
+#: templates/cabinet/address_form.html:17
+msgid "Cancel"
+msgstr "Бекор кардан"
+
+#: templates/cabinet/addresses.html:2 templates/cabinet/addresses.html:4
+#: templates/cabinet/base.html:17
+msgid "Delivery addresses"
+msgstr "Суроғаҳои расонидан"
+
+#: templates/cabinet/addresses.html:4 templates/cabinet/addresses.html:19
+msgid "Add address"
+msgstr "Илова кардани суроға"
+
+#: templates/cabinet/addresses.html:8 templates/core/contacts.html:9
+#: templates/dashboard/order_detail.html:63 templates/orders/detail.html:62
+msgid "Address"
+msgstr "Суроға"
+
+#: templates/cabinet/addresses.html:8
+msgid "Default"
+msgstr "Асосӣ"
+
+#: templates/cabinet/addresses.html:13
+#: templates/dashboard/bank_accounts.html:13
+msgid "Edit"
+msgstr "Таҳрир"
+
+#: templates/cabinet/addresses.html:14
+msgid "Make default"
+msgstr "Асосӣ кардан"
+
+#: templates/cabinet/addresses.html:15
+msgid "Delete this address?"
+msgstr "Ин суроғаро нест кунем?"
+
+#: templates/cabinet/addresses.html:15 templates/cabinet/builds.html:17
+msgid "Delete"
+msgstr "Нест кардан"
+
+#: templates/cabinet/addresses.html:19
+msgid "No saved addresses"
+msgstr "Суроғаҳои нигоҳдошта нест"
+
+#: templates/cabinet/addresses.html:19
+msgid "Save an address to check out faster."
+msgstr "Суроғаро нигоҳ доред, то фармоишҳоро тезтар расмӣ кунед."
+
+#: templates/cabinet/base.html:12 templates/cabinet/profile.html:2
+msgid "My details"
+msgstr "Маълумоти ман"
+
+#: templates/cabinet/base.html:14 templates/cabinet/orders.html:2
+#: templates/cabinet/orders.html:4
+msgid "Purchase history"
+msgstr "Таърихи харидҳо"
+
+#: templates/cabinet/base.html:19 templates/cabinet/settings.html:2
+#: templates/cabinet/settings.html:4
+msgid "Settings"
+msgstr "Танзимот"
+
+#: templates/cabinet/builds.html:4
+msgid "New build"
+msgstr "Ҷамъоварии нав"
+
+#: templates/cabinet/builds.html:12
+msgid "Price at checkout"
+msgstr "Нарх ҳангоми расмикунӣ"
+
+#: templates/cabinet/builds.html:12
+msgid "Current price"
+msgstr "Нархи ҷорӣ"
+
+#: templates/cabinet/builds.html:15
+msgid "Open"
+msgstr "Кушодан"
+
+#: templates/cabinet/builds.html:17
+msgid "Delete this build?"
+msgstr "Ин ҷамъовариро нест кунем?"
+
+#: templates/cabinet/builds.html:19
+msgid "Order again"
+msgstr "Боз фармоиш додан"
+
+#: templates/cabinet/builds.html:25
+msgid "You have no saved builds"
+msgstr "Шумо ҷамъовариҳои нигоҳдошта надоред"
+
+#: templates/cabinet/builds.html:25
+msgid "Assemble a PC in the 3D configurator and save it to your account."
+msgstr ""
+"Компютерро дар конфигуратори 3D ҷамъ кунед ва дар ҳисоби худ нигоҳ доред."
+
+#: templates/cabinet/builds.html:25 templates/cart/cart.html:52
+#: templates/core/home.html:13
+msgid "Build a computer"
+msgstr "Компютер ҷамъ кардан"
+
+#: templates/cabinet/favorites.html:8
+msgid "Your favorites list is empty"
+msgstr "Рӯйхати писандидаҳо холӣ аст"
+
+#: templates/cabinet/favorites.html:8
+msgid "Tap the heart on a product card to save it here."
+msgstr "Барои нигоҳ доштан дар ин ҷо ба дили корти мол пахш кунед."
+
+#: templates/cabinet/favorites.html:8 templates/cabinet/orders.html:14
+msgid "Go to catalog"
+msgstr "Ба каталог гузаштан"
+
+#: templates/cabinet/orders.html:9
+msgid "items"
+msgstr "мавқеъ"
+
+#: templates/cabinet/orders.html:14
+msgid "No completed orders yet"
+msgstr "Ҳанӯз фармоишҳои анҷомёфта нест"
+
+#: templates/cabinet/orders.html:14
+msgid "No active orders"
+msgstr "Фармоишҳои фаъол нест"
+
+#: templates/cabinet/phone.html:2 templates/cabinet/phone.html:4
+msgid "Phone verification"
+msgstr "Тасдиқи телефон"
+
+#: templates/cabinet/phone.html:8
+msgid ""
+"The SMS service is not connected yet, so we cannot send a verification code "
+"right now. You can still place orders — the manager will confirm your number"
+" by phone."
+msgstr ""
+"Хидмати SMS ҳанӯз пайваст нашудааст, бинобар ин ҳоло рамз фиристода "
+"наметавонем. Шумо метавонед фармоиш диҳед — менеҷер рақамро тавассути "
+"телефон тасдиқ мекунад."
+
+#: templates/cabinet/phone.html:10
+msgid ""
+"Development mode: no real SMS provider is connected. Codes are written to "
+"the server log and are NOT sent to the phone."
+msgstr ""
+"Реҷаи таҳия: провайдери воқеии SMS пайваст нест. Рамзҳо дар журнали сервер "
+"навишта мешаванд ва ба телефон фиристода НАМЕШАВАНД."
+
+#: templates/cabinet/phone.html:13
+msgid "Enter your phone number"
+msgstr "Рақами телефонро ворид кунед"
+
+#: templates/cabinet/phone.html:16
+msgid "Send the code again"
+msgstr "Рамзро дубора фиристодан"
+
+#: templates/cabinet/phone.html:16
+msgid "Send code"
+msgstr "Фиристодани рамз"
+
+#: templates/cabinet/phone.html:16
+msgid "sec"
+msgstr "сон"
+
+#: templates/cabinet/phone.html:21
+#, python-format
+msgid "Enter the code sent to %(phone)s"
+msgstr "Рамзеро, ки ба %(phone)s фиристода шуд, ворид кунед"
+
+#: templates/cabinet/phone.html:23 templates/dashboard/payments.html:21
+msgid "Confirm"
+msgstr "Тасдиқ кардан"
+
+#: templates/cabinet/phone.html:24
+#, python-format
+msgid "The code is valid until %(t)s."
+msgstr "Рамз то %(t)s эътибор дорад."
+
+#: templates/cabinet/phone.html:29
+msgid "Why verify your phone?"
+msgstr "Чаро телефонро тасдиқ кардан лозим?"
+
+#: templates/cabinet/phone.html:31
+msgid "Order status and delivery SMS notifications"
+msgstr "SMS дар бораи ҳолати фармоиш ва расонидан"
+
+#: templates/cabinet/phone.html:32
+msgid "Faster order confirmation"
+msgstr "Тасдиқи зудтари фармоишҳо"
+
+#: templates/cabinet/phone.html:33
+msgid "Account protection"
+msgstr "Ҳифзи ҳисоб"
+
+#: templates/cabinet/phone.html:36
+msgid ""
+"The code is valid for 5 minutes. After 5 wrong attempts the code is blocked."
+" Codes are stored only in hashed form."
+msgstr ""
+"Рамз 5 дақиқа эътибор дорад. Пас аз 5 кӯшиши нодуруст рамз баста мешавад. "
+"Рамзҳо танҳо дар шакли хеш нигоҳ дошта мешаванд."
+
+#: templates/cabinet/profile.html:4
+#, python-format
+msgid "Hello, %(name)s!"
+msgstr "Салом, %(name)s!"
+
+#: templates/cabinet/profile.html:6
+msgid "Active orders"
+msgstr "Фармоишҳои фаъол"
+
+#: templates/cabinet/profile.html:7
+msgid "Total orders"
+msgstr "Ҳамагӣ фармоишҳо"
+
+#: templates/cabinet/profile.html:14
+msgid "Personal details"
+msgstr "Маълумоти шахсӣ"
+
+#: templates/cabinet/profile.html:17
+msgid "Email"
+msgstr "Email"
+
+#: templates/cabinet/profile.html:18
+msgid "Change"
+msgstr "Иваз кардан"
+
+#: templates/cabinet/profile.html:20 templates/cabinet/settings.html:23
+msgid "Change password"
+msgstr "Иваз кардани парол"
+
+#: templates/cabinet/profile.html:27
+msgid "Verified"
+msgstr "Тасдиқ шудааст"
+
+#: templates/cabinet/profile.html:28
+msgid "Not verified"
+msgstr "Тасдиқ нашудааст"
+
+#: templates/cabinet/profile.html:29
+msgid "Change number"
+msgstr "Иваз кардани рақам"
+
+#: templates/cabinet/profile.html:29
+msgid "Verify by SMS"
+msgstr "Тасдиқ тавассути SMS"
+
+#: templates/cabinet/profile.html:32
+msgid "Recent orders"
+msgstr "Фармоишҳои охирин"
+
+#: templates/cabinet/profile.html:32 templates/catalog/list.html:22
+#: templates/dashboard/deliveries.html:5 templates/dashboard/payments.html:8
+msgid "All"
+msgstr "Ҳама"
+
+#: templates/cabinet/profile.html:34
+msgid "You have no orders yet."
+msgstr "Шумо ҳанӯз фармоиш надоред."
+
+#: templates/cabinet/settings.html:13
+msgid ""
+"The colour is applied instantly; press Save to keep it in your account."
+msgstr ""
+"Ранг фавран татбиқ мешавад; барои нигоҳ доштан дар ҳисоб «Нигоҳ доштан»-ро "
+"пахш кунед."
+
+#: templates/cabinet/settings.html:21
+msgid "Security"
+msgstr "Амният"
+
+#: templates/cabinet/settings.html:24
+msgid "Email addresses"
+msgstr "Суроғаҳои email"
+
+#: templates/cabinet/settings.html:25
+msgid "Connected accounts"
+msgstr "Ҳисобҳои пайвастшуда"
+
+#: templates/cart/_summary.html:2 templates/orders/checkout.html:51
+msgid "Your order"
+msgstr "Фармоиши шумо"
+
+#: templates/cart/_summary.html:3 templates/dashboard/order_detail.html:37
+#: templates/orders/detail.html:38
+msgid "Items"
+msgstr "Молҳо"
+
+#: templates/cart/_summary.html:4 templates/dashboard/order_detail.html:40
+#: templates/orders/checkout.html:59 templates/orders/detail.html:41
+#: templates/orders/detail.html:60
+msgid "Delivery"
+msgstr "Расонидан"
+
+#: templates/cart/_summary.html:4
+msgid "at checkout"
+msgstr "ҳангоми расмикунӣ"
+
+#: templates/cart/_summary.html:5 templates/dashboard/order_detail.html:41
+#: templates/dashboard/orders.html:14 templates/orders/checkout.html:60
+#: templates/orders/detail.html:42
+msgid "Total"
+msgstr "Ҳамагӣ"
+
+#: templates/cart/_summary.html:6
+msgid ""
+"Some items are not available in the requested quantity. Reduce the quantity "
+"or remove them."
+msgstr ""
+"Баъзе молҳо ба миқдори лозимӣ мавҷуд нестанд. Миқдорро кам кунед ё онҳоро "
+"хориҷ кунед."
+
+#: templates/cart/_summary.html:7
+msgid "Proceed to checkout"
+msgstr "Ба расмикунӣ гузаштан"
+
+#: templates/cart/_summary.html:8
+msgid "You will be asked to sign in — your cart will be kept."
+msgstr "Ворид шудан лозим мешавад — сабад нигоҳ дошта мешавад."
+
+#: templates/cart/cart.html:17
+msgid "Assembly and testing included"
+msgstr "Ҷамъоварӣ ва санҷиш дохил аст"
+
+#: templates/cart/cart.html:18
+#, python-format
+msgid "%(name)s: not enough in stock"
+msgstr "%(name)s: дар анбор кофӣ нест"
+
+#: templates/cart/cart.html:25 templates/dashboard/index.html:32
+msgid "pcs."
+msgstr "дона"
+
+#: templates/cart/cart.html:26 templates/catalog/product.html:40
+#: templates/includes/product_card.html:23
+msgid "In stock"
+msgstr "Дар анбор"
+
+#: templates/cart/cart.html:26
+#, python-format
+msgid "Available: %(n)s pcs."
+msgstr "Мавҷуд: %(n)s дона"
+
+#: templates/cart/cart.html:33 templates/catalog/product.html:44
+msgid "Quantity"
+msgstr "Миқдор"
+
+#: templates/cart/cart.html:41
+msgid "Continue shopping"
+msgstr "Идомаи харид"
+
+#: templates/cart/cart.html:48
+msgid "Your cart is empty"
+msgstr "Сабади шумо холӣ аст"
+
+#: templates/cart/cart.html:49
+msgid ""
+"Choose components in the catalog or assemble a PC in the 3D configurator."
+msgstr ""
+"Ҷузъҳоро аз каталог интихоб кунед ё компютерро дар конфигуратори 3D ҷамъ "
+"кунед."
+
+#: templates/cart/cart.html:51 templates/core/home.html:14
+msgid "View catalog"
+msgstr "Дидани каталог"
+
+#: templates/catalog/_results.html:3
+#, python-format
+msgid "%(n)s product found"
+msgid_plural "%(n)s products found"
+msgstr[0] "%(n)s мол ёфт шуд"
+msgstr[1] "%(n)s мол ёфт шуд"
+
+#: templates/catalog/_results.html:20
+msgid "Try changing the filters or the search query."
+msgstr "Филтрҳо ё дархости ҷустуҷӯро иваз кунед."
+
+#: templates/catalog/_results.html:21
+msgid "Reset filters"
+msgstr "Бекор кардани филтрҳо"
+
+#: templates/catalog/list.html:17
+msgid "Pick in the 3D configurator"
+msgstr "Интихоб дар конфигуратори 3D"
+
+#: templates/catalog/list.html:31
+msgid "Filters"
+msgstr "Филтрҳо"
+
+#: templates/catalog/list.html:38 templates/dashboard/products.html:15
+msgid "Price, TJS"
+msgstr "Нарх, смн"
+
+#: templates/catalog/list.html:40
+msgid "from"
+msgstr "аз"
+
+#: templates/catalog/list.html:40
+msgid "Minimum price"
+msgstr "Нархи ҳадди ақал"
+
+#: templates/catalog/list.html:41
+msgid "to"
+msgstr "то"
+
+#: templates/catalog/list.html:41
+msgid "Maximum price"
+msgstr "Нархи ҳадди аксар"
+
+#: templates/catalog/list.html:45
+msgid "In stock only"
+msgstr "Танҳо дар анбор"
+
+#: templates/catalog/list.html:50 templates/catalog/product.html:71
+msgid "Manufacturer"
+msgstr "Истеҳсолкунанда"
+
+#: templates/catalog/list.html:67
+msgid "Apply"
+msgstr "Татбиқ кардан"
+
+#: templates/catalog/product.html:18 templates/includes/product_card.html:5
+msgid "New"
+msgstr "Нав"
+
+#: templates/catalog/product.html:33
+#, python-format
+msgid "%(n)s review"
+msgid_plural "%(n)s reviews"
+msgstr[0] "%(n)s тақриз"
+msgstr[1] "%(n)s тақриз"
+
+#: templates/catalog/product.html:33
+msgid "No reviews yet"
+msgstr "Ҳанӯз тақриз нест"
+
+#: templates/catalog/product.html:40 templates/includes/product_card.html:23
+#, python-format
+msgid "Only %(n)s left"
+msgid_plural "Only %(n)s left"
+msgstr[0] "Танҳо %(n)s дона монд"
+msgstr[1] "Танҳо %(n)s дона монд"
+
+#: templates/catalog/product.html:45 templates/includes/product_card.html:28
+msgid "Add to cart"
+msgstr "Ба сабад"
+
+#: templates/catalog/product.html:46 templates/catalog/product.html:50
+#: templates/includes/product_card.html:8
+msgid "Add to favorites"
+msgstr "Ба писандидаҳо"
+
+#: templates/catalog/product.html:49
+msgid ""
+"This product is temporarily out of stock. Add it to favorites to keep track "
+"of it."
+msgstr ""
+"Мол муваққатан дар анбор нест. Онро ба писандидаҳо илова кунед, то гум "
+"накунед."
+
+#: templates/catalog/product.html:52
+msgid "Add to the 3D configurator"
+msgstr "Ба конфигуратори 3D илова кардан"
+
+#: templates/catalog/product.html:55
+#, python-format
+msgid "Warranty %(n)s month"
+msgid_plural "Warranty %(n)s months"
+msgstr[0] "Кафолат %(n)s моҳ"
+msgstr[1] "Кафолат %(n)s моҳ"
+
+#: templates/catalog/product.html:64 templates/dashboard/product_form.html:25
+msgid "Specifications"
+msgstr "Хусусиятҳо"
+
+#: templates/catalog/product.html:65
+msgid "Description"
+msgstr "Тавсиф"
+
+#: templates/catalog/product.html:66
+msgid "Reviews"
+msgstr "Тақризҳо"
+
+#: templates/catalog/product.html:84
+msgid "Verified purchase"
+msgstr "Хариди тасдиқшуда"
+
+#: templates/catalog/product.html:88
+msgid "No reviews yet. Be the first!"
+msgstr "Ҳанӯз тақриз нест. Аввалин бошед!"
+
+#: templates/catalog/product.html:92
+msgid "Edit your review"
+msgstr "Таҳрири тақриз"
+
+#: templates/catalog/product.html:92
+msgid "Write a review"
+msgstr "Навиштани тақриз"
+
+#: templates/catalog/product.html:96
+msgid "Publish"
+msgstr "Нашр кардан"
+
+#: templates/catalog/product.html:99
+msgid "Sign in to leave a review."
+msgstr "Барои навиштани тақриз ворид шавед."
+
+#: templates/catalog/product.html:110
+msgid "Similar products"
+msgstr "Молҳои монанд"
+
+#: templates/core/contacts.html:5
+msgid "We are happy to help you choose components and assemble a PC."
+msgstr ""
+"Мо бо хурсандӣ дар интихоби ҷузъҳо ва ҷамъ кардани компютер кӯмак мекунем."
+
+#: templates/core/contacts.html:8
+msgid "We reply within one business day"
+msgstr "Дар давоми як рӯзи корӣ ҷавоб медиҳем"
+
+#: templates/core/contacts.html:9
+msgid "Pickup and warranty service"
+msgstr "Гирифтани мустақим ва хизматрасонии кафолатӣ"
+
+#: templates/core/delivery.html:8 templates/dashboard/base.html:21
+#: templates/dashboard/cities.html:2 templates/dashboard/cities.html:4
+msgid "Delivery tariffs"
+msgstr "Тарифҳои расонидан"
+
+#: templates/core/delivery.html:10 templates/dashboard/cities.html:6
+msgid "Region"
+msgstr "Минтақа"
+
+#: templates/core/delivery.html:10
+msgid "Cost"
+msgstr "Арзиш"
+
+#: templates/core/delivery.html:10
+msgid "Time, days"
+msgstr "Мӯҳлат, рӯз"
+
+#: templates/core/delivery.html:13
+msgid "Free delivery in Dushanbe for orders over 5 000 TJS."
+msgstr "Расонидани ройгон дар Душанбе барои фармоишҳои аз 5 000 смн зиёд."
+
+#: templates/core/delivery.html:16
+msgid ""
+"Transfer the amount to the store's details and upload a photo of the "
+"receipt. The order is confirmed after the manager verifies the payment."
+msgstr ""
+"Маблағро ба реквизитҳои мағоза интиқол диҳед ва акси чекро бор кунед. "
+"Фармоиш пас аз санҷиши пардохт аз ҷониби менеҷер тасдиқ мешавад."
+
+#: templates/core/delivery.html:17
+msgid ""
+"The manager confirms the order by phone, the courier delivers it, and you "
+"pay in cash upon receipt."
+msgstr ""
+"Менеҷер фармоишро тавассути телефон тасдиқ мекунад, курер онро мерасонад ва "
+"шумо ҳангоми гирифтан нақд пардохт мекунед."
+
+#: templates/core/home.html:2
+msgid "Computers, laptops and PC components"
+msgstr "Компютерҳо, ноутбукҳо ва ҷузъҳо"
+
+#: templates/core/home.html:9
+msgid "New: interactive PC configurator"
+msgstr "Нав: конфигуратори интерактивии компютер"
+
+#: templates/core/home.html:10
+msgid "A computer"
+msgstr "Компютере,"
+
+#: templates/core/home.html:10
+msgid "worthy of you"
+msgstr "ки сазовори шумост"
+
+#: templates/core/home.html:11
+msgid ""
+"Processors, graphics cards, laptops and ready-made PCs with official "
+"warranty. Assemble your build in 3D — we check compatibility, assemble, test"
+" and deliver across Tajikistan."
+msgstr ""
+"Протсессорҳо, видеокартаҳо, ноутбукҳо ва компютерҳои тайёр бо кафолати "
+"расмӣ. Конфигуратсияро дар 3D ҷамъ кунед — мо мутобиқатро месанҷем, ҷамъ "
+"мекунем, санҷиш мегузаронем ва дар саросари Тоҷикистон мерасонем."
+
+#: templates/core/home.html:17
+msgid "products in stock"
+msgstr "мол дар анбор"
+
+#: templates/core/home.html:18
+msgid "online orders"
+msgstr "фармоишҳои онлайн"
+
+#: templates/core/home.html:19
+msgid "cities with delivery"
+msgstr "шаҳр бо расонидан"
+
+#: templates/core/home.html:25
+msgid "Drag to rotate"
+msgstr "Барои гардондан кашед"
+
+#: templates/core/home.html:36
+msgid "Popular categories"
+msgstr "Категорияҳои маъмул"
+
+#: templates/core/home.html:36
+msgid "Everything for building and upgrading your PC"
+msgstr "Ҳама чиз барои ҷамъоварӣ ва такмили компютер"
+
+#: templates/core/home.html:37 templates/dashboard/products.html:7
+msgid "All categories"
+msgstr "Ҳамаи категорияҳо"
+
+#: templates/core/home.html:41
+#, python-format
+msgid "%(n)s product"
+msgid_plural "%(n)s products"
+msgstr[0] "%(n)s мол"
+msgstr[1] "%(n)s мол"
+
+#: templates/core/home.html:51 templates/dashboard/index.html:31
+msgid "Popular products"
+msgstr "Молҳои маъмул"
+
+#: templates/core/home.html:51
+msgid "What our customers choose most often"
+msgstr "Он чи харидорони мо бештар интихоб мекунанд"
+
+#: templates/core/home.html:52 templates/core/home.html:96
+msgid "Show all"
+msgstr "Ҳамаро нишон додан"
+
+#: templates/core/home.html:64
+msgid "Assemble your PC in 3D"
+msgstr "Компютерро дар 3D ҷамъ кунед"
+
+#: templates/core/home.html:65
+msgid ""
+"Choose components — we instantly check socket, memory, dimensions and power "
+"supply."
+msgstr ""
+"Ҷузъҳоро интихоб кунед — мо фавран сокет, хотира, андозаҳо ва барқро "
+"месанҷем."
+
+#: templates/core/home.html:66
+msgid "Start building"
+msgstr "Оғози ҷамъоварӣ"
+
+#: templates/core/home.html:73
+#, python-format
+msgid "Discounts up to 15%% on selected components"
+msgstr "Тахфифҳо то 15%% ба ҷузъҳои интихобшуда"
+
+#: templates/core/home.html:74
+msgid "See offers"
+msgstr "Дидани пешниҳодҳо"
+
+#: templates/core/home.html:85
+msgid "Reduced prices while stocks last"
+msgstr "Нархҳои пастшуда то тамом шудани мол"
+
+#: templates/core/home.html:86
+msgid "All offers"
+msgstr "Ҳамаи пешниҳодҳо"
+
+#: templates/core/home.html:95
+msgid "New arrivals"
+msgstr "Навовардҳо"
+
+#: templates/core/home.html:95
+msgid "Latest hardware in our warehouse"
+msgstr "Молҳои навтарин дар анбори мо"
+
+#: templates/core/home.html:105
+msgid "Ready-made computers"
+msgstr "Компютерҳои тайёр"
+
+#: templates/core/home.html:105
+msgid "Assembled and stress-tested in our workshop"
+msgstr "Дар устохонаи мо ҷамъ ва санҷида шудаанд"
+
+#: templates/core/home.html:106
+msgid "All systems"
+msgstr "Ҳамаи системаҳо"
+
+#: templates/core/home.html:115
+msgid "Laptops"
+msgstr "Ноутбукҳо"
+
+#: templates/core/home.html:115
+msgid "For study, work and gaming"
+msgstr "Барои таҳсил, кор ва бозӣ"
+
+#: templates/core/home.html:116
+msgid "All laptops"
+msgstr "Ҳамаи ноутбукҳо"
+
+#: templates/core/home.html:124
+msgid "Why TECHSTORE"
+msgstr "Чаро TECHSTORE"
+
+#: templates/core/home.html:126
+msgid "Official warranty"
+msgstr "Кафолати расмӣ"
+
+#: templates/core/home.html:126
+msgid "From 12 to 36 months on every product, service in Dushanbe."
+msgstr "Аз 12 то 36 моҳ барои ҳар як мол, хизматрасонӣ дар Душанбе."
+
+#: templates/core/home.html:127
+msgid "Assembly & testing"
+msgstr "Ҷамъоварӣ ва санҷиш"
+
+#: templates/core/home.html:127
+msgid ""
+"We assemble your PC, route the cables and run stress tests before delivery."
+msgstr ""
+"Компютерро ҷамъ мекунем, кабелҳоро бодиққат мегузаронем ва пеш аз расонидан "
+"санҷиши стрессӣ мегузаронем."
+
+#: templates/core/home.html:128
+msgid ""
+"Dushanbe — next day, regions — 2–5 days. Free in Dushanbe for orders over 5 "
+"000 TJS."
+msgstr ""
+"Душанбе — рӯзи дигар, вилоятҳо — 2–5 рӯз. Дар Душанбе барои фармоишҳои аз 5 "
+"000 смн ройгон."
+
+#: templates/core/home.html:129
+msgid "Convenient payment"
+msgstr "Пардохти қулай"
+
+#: templates/core/home.html:129
+msgid "Bank transfer or cash upon receipt — choose what suits you."
+msgstr ""
+"Интиқоли бонкӣ ё нақд ҳангоми гирифтан — чӣ тавре ки ба шумо қулай аст."
+
+#: templates/dashboard/bank_accounts.html:2
+#: templates/dashboard/bank_accounts.html:4 templates/dashboard/base.html:20
+msgid "Payment details"
+msgstr "Реквизитҳои пардохт"
+
+#: templates/dashboard/bank_accounts.html:5
+msgid ""
+"These details are shown to customers who choose bank transfer. Customers' "
+"card data is never collected."
+msgstr ""
+"Ин реквизитҳоро харидороне мебинанд, ки интиқоли бонкиро интихоб кардаанд. "
+"Маълумоти корти харидорон ҳеҷ гоҳ ҷамъ карда намешавад."
+
+#: templates/dashboard/bank_accounts.html:8
+#: templates/dashboard/categories.html:6 templates/dashboard/cities.html:6
+#: templates/dashboard/cities.html:12 templates/dashboard/users.html:20
+msgid "Active"
+msgstr "Фаъол"
+
+#: templates/dashboard/bank_accounts.html:8
+msgid "Hidden"
+msgstr "Пинҳон"
+
+#: templates/dashboard/bank_accounts.html:9
+msgid ""
+"No payment details yet — customers will see a message asking them to contact"
+" the store."
+msgstr "Ҳанӯз реквизит нест — харидорон хоҳиши тамос бо мағозаро мебинанд."
+
+#: templates/dashboard/bank_accounts.html:10
+#: templates/dashboard/bank_accounts.html:13
+msgid "Add new"
+msgstr "Илова кардан"
+
+#: templates/dashboard/base.html:9 templates/dashboard/index.html:2
+#: templates/dashboard/index.html:4
+msgid "Overview"
+msgstr "Шарҳи умумӣ"
+
+#: templates/dashboard/base.html:10 templates/dashboard/index.html:7
+#: templates/dashboard/orders.html:2 templates/dashboard/orders.html:4
+#: templates/dashboard/users.html:12
+msgid "Orders"
+msgstr "Фармоишҳо"
+
+#: templates/dashboard/base.html:11 templates/dashboard/payments.html:2
+#: templates/dashboard/payments.html:4
+msgid "Receipt review"
+msgstr "Санҷиши чекҳо"
+
+#: templates/dashboard/base.html:13 templates/dashboard/deliveries.html:2
+#: templates/dashboard/deliveries.html:4
+msgid "Deliveries"
+msgstr "Расониданҳо"
+
+#: templates/dashboard/base.html:15 templates/dashboard/products.html:4
+msgid "Products, prices & stock"
+msgstr "Молҳо, нархҳо ва боқимонда"
+
+#: templates/dashboard/base.html:19 templates/dashboard/users.html:2
+#: templates/dashboard/users.html:4
+msgid "Users & roles"
+msgstr "Корбарон ва нақшҳо"
+
+#: templates/dashboard/categories.html:4
+msgid "Add category"
+msgstr "Илова кардани категория"
+
+#: templates/dashboard/categories.html:6
+msgid "Type"
+msgstr "Навъ"
+
+#: templates/dashboard/categories.html:6
+#: templates/dashboard/product_form.html:4 templates/dashboard/products.html:2
+msgid "Products"
+msgstr "Молҳо"
+
+#: templates/dashboard/category_form.html:2
+msgid "Category"
+msgstr "Категория"
+
+#: templates/dashboard/category_form.html:5
+msgid "New category"
+msgstr "Категорияи нав"
+
+#: templates/dashboard/cities.html:6 templates/dashboard/cities.html:10
+msgid "Cost, TJS"
+msgstr "Арзиш, смн"
+
+#: templates/dashboard/cities.html:6 templates/dashboard/cities.html:11
+msgid "Days"
+msgstr "Рӯз"
+
+#: templates/dashboard/cities.html:15
+msgid "Add city"
+msgstr "Илова кардани шаҳр"
+
+#: templates/dashboard/cities.html:17
+msgid "Add"
+msgstr "Илова кардан"
+
+#: templates/dashboard/deliveries.html:10
+msgid "date not set"
+msgstr "сана таъин нашудааст"
+
+#: templates/dashboard/deliveries.html:16
+msgid "No deliveries"
+msgstr "Расонидан нест"
+
+#: templates/dashboard/index.html:6
+msgid "Revenue (paid)"
+msgstr "Даромад (пардохтшуда)"
+
+#: templates/dashboard/index.html:6
+msgid "this month"
+msgstr "дар ин моҳ"
+
+#: templates/dashboard/index.html:7
+msgid "today"
+msgstr "имрӯз"
+
+#: templates/dashboard/index.html:8
+msgid "Users"
+msgstr "Корбарон"
+
+#: templates/dashboard/index.html:9
+msgid "Receipts to review"
+msgstr "Чекҳо барои санҷиш"
+
+#: templates/dashboard/index.html:9
+msgid "low stock"
+msgstr "дар анбор кам"
+
+#: templates/dashboard/index.html:13
+msgid "Paid revenue, last 14 days"
+msgstr "Даромади пардохтшуда, 14 рӯзи охир"
+
+#: templates/dashboard/index.html:17
+msgid "Orders by status"
+msgstr "Фармоишҳо аз рӯи ҳолат"
+
+#: templates/dashboard/index.html:23
+msgid "New orders"
+msgstr "Фармоишҳои нав"
+
+#: templates/dashboard/index.html:23
+msgid "All orders"
+msgstr "Ҳамаи фармоишҳо"
+
+#: templates/dashboard/index.html:26
+msgid "No new orders"
+msgstr "Фармоиши нав нест"
+
+#: templates/dashboard/index.html:33
+msgid "No sales yet"
+msgstr "Ҳанӯз фурӯш нест"
+
+#: templates/dashboard/index.html:36
+msgid "Low stock"
+msgstr "Дар анбор кам"
+
+#: templates/dashboard/index.html:38
+msgid "All good"
+msgstr "Ҳама хуб аст"
+
+#: templates/dashboard/order_detail.html:5
+msgid "Back"
+msgstr "Бозгашт"
+
+#: templates/dashboard/order_detail.html:13
+msgid "Payment verification"
+msgstr "Санҷиши пардохт"
+
+#: templates/dashboard/order_detail.html:17
+msgid "Open PDF"
+msgstr "Кушодани PDF"
+
+#: templates/dashboard/order_detail.html:18
+msgid "Receipt"
+msgstr "Чек"
+
+#: templates/dashboard/order_detail.html:19
+msgid "Customer note"
+msgstr "Эзоҳи харидор"
+
+#: templates/dashboard/order_detail.html:22
+msgid "The customer has not uploaded a receipt yet."
+msgstr "Харидор ҳанӯз чек бор накардааст."
+
+#: templates/dashboard/order_detail.html:23
+msgid "Amount due"
+msgstr "Маблағи пардохтшаванда"
+
+#: templates/dashboard/order_detail.html:26
+#: templates/dashboard/payments.html:20
+msgid "Comment (required to reject)"
+msgstr "Шарҳ (барои радкунӣ ҳатмӣ)"
+
+#: templates/dashboard/order_detail.html:28
+#: templates/dashboard/payments.html:21
+msgid "Confirm that the money has been received in the account?"
+msgstr "Тасдиқ мекунед, ки пул ба суратҳисоб ворид шуд?"
+
+#: templates/dashboard/order_detail.html:28
+msgid "Confirm payment"
+msgstr "Тасдиқи пардохт"
+
+#: templates/dashboard/order_detail.html:29
+#: templates/dashboard/payments.html:21
+msgid "Reject"
+msgstr "Рад кардан"
+
+#: templates/dashboard/order_detail.html:31
+msgid ""
+"Confirm only after you have checked that the money has actually arrived in "
+"the bank account."
+msgstr ""
+"Танҳо пас аз он тасдиқ кунед, ки пул воқеан ба суратҳисоби бонкӣ ворид "
+"шудааст."
+
+#: templates/dashboard/order_detail.html:33
+msgid "Reviewed by"
+msgstr "Санҷид"
+
+#: templates/dashboard/order_detail.html:39 templates/orders/checkout.html:58
+#: templates/orders/detail.html:40
+msgid "Goods"
+msgstr "Мол"
+
+#: templates/dashboard/order_detail.html:46
+msgid "Change status"
+msgstr "Тағйири ҳолат"
+
+#: templates/dashboard/order_detail.html:50
+msgid "Update status"
+msgstr "Навсозии ҳолат"
+
+#: templates/dashboard/order_detail.html:52
+msgid "Waiting for payment verification before the order can be confirmed."
+msgstr "Пеш аз тасдиқи фармоиш санҷиши пардохт лозим аст."
+
+#: templates/dashboard/order_detail.html:52
+msgid "No status changes are available."
+msgstr "Тағйири дастраси ҳолат нест."
+
+#: templates/dashboard/order_detail.html:54
+msgid "Confirm that the cash has been received from the customer?"
+msgstr "Гирифтани пули нақдро аз харидор тасдиқ мекунед?"
+
+#: templates/dashboard/order_detail.html:56
+msgid "Cash received"
+msgstr "Пули нақд гирифта шуд"
+
+#: templates/dashboard/order_detail.html:61
+msgid "Customer & delivery"
+msgstr "Харидор ва расонидан"
+
+#: templates/dashboard/order_detail.html:62 templates/orders/checkout.html:11
+#: templates/orders/detail.html:61 templates/payments/pay.html:25
+msgid "Recipient"
+msgstr "Гиранда"
+
+#: templates/dashboard/order_detail.html:65
+msgid "Delivery status"
+msgstr "Ҳолати расонидан"
+
+#: templates/dashboard/order_detail.html:69
+msgid "Save delivery"
+msgstr "Нигоҳ доштани расонидан"
+
+#: templates/dashboard/order_detail.html:74 templates/orders/detail.html:68
+msgid "Status history"
+msgstr "Таърихи ҳолатҳо"
+
+#: templates/dashboard/orders.html:6
+msgid "Number, phone, name, email"
+msgstr "Рақам, телефон, ном, email"
+
+#: templates/dashboard/orders.html:7
+msgid "All statuses"
+msgstr "Ҳамаи ҳолатҳо"
+
+#: templates/dashboard/orders.html:8
+msgid "Payment: all"
+msgstr "Пардохт: ҳама"
+
+#: templates/dashboard/orders.html:9
+msgid "Method: all"
+msgstr "Тарз: ҳама"
+
+#: templates/dashboard/orders.html:10
+msgid "Oldest"
+msgstr "Аввал кӯҳнаҳо"
+
+#: templates/dashboard/orders.html:10
+msgid "Total ↓"
+msgstr "Маблағ ↓"
+
+#: templates/dashboard/orders.html:10
+msgid "Total ↑"
+msgstr "Маблағ ↑"
+
+#: templates/dashboard/orders.html:11 templates/dashboard/users.html:9
+msgid "Find"
+msgstr "Ёфтан"
+
+#: templates/dashboard/orders.html:14 templates/orders/detail.html:2
+#: templates/orders/detail.html:6
+msgid "Order"
+msgstr "Фармоиш"
+
+#: templates/dashboard/orders.html:14 templates/dashboard/users.html:12
+msgid "Status"
+msgstr "Ҳолат"
+
+#: templates/dashboard/orders.html:14 templates/payments/pay.html:2
+#: templates/payments/pay.html:6
+msgid "Payment"
+msgstr "Пардохт"
+
+#: templates/dashboard/orders.html:21
+msgid "No orders found"
+msgstr "Фармоиш ёфт нашуд"
+
+#: templates/dashboard/payments.html:26
+msgid "No payments in this list"
+msgstr "Дар ин рӯйхат пардохт нест"
+
+#: templates/dashboard/product_form.html:2
+#: templates/dashboard/product_form.html:5
+msgid "New product"
+msgstr "Моли нав"
+
+#: templates/dashboard/product_form.html:10
+msgid "Main"
+msgstr "Асосӣ"
+
+#: templates/dashboard/product_form.html:14
+msgid "Descriptions"
+msgstr "Тавсифҳо"
+
+#: templates/dashboard/product_form.html:27
+#: templates/dashboard/products.html:11
+msgid "Name"
+msgstr "Ном"
+
+#: templates/dashboard/product_form.html:27
+msgid "Value"
+msgstr "Қимат"
+
+#: templates/dashboard/product_form.html:29
+#: templates/dashboard/product_form.html:48
+msgid "delete"
+msgstr "нест кардан"
+
+#: templates/dashboard/product_form.html:33
+msgid "3D configurator data"
+msgstr "Маълумот барои конфигуратори 3D"
+
+#: templates/dashboard/product_form.html:36
+msgid "Examples"
+msgstr "Намунаҳо"
+
+#: templates/dashboard/product_form.html:40
+msgid "Price & stock"
+msgstr "Нарх ва боқимонда"
+
+#: templates/dashboard/product_form.html:44
+msgid "Photos"
+msgstr "Аксҳо"
+
+#: templates/dashboard/product_form.html:50
+msgid "JPG, PNG or WEBP, up to 8 MB. Save to add more."
+msgstr "JPG, PNG ё WEBP, то 8 MB. Барои илова кардани боз нигоҳ доред."
+
+#: templates/dashboard/product_form.html:52
+msgid "Save product"
+msgstr "Нигоҳ доштани мол"
+
+#: templates/dashboard/products.html:4
+msgid "Add product"
+msgstr "Илова кардани мол"
+
+#: templates/dashboard/products.html:6
+msgid "Name or SKU"
+msgstr "Ном ё рамзи мол"
+
+#: templates/dashboard/products.html:8
+msgid "All brands"
+msgstr "Ҳамаи брендҳо"
+
+#: templates/dashboard/products.html:9
+msgid "Any stock"
+msgstr "Ҳар гуна боқимонда"
+
+#: templates/dashboard/products.html:9
+msgid "Low (≤3)"
+msgstr "Кам (≤3)"
+
+#: templates/dashboard/products.html:11
+msgid "Price ↑"
+msgstr "Нарх ↑"
+
+#: templates/dashboard/products.html:11
+msgid "Price ↓"
+msgstr "Нарх ↓"
+
+#: templates/dashboard/products.html:11
+msgid "Stock ↑"
+msgstr "Боқимонда ↑"
+
+#: templates/dashboard/products.html:11
+msgid "Best sellers"
+msgstr "Беҳтарин фурӯш"
+
+#: templates/dashboard/products.html:15
+msgid "Product"
+msgstr "Мол"
+
+#: templates/dashboard/products.html:15 templates/dashboard/products.html:20
+msgid "Old price"
+msgstr "Нархи пешина"
+
+#: templates/dashboard/products.html:15 templates/dashboard/products.html:21
+msgid "Stock"
+msgstr "Боқимонда"
+
+#: templates/dashboard/products.html:15 templates/dashboard/products.html:22
+msgid "Published"
+msgstr "Нашршуда"
+
+#: templates/dashboard/products.html:19
+msgid "Price"
+msgstr "Нарх"
+
+#: templates/dashboard/products.html:24
+msgid "View on site"
+msgstr "Дар сайт дидан"
+
+#: templates/dashboard/products.html:25
+msgid "No products found"
+msgstr "Мол ёфт нашуд"
+
+#: templates/dashboard/users.html:6
+msgid "Email, name or phone"
+msgstr "Email, ном ё телефон"
+
+#: templates/dashboard/users.html:7
+msgid "All roles"
+msgstr "Ҳамаи нақшҳо"
+
+#: templates/dashboard/users.html:7
+msgid "Customers"
+msgstr "Харидорон"
+
+#: templates/dashboard/users.html:7
+msgid "Managers"
+msgstr "Менеҷерон"
+
+#: templates/dashboard/users.html:7
+msgid "Couriers"
+msgstr "Курерҳо"
+
+#: templates/dashboard/users.html:7
+msgid "Administrators"
+msgstr "Маъмурон"
+
+#: templates/dashboard/users.html:8
+msgid "Most orders"
+msgstr "Бештарин фармоишҳо"
+
+#: templates/dashboard/users.html:12
+msgid "User"
+msgstr "Корбар"
+
+#: templates/dashboard/users.html:19
+msgid "You"
+msgstr "Шумо"
+
+#: templates/dashboard/users.html:20
+msgid "Blocked"
+msgstr "Баста шудааст"
+
+#: templates/errors/403.html:2 templates/errors/403.html:7
+msgid "Access denied"
+msgstr "Дастрасӣ манъ аст"
+
+#: templates/errors/403.html:7
+msgid "You do not have permission to view this page."
+msgstr "Шумо барои дидани ин саҳифа иҷозат надоред."
+
+#: templates/errors/403.html:8 templates/errors/404.html:8
+#: templates/errors/500.html:8
+msgid "Go to the home page"
+msgstr "Ба саҳифаи асосӣ"
+
+#: templates/errors/404.html:2 templates/errors/404.html:7
+msgid "Page not found"
+msgstr "Саҳифа ёфт нашуд"
+
+#: templates/errors/404.html:7
+msgid "The page you are looking for does not exist or has been moved."
+msgstr "Саҳифае, ки шумо меҷӯед, вуҷуд надорад ё кӯчонида шудааст."
+
+#: templates/errors/500.html:2 templates/errors/500.html:7
+msgid "Server error"
+msgstr "Хатои сервер"
+
+#: templates/errors/500.html:7
+msgid "Something went wrong on our side. We are already working on it."
+msgstr "Аз ҷониби мо хатогӣ рух дод. Мо аллакай дар ин бора кор мекунем."
+
+#: templates/includes/pagination.html:2
+msgid "Pages"
+msgstr "Саҳифаҳо"
+
+#: templates/includes/pagination.html:4
+msgid "Previous"
+msgstr "Қаблӣ"
+
+#: templates/includes/pagination.html:9
+msgid "Next"
+msgstr "Навбатӣ"
+
+#: templates/notifications/list.html:5
+msgid "Mark all as read"
+msgstr "Ҳамаро хондашуда қайд кардан"
+
+#: templates/notifications/list.html:16
+msgid "No notifications yet"
+msgstr "Ҳанӯз огоҳинома нест"
+
+#: templates/orders/checkout.html:2 templates/orders/checkout.html:5
+msgid "Checkout"
+msgstr "Расмикунии фармоиш"
+
+#: templates/orders/checkout.html:42
+msgid ""
+"Transfer to the store's bank card or account, then upload a photo of the "
+"receipt. The order is confirmed after a manager verifies the payment."
+msgstr ""
+"Маблағро ба корт ё суратҳисоби мағоза интиқол диҳед ва акси чекро бор кунед."
+" Фармоиш пас аз санҷиши пардохт аз ҷониби менеҷер тасдиқ мешавад."
+
+#: templates/orders/checkout.html:42
+msgid ""
+"Pay the courier in cash when you receive the order. A manager will call you "
+"to confirm."
+msgstr ""
+"Ҳангоми гирифтани фармоиш ба курер нақд пардохт кунед. Менеҷер барои тасдиқ "
+"ба шумо занг мезанад."
+
+#: templates/orders/checkout.html:61
+msgid "Place order"
+msgstr "Фармоиш додан"
+
+#: templates/orders/checkout.html:62
+msgid ""
+"Prices of all items, including PC builds, are fixed at the moment the order "
+"is placed."
+msgstr ""
+"Нархи ҳамаи мавқеҳо, аз ҷумла ҷамъовариҳои компютер, дар лаҳзаи расмикунии "
+"фармоиш собит мешаванд."
+
+#: templates/orders/checkout.html:76
+msgid "TJS"
+msgstr "смн"
+
+#: templates/orders/checkout.html:81 templates/orders/detail.html:41
+msgid "Free"
+msgstr "Ройгон"
+
+#: templates/orders/checkout.html:83
+msgid "Delivery time:"
+msgstr "Мӯҳлати расонидан:"
+
+#: templates/orders/checkout.html:83
+msgid "days"
+msgstr "рӯз"
+
+#: templates/orders/detail.html:8
+msgid "Placed"
+msgstr "Расмӣ шуд"
+
+#: templates/orders/detail.html:26
+msgid ""
+"The payment was not confirmed. Please check the details and upload a new "
+"receipt."
+msgstr "Пардохт тасдиқ нашуд. Реквизитҳоро санҷед ва чеки навро бор кунед."
+
+#: templates/orders/detail.html:26
+msgid "The order is awaiting payment by bank transfer."
+msgstr "Фармоиш интизори пардохт тавассути интиқоли бонкӣ аст."
+
+#: templates/orders/detail.html:27
+msgid "Pay and upload receipt"
+msgstr "Пардохт ва бор кардани чек"
+
+#: templates/orders/detail.html:30
+msgid ""
+"Receipt received — the manager is verifying the payment. The order will be "
+"confirmed only after the money is received."
+msgstr ""
+"Чек гирифта шуд — менеҷер пардохтро месанҷад. Фармоиш танҳо пас аз ворид "
+"шудани пул тасдиқ мешавад."
+
+#: templates/orders/detail.html:32
+msgid "Payment in cash upon receipt. Please prepare the exact amount:"
+msgstr "Пардохти нақд ҳангоми гирифтан. Лутфан маблағро омода кунед:"
+
+#: templates/orders/detail.html:46
+msgid "Payment receipts"
+msgstr "Чекҳои пардохт"
+
+#: templates/orders/detail.html:64
+msgid "Planned delivery date"
+msgstr "Санаи нақшавии расонидан"
+
+#: templates/orders/detail.html:73
+msgid "Cancel this order?"
+msgstr "Ин фармоишро бекор кунем?"
+
+#: templates/orders/detail.html:73
+msgid "Cancel order"
+msgstr "Бекор кардани фармоиш"
+
+#: templates/payments/pay.html:7
+msgid "Payment by bank transfer"
+msgstr "Пардохт тавассути интиқоли бонкӣ"
+
+#: templates/payments/pay.html:8
+#, python-format
+msgid ""
+"Order %(num)s has been created. Transfer the amount using the details below "
+"and upload the receipt."
+msgstr ""
+"Фармоиши %(num)s сохта шуд. Маблағро ба реквизитҳои зер интиқол диҳед ва "
+"чекро бор кунед."
+
+#: templates/payments/pay.html:14
+msgid "Amount to pay"
+msgstr "Маблағи пардохт"
+
+#: templates/payments/pay.html:18
+msgid "Payment purpose / comment"
+msgstr "Таъиноти пардохт / шарҳ"
+
+#: templates/payments/pay.html:26
+msgid "Card number"
+msgstr "Рақами корт"
+
+#: templates/payments/pay.html:27
+msgid "Account number"
+msgstr "Рақами суратҳисоб"
+
+#: templates/payments/pay.html:28
+msgid "Phone for transfer"
+msgstr "Телефон барои интиқол"
+
+#: templates/payments/pay.html:32
+msgid ""
+"Payment details have not been configured by the store yet. Please contact us"
+" by phone — your order is saved."
+msgstr ""
+"Мағоза ҳанӯз реквизитҳои пардохтро танзим накардааст. Лутфан тавассути "
+"телефон бо мо тамос гиред — фармоиши шумо нигоҳ дошта шудааст."
+
+#: templates/payments/pay.html:35
+msgid "How to pay"
+msgstr "Чӣ тавр пардохт кардан"
+
+#: templates/payments/pay.html:37
+msgid "Open your bank's mobile app or visit a branch."
+msgstr "Барномаи мобилии бонкро кушоед ё ба филиал равед."
+
+#: templates/payments/pay.html:38
+msgid "Transfer the exact amount to the details above."
+msgstr "Маблағи дақиқро ба реквизитҳои боло интиқол диҳед."
+
+#: templates/payments/pay.html:39
+msgid "In the comment, specify the order number."
+msgstr "Дар шарҳ рақами фармоишро нишон диҳед."
+
+#: templates/payments/pay.html:40
+msgid "Take a screenshot or photo of the receipt and upload it on this page."
+msgstr "Аз чек скриншот ё акс гиред ва онро дар ин саҳифа бор кунед."
+
+#: templates/payments/pay.html:41
+msgid ""
+"The manager will verify the payment and confirm the order. You will receive "
+"a notification."
+msgstr ""
+"Менеҷер пардохтро месанҷад ва фармоишро тасдиқ мекунад. Шумо огоҳинома "
+"мегиред."
+
+#: templates/payments/pay.html:48
+msgid "Payment confirmation"
+msgstr "Тасдиқи пардохт"
+
+#: templates/payments/pay.html:52
+msgid "The previous receipt was rejected"
+msgstr "Чеки қаблӣ рад шуд"
+
+#: templates/payments/pay.html:54
+#, python-format
+msgid "The file is too large. Maximum size is %(max_mb)s MB."
+msgstr "Файл хеле калон аст. Андозаи ниҳоӣ — %(max_mb)s MB."
+
+#: templates/payments/pay.html:55
+msgid "Receipt file"
+msgstr "Файли чек"
+
+#: templates/payments/pay.html:57
+msgid "Upload a photo or screenshot of the receipt"
+msgstr "Акс ё скриншоти чекро бор кунед"
+
+#: templates/payments/pay.html:58
+#, python-format
+msgid "JPG, PNG, WEBP or PDF, up to %(max_mb)s MB"
+msgstr "JPG, PNG, WEBP ё PDF, то %(max_mb)s MB"
+
+#: templates/payments/pay.html:62
+msgid "Send for verification"
+msgstr "Барои санҷиш фиристодан"
+
+#: templates/payments/pay.html:64
+msgid ""
+"Uploading a receipt does not mean the payment is received: the order is "
+"confirmed only after a manager checks the transfer. We never ask for your "
+"card details."
+msgstr ""
+"Бор кардани чек маънои гирифтани пардохтро надорад: фармоиш танҳо пас аз "
+"санҷиши интиқол аз ҷониби менеҷер тасдиқ мешавад. Мо ҳеҷ гоҳ маълумоти корти"
+" шуморо намепурсем."
+
+#: templates/payments/pay.html:67
+msgid ""
+"The manager is checking your payment. This usually takes up to 2 hours "
+"during working hours."
+msgstr ""
+"Менеҷер пардохти шуморо месанҷад. Одатан ин дар вақти корӣ то 2 соат вақт "
+"мегирад."
+
+#: templates/payments/pay.html:69
+msgid "Payment confirmed. Thank you!"
+msgstr "Пардохт тасдиқ шуд. Ташаккур!"
+
+#: templates/payments/pay.html:71
+msgid "Uploaded receipts"
+msgstr "Чекҳои боршуда"
+
+#: templates/payments/pay.html:73
+msgid "Go to order"
+msgstr "Ба фармоиш гузаштан"

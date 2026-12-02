@@ -1,0 +1,3534 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 13:23+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: apps/accounts/admin.py:21
+msgid "Personal info"
+msgstr ""
+
+#: apps/accounts/admin.py:22
+msgid "Permissions"
+msgstr ""
+
+#: apps/accounts/admin.py:23
+msgid "Important dates"
+msgstr ""
+
+#: apps/accounts/forms.py:28 apps/orders/forms.py:11
+msgid "First name"
+msgstr ""
+
+#: apps/accounts/forms.py:30 apps/orders/forms.py:13
+msgid "Last name"
+msgstr ""
+
+#: apps/accounts/forms.py:32
+msgid "Phone (optional)"
+msgstr ""
+
+#: apps/accounts/forms.py:65 templates/cabinet/profile.html:25
+msgid "Phone number"
+msgstr ""
+
+#: apps/accounts/forms.py:69 templates/cabinet/phone.html:22
+msgid "Code from SMS"
+msgstr ""
+
+#: apps/accounts/forms.py:74 apps/orders/forms.py:15
+#: templates/core/contacts.html:7 templates/dashboard/users.html:12
+msgid "Phone"
+msgstr ""
+
+#: apps/accounts/forms.py:79 apps/orders/forms.py:23
+msgid "e.g. near the Sadbarg shopping center"
+msgstr ""
+
+#: apps/accounts/models.py:37
+msgid "email address"
+msgstr ""
+
+#: apps/accounts/models.py:38 apps/accounts/models.py:102
+#: apps/orders/models.py:52
+msgid "phone"
+msgstr ""
+
+#: apps/accounts/models.py:39
+msgid "phone verified"
+msgstr ""
+
+#: apps/accounts/models.py:47
+msgid "user"
+msgstr ""
+
+#: apps/accounts/models.py:48
+msgid "users"
+msgstr ""
+
+#: apps/accounts/models.py:61
+msgid "Sand"
+msgstr ""
+
+#: apps/accounts/models.py:62
+msgid "Blue"
+msgstr ""
+
+#: apps/accounts/models.py:63
+msgid "Pink"
+msgstr ""
+
+#: apps/accounts/models.py:64
+msgid "Red"
+msgstr ""
+
+#: apps/accounts/models.py:65
+msgid "Purple"
+msgstr ""
+
+#: apps/accounts/models.py:66
+msgid "Orange"
+msgstr ""
+
+#: apps/accounts/models.py:67
+msgid "Green"
+msgstr ""
+
+#: apps/accounts/models.py:68
+msgid "Turquoise"
+msgstr ""
+
+#: apps/accounts/models.py:69
+msgid "Monochrome"
+msgstr ""
+
+#: apps/accounts/models.py:77
+msgid "Dark"
+msgstr ""
+
+#: apps/accounts/models.py:78
+msgid "Light"
+msgstr ""
+
+#: apps/accounts/models.py:81
+msgid "language"
+msgstr ""
+
+#: apps/accounts/models.py:82
+msgid "theme"
+msgstr ""
+
+#: apps/accounts/models.py:83
+msgid "colour scheme"
+msgstr ""
+
+#: apps/accounts/models.py:84
+msgid "date of birth"
+msgstr ""
+
+#: apps/accounts/models.py:85
+msgid "email notifications"
+msgstr ""
+
+#: apps/accounts/models.py:86
+msgid "SMS notifications"
+msgstr ""
+
+#: apps/accounts/models.py:89
+msgid "user profile"
+msgstr ""
+
+#: apps/accounts/models.py:90
+msgid "user profiles"
+msgstr ""
+
+#: apps/accounts/models.py:100
+msgid "label"
+msgstr ""
+
+#: apps/accounts/models.py:100
+msgid "e.g. Home, Office"
+msgstr ""
+
+#: apps/accounts/models.py:101 apps/payments/models.py:31
+msgid "recipient"
+msgstr ""
+
+#: apps/accounts/models.py:103 apps/core/models.py:39 apps/orders/models.py:54
+msgid "city"
+msgstr ""
+
+#: apps/accounts/models.py:104 apps/orders/models.py:55
+msgid "district / microdistrict"
+msgstr ""
+
+#: apps/accounts/models.py:105 apps/orders/models.py:56
+msgid "street, house"
+msgstr ""
+
+#: apps/accounts/models.py:106 apps/orders/models.py:57
+msgid "apartment / office"
+msgstr ""
+
+#: apps/accounts/models.py:107 apps/orders/models.py:58
+msgid "landmark"
+msgstr ""
+
+#: apps/accounts/models.py:108
+msgid "default address"
+msgstr ""
+
+#: apps/accounts/models.py:112
+msgid "address"
+msgstr ""
+
+#: apps/accounts/models.py:113
+msgid "addresses"
+msgstr ""
+
+#: apps/accounts/models.py:146
+msgid "phone verification"
+msgstr ""
+
+#: apps/accounts/models.py:147
+msgid "phone verifications"
+msgstr ""
+
+#: apps/accounts/phone.py:55
+msgid ""
+"SMS service is not connected yet. Please try again later or contact support."
+msgstr ""
+
+#: apps/accounts/phone.py:61
+#, python-format
+msgid "Please wait %(sec)s seconds before requesting a new code."
+msgstr ""
+
+#: apps/accounts/phone.py:69
+msgid "Too many code requests. Please try again in an hour."
+msgstr ""
+
+#: apps/accounts/phone.py:82
+#, python-format
+msgid "%(store)s verification code: %(code)s. Do not share it with anyone."
+msgstr ""
+
+#: apps/accounts/phone.py:91
+#, python-format
+msgid "Could not send SMS: %(err)s"
+msgstr ""
+
+#: apps/accounts/phone.py:105
+msgid "No active code. Request a new code."
+msgstr ""
+
+#: apps/accounts/phone.py:109
+msgid "The code has expired. Request a new code."
+msgstr ""
+
+#: apps/accounts/phone.py:113 apps/accounts/phone.py:129
+msgid "Too many wrong attempts. Request a new code."
+msgstr ""
+
+#: apps/accounts/phone.py:131
+#, python-format
+msgid "Wrong code. Attempts left: %(n)s."
+msgstr ""
+
+#: apps/accounts/views.py:35
+msgid "Your data has been saved."
+msgstr ""
+
+#: apps/accounts/views.py:70
+msgid ""
+"Development mode: SMS provider is not connected, no SMS was sent. The code "
+"was written to the server log."
+msgstr ""
+
+#: apps/accounts/views.py:73
+#, python-format
+msgid "We have sent a 6-digit code to %(phone)s."
+msgstr ""
+
+#: apps/accounts/views.py:85
+msgid "Phone number confirmed."
+msgstr ""
+
+#: apps/accounts/views.py:108
+msgid "Address saved."
+msgstr ""
+
+#: apps/accounts/views.py:129
+msgid "Address deleted."
+msgstr ""
+
+#: apps/accounts/views.py:149
+msgid "Settings saved."
+msgstr ""
+
+#: apps/builder/compatibility.py:127
+#, python-format
+msgid "Processor socket %(cpu)s does not match motherboard socket %(mb)s."
+msgstr ""
+
+#: apps/builder/compatibility.py:132
+#, python-format
+msgid "Memory type %(ram)s is not supported by the motherboard (%(mb)s)."
+msgstr ""
+
+#: apps/builder/compatibility.py:140
+#, python-format
+msgid "Too many memory modules: %(n)s, the motherboard has %(s)s slots."
+msgstr ""
+
+#: apps/builder/compatibility.py:146
+#, python-format
+msgid "Total memory %(t)s GB exceeds the motherboard maximum of %(m)s GB."
+msgstr ""
+
+#: apps/builder/compatibility.py:154
+#, python-format
+msgid "The %(ff)s motherboard does not fit in this case (supports: %(list)s)."
+msgstr ""
+
+#: apps/builder/compatibility.py:161
+#, python-format
+msgid ""
+"The graphics card (%(l)s mm) is longer than the case allows (%(m)s mm)."
+msgstr ""
+
+#: apps/builder/compatibility.py:166
+msgid "The motherboard has no M.2 slot for an NVMe SSD."
+msgstr ""
+
+#: apps/builder/compatibility.py:172
+#, python-format
+msgid "The cooler does not support socket %(s)s."
+msgstr ""
+
+#: apps/builder/compatibility.py:176
+#, python-format
+msgid ""
+"The cooler is rated for %(r)s W, the processor can dissipate up to %(t)s W —"
+" expect throttling."
+msgstr ""
+
+#: apps/builder/compatibility.py:184
+#, python-format
+msgid "The cooler (%(h)s mm) is taller than the case allows (%(m)s mm)."
+msgstr ""
+
+#: apps/builder/compatibility.py:191
+#, python-format
+msgid "The case does not support a %(r)s mm radiator."
+msgstr ""
+
+#: apps/builder/compatibility.py:212
+#, python-format
+msgid ""
+"The power supply (%(w)s W) is weaker than the estimated consumption (%(p)s "
+"W)."
+msgstr ""
+
+#: apps/builder/compatibility.py:216
+#, python-format
+msgid ""
+"The power supply (%(w)s W) has little headroom. Recommended: %(r)s W or "
+"more."
+msgstr ""
+
+#: apps/builder/compatibility.py:221
+msgid "This processor has no integrated graphics — add a graphics card."
+msgstr ""
+
+#: apps/builder/compatibility.py:224
+msgid "This processor is sold without a cooler — choose a cooling system."
+msgstr ""
+
+#: apps/builder/compatibility.py:228
+#, python-format
+msgid "Choose a component: %(slot)s."
+msgstr ""
+
+#: apps/builder/compatibility.py:235
+#, python-format
+msgid "%(name)s is out of stock."
+msgstr ""
+
+#: apps/builder/models.py:12 apps/catalog/models.py:19
+msgid "Processor"
+msgstr ""
+
+#: apps/builder/models.py:13 apps/catalog/models.py:20
+msgid "Graphics card"
+msgstr ""
+
+#: apps/builder/models.py:14 apps/catalog/models.py:21
+msgid "Motherboard"
+msgstr ""
+
+#: apps/builder/models.py:15 apps/catalog/models.py:22
+msgid "Memory"
+msgstr ""
+
+#: apps/builder/models.py:16 apps/catalog/models.py:23
+msgid "SSD"
+msgstr ""
+
+#: apps/builder/models.py:17 apps/catalog/models.py:25
+msgid "Power supply"
+msgstr ""
+
+#: apps/builder/models.py:18 apps/catalog/models.py:26
+msgid "Case"
+msgstr ""
+
+#: apps/builder/models.py:19 apps/catalog/models.py:27
+msgid "Cooling"
+msgstr ""
+
+#: apps/builder/models.py:27
+msgid "Saved"
+msgstr ""
+
+#: apps/builder/models.py:28
+msgid "In cart"
+msgstr ""
+
+#: apps/builder/models.py:29
+msgid "Ordered"
+msgstr ""
+
+#: apps/builder/models.py:35 apps/catalog/models.py:77
+#: apps/catalog/models.py:104
+msgid "name"
+msgstr ""
+
+#: apps/builder/models.py:36 apps/orders/models.py:44
+#: apps/orders/models.py:154 apps/payments/models.py:56
+#: apps/payments/models.py:84
+msgid "status"
+msgstr ""
+
+#: apps/builder/models.py:37
+msgid "estimated power, W"
+msgstr ""
+
+#: apps/builder/models.py:41 apps/orders/models.py:136
+#: templates/cart/cart.html:15 templates/orders/_items.html:11
+msgid "PC build"
+msgstr ""
+
+#: apps/builder/models.py:42 templates/cabinet/profile.html:8
+msgid "PC builds"
+msgstr ""
+
+#: apps/builder/models.py:78
+msgid "slot"
+msgstr ""
+
+#: apps/builder/models.py:80 apps/cart/models.py:48 apps/orders/models.py:134
+msgid "quantity"
+msgstr ""
+
+#: apps/builder/models.py:81
+msgid "price at the moment of saving"
+msgstr ""
+
+#: apps/builder/models.py:86
+msgid "build component"
+msgstr ""
+
+#: apps/builder/models.py:87
+msgid "build components"
+msgstr ""
+
+#: apps/builder/views.py:89 templates/builder/builder.html:28
+msgid "Not selected"
+msgstr ""
+
+#: apps/builder/views.py:89 templates/cabinet/builds.html:8
+msgid "W"
+msgstr ""
+
+#: apps/builder/views.py:89
+msgid "of"
+msgstr ""
+
+#: apps/builder/views.py:89
+msgid "Choose a power supply"
+msgstr ""
+
+#: apps/builder/views.py:90
+msgid "Choose components — compatibility is checked automatically."
+msgstr ""
+
+#: apps/builder/views.py:91
+msgid "All selected components are compatible."
+msgstr ""
+
+#: apps/builder/views.py:92
+msgid "Fix compatibility errors to continue."
+msgstr ""
+
+#: apps/builder/views.py:93
+msgid ""
+"Choose the required components: CPU, motherboard, memory, SSD, PSU, case."
+msgstr ""
+
+#: apps/builder/views.py:94 templates/catalog/_results.html:19
+msgid "Nothing found"
+msgstr ""
+
+#: apps/builder/views.py:94
+msgid "Selected"
+msgstr ""
+
+#: apps/builder/views.py:94 templates/catalog/product.html:40
+#: templates/dashboard/products.html:9 templates/includes/product_card.html:6
+#: templates/includes/product_card.html:23
+msgid "Out of stock"
+msgstr ""
+
+#: apps/builder/views.py:95 templates/base.html:195
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: apps/builder/views.py:96
+msgid "Clear the whole build?"
+msgstr ""
+
+#: apps/builder/views.py:97
+msgid ""
+"3D preview is not supported by this browser, but the configurator still "
+"works."
+msgstr ""
+
+#: apps/builder/views.py:159
+msgid "My PC"
+msgstr ""
+
+#: apps/builder/views.py:167
+msgid "Choose all required components first."
+msgstr ""
+
+#: apps/builder/views.py:169
+msgid "Fix compatibility errors before adding the build to cart."
+msgstr ""
+
+#: apps/builder/views.py:177 apps/builder/views.py:239
+msgid "The build has been added to your cart."
+msgstr ""
+
+#: apps/builder/views.py:184
+msgid "Sign in to save builds."
+msgstr ""
+
+#: apps/builder/views.py:189
+msgid "The build is empty."
+msgstr ""
+
+#: apps/builder/views.py:204
+msgid "Build saved to your account."
+msgstr ""
+
+#: apps/builder/views.py:225
+msgid "Build deleted."
+msgstr ""
+
+#: apps/builder/views.py:235
+msgid ""
+"This build has compatibility or availability problems. Open it in the "
+"configurator."
+msgstr ""
+
+#: apps/cart/models.py:22
+msgid "cart"
+msgstr ""
+
+#: apps/cart/models.py:23
+msgid "carts"
+msgstr ""
+
+#: apps/cart/models.py:60
+msgid "cart item"
+msgstr ""
+
+#: apps/cart/models.py:61
+msgid "cart items"
+msgstr ""
+
+#: apps/cart/views.py:34
+#, python-format
+msgid "Sorry, %(name)s is out of stock."
+msgstr ""
+
+#: apps/cart/views.py:38
+#, python-format
+msgid "%(name)s added to cart."
+msgstr ""
+
+#: apps/cart/views.py:88
+msgid "Item removed from cart."
+msgstr ""
+
+#: apps/catalog/filters.py:9 apps/catalog/filters.py:11
+msgid "Socket"
+msgstr ""
+
+#: apps/catalog/filters.py:9
+msgid "Cores"
+msgstr ""
+
+#: apps/catalog/filters.py:10
+msgid "GPU vendor"
+msgstr ""
+
+#: apps/catalog/filters.py:10
+msgid "Video memory, GB"
+msgstr ""
+
+#: apps/catalog/filters.py:11
+msgid "Form factor"
+msgstr ""
+
+#: apps/catalog/filters.py:11 apps/catalog/filters.py:12
+msgid "Memory type"
+msgstr ""
+
+#: apps/catalog/filters.py:12
+msgid "Kit capacity, GB"
+msgstr ""
+
+#: apps/catalog/filters.py:13
+msgid "Interface"
+msgstr ""
+
+#: apps/catalog/filters.py:13 apps/catalog/filters.py:14
+msgid "Capacity, GB"
+msgstr ""
+
+#: apps/catalog/filters.py:14
+msgid "Spindle speed, rpm"
+msgstr ""
+
+#: apps/catalog/filters.py:15
+msgid "Power, W"
+msgstr ""
+
+#: apps/catalog/filters.py:15
+msgid "Certificate"
+msgstr ""
+
+#: apps/catalog/filters.py:16
+msgid "Case type"
+msgstr ""
+
+#: apps/catalog/filters.py:17
+msgid "Cooler type"
+msgstr ""
+
+#: apps/catalog/filters.py:18
+msgid "Diagonal"
+msgstr ""
+
+#: apps/catalog/filters.py:18
+msgid "Refresh rate, Hz"
+msgstr ""
+
+#: apps/catalog/filters.py:18
+msgid "Panel"
+msgstr ""
+
+#: apps/catalog/filters.py:19
+msgid "Switches"
+msgstr ""
+
+#: apps/catalog/filters.py:19 apps/catalog/filters.py:20
+msgid "Connection"
+msgstr ""
+
+#: apps/catalog/filters.py:21 apps/catalog/filters.py:22
+#: apps/catalog/filters.py:23 apps/catalog/filters.py:24
+#: apps/catalog/filters.py:25
+msgid "Memory, GB"
+msgstr ""
+
+#: apps/catalog/filters.py:21
+msgid "Screen"
+msgstr ""
+
+#: apps/catalog/filters.py:22 apps/catalog/filters.py:23
+msgid "Graphics"
+msgstr ""
+
+#: apps/catalog/filters.py:36
+msgid "Popular"
+msgstr ""
+
+#: apps/catalog/filters.py:37 templates/dashboard/orders.html:10
+#: templates/dashboard/products.html:11 templates/dashboard/users.html:8
+msgid "Newest"
+msgstr ""
+
+#: apps/catalog/filters.py:38 templates/builder/builder.html:37
+msgid "Cheaper first"
+msgstr ""
+
+#: apps/catalog/filters.py:39 templates/builder/builder.html:37
+msgid "More expensive first"
+msgstr ""
+
+#: apps/catalog/filters.py:40
+msgid "Top rated"
+msgstr ""
+
+#: apps/catalog/forms.py:8
+msgid "Rating"
+msgstr ""
+
+#: apps/catalog/models.py:24
+msgid "HDD"
+msgstr ""
+
+#: apps/catalog/models.py:28
+msgid "Monitor"
+msgstr ""
+
+#: apps/catalog/models.py:29
+msgid "Keyboard"
+msgstr ""
+
+#: apps/catalog/models.py:30
+msgid "Mouse"
+msgstr ""
+
+#: apps/catalog/models.py:31
+msgid "Gaming PC"
+msgstr ""
+
+#: apps/catalog/models.py:32
+msgid "Office PC"
+msgstr ""
+
+#: apps/catalog/models.py:33
+msgid "Laptop"
+msgstr ""
+
+#: apps/catalog/models.py:34
+msgid "Gaming laptop"
+msgstr ""
+
+#: apps/catalog/models.py:35
+msgid "Workstation"
+msgstr ""
+
+#: apps/catalog/models.py:39 templates/base.html:101 templates/base.html:128
+msgid "Components & peripherals"
+msgstr ""
+
+#: apps/catalog/models.py:40 templates/base.html:105 templates/base.html:130
+msgid "Ready-made systems"
+msgstr ""
+
+#: apps/catalog/models.py:44 apps/catalog/models.py:78
+#: apps/catalog/models.py:105
+msgid "slug"
+msgstr ""
+
+#: apps/catalog/models.py:45
+msgid "type"
+msgstr ""
+
+#: apps/catalog/models.py:46
+msgid "group"
+msgstr ""
+
+#: apps/catalog/models.py:47 apps/catalog/models.py:213 apps/core/models.py:26
+msgid "name (Tajik)"
+msgstr ""
+
+#: apps/catalog/models.py:48 apps/catalog/models.py:214 apps/core/models.py:27
+msgid "name (Russian)"
+msgstr ""
+
+#: apps/catalog/models.py:49 apps/catalog/models.py:215 apps/core/models.py:28
+msgid "name (English)"
+msgstr ""
+
+#: apps/catalog/models.py:50 apps/catalog/models.py:110
+msgid "description (Tajik)"
+msgstr ""
+
+#: apps/catalog/models.py:51 apps/catalog/models.py:111
+msgid "description (Russian)"
+msgstr ""
+
+#: apps/catalog/models.py:52 apps/catalog/models.py:112
+msgid "description (English)"
+msgstr ""
+
+#: apps/catalog/models.py:53
+msgid "icon"
+msgstr ""
+
+#: apps/catalog/models.py:53
+msgid "Bootstrap Icons name"
+msgstr ""
+
+#: apps/catalog/models.py:54 apps/catalog/models.py:196
+#: apps/catalog/models.py:219 apps/core/models.py:33 apps/orders/models.py:69
+#: apps/payments/models.py:39
+msgid "order"
+msgstr ""
+
+#: apps/catalog/models.py:55 apps/core/models.py:32 apps/payments/models.py:38
+msgid "active"
+msgstr ""
+
+#: apps/catalog/models.py:62 apps/catalog/models.py:102
+msgid "category"
+msgstr ""
+
+#: apps/catalog/models.py:63
+msgid "categories"
+msgstr ""
+
+#: apps/catalog/models.py:79
+msgid "country"
+msgstr ""
+
+#: apps/catalog/models.py:83 apps/catalog/models.py:103
+msgid "manufacturer"
+msgstr ""
+
+#: apps/catalog/models.py:84
+msgid "manufacturers"
+msgstr ""
+
+#: apps/catalog/models.py:106 apps/orders/models.py:132
+#: templates/catalog/product.html:30
+msgid "SKU"
+msgstr ""
+
+#: apps/catalog/models.py:107
+msgid "short description (Tajik)"
+msgstr ""
+
+#: apps/catalog/models.py:108
+msgid "short description (Russian)"
+msgstr ""
+
+#: apps/catalog/models.py:109
+msgid "short description (English)"
+msgstr ""
+
+#: apps/catalog/models.py:114
+msgid "price, TJS"
+msgstr ""
+
+#: apps/catalog/models.py:117
+msgid "old price, TJS"
+msgstr ""
+
+#: apps/catalog/models.py:118
+msgid "Filled in → the product is shown as a special offer"
+msgstr ""
+
+#: apps/catalog/models.py:120
+msgid "in stock"
+msgstr ""
+
+#: apps/catalog/models.py:121
+msgid "published"
+msgstr ""
+
+#: apps/catalog/models.py:122
+msgid "popular"
+msgstr ""
+
+#: apps/catalog/models.py:123
+msgid "new arrival"
+msgstr ""
+
+#: apps/catalog/models.py:124
+msgid "warranty, months"
+msgstr ""
+
+#: apps/catalog/models.py:127
+msgid "compatibility attributes"
+msgstr ""
+
+#: apps/catalog/models.py:128
+msgid "power draw, W"
+msgstr ""
+
+#: apps/catalog/models.py:130
+msgid "3D model (GLB/GLTF)"
+msgstr ""
+
+#: apps/catalog/models.py:132
+msgid "accent color"
+msgstr ""
+
+#: apps/catalog/models.py:133 apps/catalog/models.py:248
+msgid "rating"
+msgstr ""
+
+#: apps/catalog/models.py:134 apps/catalog/models.py:257
+msgid "reviews"
+msgstr ""
+
+#: apps/catalog/models.py:135 templates/dashboard/products.html:17
+msgid "sold"
+msgstr ""
+
+#: apps/catalog/models.py:144 apps/orders/models.py:131
+msgid "product"
+msgstr ""
+
+#: apps/catalog/models.py:145
+msgid "products"
+msgstr ""
+
+#: apps/catalog/models.py:194
+msgid "image"
+msgstr ""
+
+#: apps/catalog/models.py:195
+msgid "alt text"
+msgstr ""
+
+#: apps/catalog/models.py:198
+msgid "3D render"
+msgstr ""
+
+#: apps/catalog/models.py:199
+msgid ""
+"Generated studio render; replaced automatically when real photos are "
+"uploaded."
+msgstr ""
+
+#: apps/catalog/models.py:204
+msgid "product image"
+msgstr ""
+
+#: apps/catalog/models.py:205
+msgid "product images"
+msgstr ""
+
+#: apps/catalog/models.py:216
+msgid "value (Tajik)"
+msgstr ""
+
+#: apps/catalog/models.py:217
+msgid "value (Russian)"
+msgstr ""
+
+#: apps/catalog/models.py:218
+msgid "value (English)"
+msgstr ""
+
+#: apps/catalog/models.py:226
+msgid "specification"
+msgstr ""
+
+#: apps/catalog/models.py:227
+msgid "specifications"
+msgstr ""
+
+#: apps/catalog/models.py:241
+msgid "favorite"
+msgstr ""
+
+#: apps/catalog/models.py:242
+msgid "favorites"
+msgstr ""
+
+#: apps/catalog/models.py:249 apps/catalog/models.py:256
+msgid "review"
+msgstr ""
+
+#: apps/catalog/models.py:250
+msgid "verified purchase"
+msgstr ""
+
+#: apps/catalog/models.py:251
+msgid "approved"
+msgstr ""
+
+#: apps/catalog/views.py:59 templates/base.html:50 templates/base.html:155
+#: templates/base.html:181 templates/catalog/list.html:8
+#: templates/catalog/list.html:9
+msgid "Catalog"
+msgstr ""
+
+#: apps/catalog/views.py:61
+msgid "Search results"
+msgstr ""
+
+#: apps/catalog/views.py:94 templates/base.html:196
+msgid "Sign in to add products to favorites."
+msgstr ""
+
+#: apps/catalog/views.py:101
+msgid "Added to favorites"
+msgstr ""
+
+#: apps/catalog/views.py:101
+msgid "Removed from favorites"
+msgstr ""
+
+#: apps/catalog/views.py:130
+msgid "Thank you for your review!"
+msgstr ""
+
+#: apps/catalog/views.py:132
+msgid "Please check the review form."
+msgstr ""
+
+#: apps/core/models.py:8
+msgid "created"
+msgstr ""
+
+#: apps/core/models.py:9
+msgid "updated"
+msgstr ""
+
+#: apps/core/models.py:16
+msgid "Dushanbe"
+msgstr ""
+
+#: apps/core/models.py:17
+msgid "Sughd region"
+msgstr ""
+
+#: apps/core/models.py:18
+msgid "Khatlon region"
+msgstr ""
+
+#: apps/core/models.py:19
+msgid "Districts of Republican Subordination"
+msgstr ""
+
+#: apps/core/models.py:20
+msgid "Gorno-Badakhshan Autonomous Region"
+msgstr ""
+
+#: apps/core/models.py:29
+msgid "region"
+msgstr ""
+
+#: apps/core/models.py:30
+msgid "delivery cost, TJS"
+msgstr ""
+
+#: apps/core/models.py:31
+msgid "delivery time"
+msgstr ""
+
+#: apps/core/models.py:40
+msgid "cities"
+msgstr ""
+
+#: apps/core/validators.py:22
+#, python-format
+msgid "The file is too large. Maximum size is %(mb)s MB."
+msgstr ""
+
+#: apps/core/validators.py:34
+msgid "The file is not a valid image."
+msgstr ""
+
+#: apps/core/validators.py:38 apps/core/validators.py:46
+msgid "Allowed image formats: JPG, PNG, WEBP."
+msgstr ""
+
+#: apps/core/validators.py:40
+msgid "The image resolution is too large."
+msgstr ""
+
+#: apps/core/validators.py:59
+msgid "The file is not a valid PDF document."
+msgstr ""
+
+#: apps/core/validators.py:62
+msgid "Upload a JPG, PNG, WEBP image or a PDF file."
+msgstr ""
+
+#: apps/core/validators.py:76
+msgid "Upload a GLB or GLTF 3D model."
+msgstr ""
+
+#: apps/core/validators.py:96
+msgid "Enter a valid Tajikistan phone number, e.g. +992 90 123 4567."
+msgstr ""
+
+#: apps/dashboard/forms.py:65
+msgid "New status"
+msgstr ""
+
+#: apps/dashboard/forms.py:66 apps/payments/forms.py:15
+#: templates/dashboard/order_detail.html:20
+#: templates/dashboard/order_detail.html:64 templates/orders/detail.html:53
+#: templates/orders/detail.html:65
+msgid "Comment"
+msgstr ""
+
+#: apps/dashboard/forms.py:86 templates/dashboard/orders.html:14
+msgid "Customer"
+msgstr ""
+
+#: apps/dashboard/forms.py:86
+msgid "Manager"
+msgstr ""
+
+#: apps/dashboard/forms.py:86
+msgid "Courier"
+msgstr ""
+
+#: apps/dashboard/forms.py:87
+msgid "Administrator"
+msgstr ""
+
+#: apps/dashboard/forms.py:88 templates/dashboard/users.html:12
+msgid "Role"
+msgstr ""
+
+#: apps/dashboard/views.py:146
+msgid "Order status updated."
+msgstr ""
+
+#: apps/dashboard/views.py:150 apps/orders/services.py:184
+msgid "This status change is not allowed."
+msgstr ""
+
+#: apps/dashboard/views.py:163
+msgid "Payment confirmed."
+msgstr ""
+
+#: apps/dashboard/views.py:166
+msgid "Payment rejected. The customer has been notified."
+msgstr ""
+
+#: apps/dashboard/views.py:178
+msgid "Cash payment marked as received."
+msgstr ""
+
+#: apps/dashboard/views.py:194
+msgid "Delivery details saved."
+msgstr ""
+
+#: apps/dashboard/views.py:196
+msgid "Please check the delivery form."
+msgstr ""
+
+#: apps/dashboard/views.py:242
+msgid "Saved."
+msgstr ""
+
+#: apps/dashboard/views.py:244
+msgid "Please check the form."
+msgstr ""
+
+#: apps/dashboard/views.py:288
+msgid "Invalid price"
+msgstr ""
+
+#: apps/dashboard/views.py:293
+msgid "Invalid old price"
+msgstr ""
+
+#: apps/dashboard/views.py:297
+msgid "Invalid stock"
+msgstr ""
+
+#: apps/dashboard/views.py:303
+#, python-format
+msgid "%(name)s updated."
+msgstr ""
+
+#: apps/dashboard/views.py:319
+msgid "Product saved."
+msgstr ""
+
+#: apps/dashboard/views.py:337
+msgid "Category saved."
+msgstr ""
+
+#: apps/dashboard/views.py:373
+msgid "You cannot change your own role or status."
+msgstr ""
+
+#: apps/dashboard/views.py:376 apps/orders/services.py:252
+#: apps/payments/services.py:26 apps/payments/services.py:47
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: apps/dashboard/views.py:393
+#, python-format
+msgid "User %(email)s updated."
+msgstr ""
+
+#: apps/dashboard/views.py:404
+msgid "Payment details saved."
+msgstr ""
+
+#: apps/notifications/models.py:8
+msgid "Registration"
+msgstr ""
+
+#: apps/notifications/models.py:9
+msgid "Phone verified"
+msgstr ""
+
+#: apps/notifications/models.py:10
+msgid "Order created"
+msgstr ""
+
+#: apps/notifications/models.py:11
+msgid "Order status changed"
+msgstr ""
+
+#: apps/notifications/models.py:12 apps/notifications/services.py:37
+#: apps/orders/models.py:16
+msgid "Payment confirmed"
+msgstr ""
+
+#: apps/notifications/models.py:13
+msgid "Payment rejected"
+msgstr ""
+
+#: apps/notifications/models.py:14
+msgid "Order shipped"
+msgstr ""
+
+#: apps/notifications/models.py:15
+msgid "Order delivered"
+msgstr ""
+
+#: apps/notifications/models.py:29
+msgid "notification"
+msgstr ""
+
+#: apps/notifications/models.py:30
+msgid "notifications"
+msgstr ""
+
+#: apps/notifications/services.py:27
+#, python-format
+msgid "Welcome to %(store)s!"
+msgstr ""
+
+#: apps/notifications/services.py:28
+msgid ""
+"Your account has been created. Build your dream PC in our 3D configurator."
+msgstr ""
+
+#: apps/notifications/services.py:31
+msgid "Phone number confirmed"
+msgstr ""
+
+#: apps/notifications/services.py:31
+msgid "Your phone number has been successfully verified."
+msgstr ""
+
+#: apps/notifications/services.py:33
+#, python-format
+msgid "Order %(num)s placed"
+msgstr ""
+
+#: apps/notifications/services.py:34
+#, python-format
+msgid "Thank you! Your order %(num)s has been placed. Total: %(total)s TJS."
+msgstr ""
+
+#: apps/notifications/services.py:37
+#, python-format
+msgid "Payment for order %(num)s has been confirmed."
+msgstr ""
+
+#: apps/notifications/services.py:39
+msgid "Payment not confirmed"
+msgstr ""
+
+#: apps/notifications/services.py:40
+#, python-format
+msgid "We could not confirm the payment for order %(num)s. Comment: %(c)s"
+msgstr ""
+
+#: apps/notifications/services.py:43
+#, python-format
+msgid "Order %(num)s is on its way"
+msgstr ""
+
+#: apps/notifications/services.py:44
+#, python-format
+msgid "Your order %(num)s has been handed to the courier."
+msgstr ""
+
+#: apps/notifications/services.py:47
+#, python-format
+msgid "Order %(num)s delivered"
+msgstr ""
+
+#: apps/notifications/services.py:48
+#, python-format
+msgid "Your order %(num)s has been delivered. Thank you for shopping with us!"
+msgstr ""
+
+#: apps/notifications/services.py:51
+#, python-format
+msgid "Order %(num)s: status updated"
+msgstr ""
+
+#: apps/notifications/services.py:52
+#, python-format
+msgid "New status of order %(num)s: %(status)s."
+msgstr ""
+
+#: apps/orders/forms.py:16 templates/core/delivery.html:10
+#: templates/dashboard/cities.html:6 templates/dashboard/orders.html:14
+msgid "City"
+msgstr ""
+
+#: apps/orders/forms.py:16
+msgid "Choose a city"
+msgstr ""
+
+#: apps/orders/forms.py:17
+msgid "District / microdistrict"
+msgstr ""
+
+#: apps/orders/forms.py:18
+msgid "Street, house"
+msgstr ""
+
+#: apps/orders/forms.py:19
+msgid "e.g. Rudaki Ave, 45"
+msgstr ""
+
+#: apps/orders/forms.py:21
+msgid "Apartment / office"
+msgstr ""
+
+#: apps/orders/forms.py:22 templates/cabinet/addresses.html:10
+#: templates/dashboard/order_detail.html:63 templates/orders/detail.html:62
+msgid "Landmark"
+msgstr ""
+
+#: apps/orders/forms.py:24
+msgid "Comment for the order"
+msgstr ""
+
+#: apps/orders/forms.py:26 templates/orders/checkout.html:37
+#: templates/orders/detail.html:63
+msgid "Payment method"
+msgstr ""
+
+#: apps/orders/forms.py:28
+msgid "Save this address to my account"
+msgstr ""
+
+#: apps/orders/models.py:13
+msgid "New order"
+msgstr ""
+
+#: apps/orders/models.py:14
+msgid "Awaiting payment"
+msgstr ""
+
+#: apps/orders/models.py:15
+msgid "Payment under review"
+msgstr ""
+
+#: apps/orders/models.py:17
+msgid "Order confirmed"
+msgstr ""
+
+#: apps/orders/models.py:18
+msgid "Being assembled"
+msgstr ""
+
+#: apps/orders/models.py:19
+msgid "Handed to courier"
+msgstr ""
+
+#: apps/orders/models.py:20
+msgid "Out for delivery"
+msgstr ""
+
+#: apps/orders/models.py:21 apps/orders/models.py:171
+msgid "Delivered"
+msgstr ""
+
+#: apps/orders/models.py:22
+msgid "Completed"
+msgstr ""
+
+#: apps/orders/models.py:23
+msgid "Cancelled"
+msgstr ""
+
+#: apps/orders/models.py:27 templates/base.html:150
+#: templates/core/delivery.html:16
+msgid "Bank transfer"
+msgstr ""
+
+#: apps/orders/models.py:28 templates/base.html:151
+#: templates/core/delivery.html:17
+msgid "Cash on delivery"
+msgstr ""
+
+#: apps/orders/models.py:32
+msgid "Not paid"
+msgstr ""
+
+#: apps/orders/models.py:33 apps/payments/models.py:74
+#: templates/dashboard/payments.html:6 templates/payments/pay.html:67
+msgid "Awaiting verification"
+msgstr ""
+
+#: apps/orders/models.py:34
+msgid "Paid"
+msgstr ""
+
+#: apps/orders/models.py:35 apps/payments/models.py:76
+msgid "Rejected"
+msgstr ""
+
+#: apps/orders/models.py:36
+msgid "Refunded"
+msgstr ""
+
+#: apps/orders/models.py:40
+msgid "order number"
+msgstr ""
+
+#: apps/orders/models.py:46
+msgid "payment method"
+msgstr ""
+
+#: apps/orders/models.py:47 apps/orders/models.py:155
+msgid "payment status"
+msgstr ""
+
+#: apps/orders/models.py:50
+msgid "first name"
+msgstr ""
+
+#: apps/orders/models.py:51
+msgid "last name"
+msgstr ""
+
+#: apps/orders/models.py:53
+msgid "email"
+msgstr ""
+
+#: apps/orders/models.py:59 apps/orders/models.py:156
+#: apps/payments/models.py:91
+msgid "comment"
+msgstr ""
+
+#: apps/orders/models.py:61
+msgid "goods"
+msgstr ""
+
+#: apps/orders/models.py:62 apps/orders/models.py:186
+msgid "delivery"
+msgstr ""
+
+#: apps/orders/models.py:63
+msgid "total"
+msgstr ""
+
+#: apps/orders/models.py:70
+msgid "orders"
+msgstr ""
+
+#: apps/orders/models.py:133
+msgid "price"
+msgstr ""
+
+#: apps/orders/models.py:141
+msgid "order item"
+msgstr ""
+
+#: apps/orders/models.py:142
+msgid "order items"
+msgstr ""
+
+#: apps/orders/models.py:162
+msgid "status change"
+msgstr ""
+
+#: apps/orders/models.py:163
+msgid "status history"
+msgstr ""
+
+#: apps/orders/models.py:168
+msgid "Not assigned"
+msgstr ""
+
+#: apps/orders/models.py:169
+msgid "Courier assigned"
+msgstr ""
+
+#: apps/orders/models.py:170
+msgid "On the way"
+msgstr ""
+
+#: apps/orders/models.py:172
+msgid "Delivery failed"
+msgstr ""
+
+#: apps/orders/models.py:177
+msgid "courier"
+msgstr ""
+
+#: apps/orders/models.py:179
+msgid "delivery status"
+msgstr ""
+
+#: apps/orders/models.py:180
+msgid "planned date"
+msgstr ""
+
+#: apps/orders/models.py:181
+msgid "delivered at"
+msgstr ""
+
+#: apps/orders/models.py:182 templates/dashboard/order_detail.html:65
+msgid "cash received"
+msgstr ""
+
+#: apps/orders/models.py:183
+msgid "courier notes"
+msgstr ""
+
+#: apps/orders/models.py:187
+msgid "deliveries"
+msgstr ""
+
+#: apps/orders/services.py:71 apps/orders/views.py:25
+msgid "Your cart is empty."
+msgstr ""
+
+#: apps/orders/services.py:86
+#, python-format
+msgid "Not enough stock for: %(items)s"
+msgstr ""
+
+#: apps/orders/services.py:138
+msgid "Order placed"
+msgstr ""
+
+#: apps/orders/services.py:200
+msgid "Refund required."
+msgstr ""
+
+#: apps/orders/services.py:233
+msgid "This order can no longer be cancelled."
+msgstr ""
+
+#: apps/orders/services.py:237
+msgid "Cancelled by customer"
+msgstr ""
+
+#: apps/orders/services.py:246
+msgid "Payment cannot be marked as received for this order."
+msgstr ""
+
+#: apps/orders/services.py:248
+msgid "Cash can be marked as received only during or after delivery."
+msgstr ""
+
+#: apps/orders/services.py:262
+msgid "Cash received from the customer"
+msgstr ""
+
+#: apps/orders/views.py:39
+msgid "Some items are not available in the requested quantity."
+msgstr ""
+
+#: apps/orders/views.py:58
+#, python-format
+msgid "Order %(num)s has been placed!"
+msgstr ""
+
+#: apps/orders/views.py:123
+msgid "The order has been cancelled."
+msgstr ""
+
+#: apps/payments/forms.py:8
+msgid "Photo or screenshot of the receipt"
+msgstr ""
+
+#: apps/payments/forms.py:10
+msgid "Note (optional)"
+msgstr ""
+
+#: apps/payments/forms.py:11
+msgid "e.g. paid from a card ending in 1234"
+msgstr ""
+
+#: apps/payments/models.py:30
+msgid "bank"
+msgstr ""
+
+#: apps/payments/models.py:32
+msgid "card number"
+msgstr ""
+
+#: apps/payments/models.py:33
+msgid "account number"
+msgstr ""
+
+#: apps/payments/models.py:34
+msgid "phone for transfer"
+msgstr ""
+
+#: apps/payments/models.py:35
+msgid "instructions (Tajik)"
+msgstr ""
+
+#: apps/payments/models.py:36
+msgid "instructions (Russian)"
+msgstr ""
+
+#: apps/payments/models.py:37
+msgid "instructions (English)"
+msgstr ""
+
+#: apps/payments/models.py:45 apps/payments/models.py:46
+msgid "bank details"
+msgstr ""
+
+#: apps/payments/models.py:54
+msgid "method"
+msgstr ""
+
+#: apps/payments/models.py:55
+msgid "amount, TJS"
+msgstr ""
+
+#: apps/payments/models.py:58
+msgid "paid to"
+msgstr ""
+
+#: apps/payments/models.py:62
+msgid "administrator comment"
+msgstr ""
+
+#: apps/payments/models.py:65
+msgid "payment"
+msgstr ""
+
+#: apps/payments/models.py:66
+msgid "payments"
+msgstr ""
+
+#: apps/payments/models.py:75
+msgid "Accepted"
+msgstr ""
+
+#: apps/payments/models.py:79
+msgid "receipt"
+msgstr ""
+
+#: apps/payments/models.py:83
+msgid "note for the manager"
+msgstr ""
+
+#: apps/payments/models.py:95
+msgid "payment receipt"
+msgstr ""
+
+#: apps/payments/models.py:96
+msgid "payment receipts"
+msgstr ""
+
+#: apps/payments/services.py:28
+msgid "A receipt cannot be uploaded for this order now."
+msgstr ""
+
+#: apps/payments/services.py:41
+msgid "Payment receipt uploaded"
+msgstr ""
+
+#: apps/payments/services.py:55
+msgid "Only bank transfers are verified here."
+msgstr ""
+
+#: apps/payments/services.py:57
+msgid "The payment cannot be confirmed in its current state."
+msgstr ""
+
+#: apps/payments/services.py:59
+msgid "The order is cancelled."
+msgstr ""
+
+#: apps/payments/services.py:72
+msgid "Payment verified"
+msgstr ""
+
+#: apps/payments/services.py:83
+msgid "Please specify the reason for rejection."
+msgstr ""
+
+#: apps/payments/services.py:86
+msgid "There is no payment awaiting verification."
+msgstr ""
+
+#: apps/payments/views.py:32
+msgid ""
+"The receipt has been sent. Payment status: awaiting verification. We will "
+"notify you after the manager checks the transfer."
+msgstr ""
+
+#: config/settings.py:164
+msgid "Tajik"
+msgstr ""
+
+#: config/settings.py:165
+msgid "Russian"
+msgstr ""
+
+#: config/settings.py:166
+msgid "English"
+msgstr ""
+
+#: templates/account/login.html:2 templates/account/login.html:19
+#: templates/account/signup.html:21 templates/base.html:86
+#: templates/base.html:87 templates/catalog/product.html:100
+msgid "Sign in"
+msgstr ""
+
+#: templates/account/login.html:6
+msgid "Welcome back"
+msgstr ""
+
+#: templates/account/login.html:7
+msgid "Sign in to track orders and save PC builds"
+msgstr ""
+
+#: templates/account/login.html:11
+msgid "Continue with Google"
+msgstr ""
+
+#: templates/account/login.html:13 templates/account/signup.html:13
+msgid "or with email"
+msgstr ""
+
+#: templates/account/login.html:18
+msgid "Forgot password?"
+msgstr ""
+
+#: templates/account/login.html:21
+msgid "No account yet?"
+msgstr ""
+
+#: templates/account/login.html:21
+msgid "Create one"
+msgstr ""
+
+#: templates/account/signup.html:2
+msgid "Sign up"
+msgstr ""
+
+#: templates/account/signup.html:6
+msgid "Create an account"
+msgstr ""
+
+#: templates/account/signup.html:7
+msgid "Orders, PC builds and favorites in one place"
+msgstr ""
+
+#: templates/account/signup.html:11
+msgid "Sign up with Google"
+msgstr ""
+
+#: templates/account/signup.html:18
+msgid "Create account"
+msgstr ""
+
+#: templates/account/signup.html:19
+msgid ""
+"You can verify your phone number by SMS in your account after registration."
+msgstr ""
+
+#: templates/account/signup.html:21
+msgid "Already have an account?"
+msgstr ""
+
+#: templates/base.html:7
+msgid "Computers and components"
+msgstr ""
+
+#: templates/base.html:8
+msgid ""
+"TECHSTORE — premium computers, laptops and PC components in Tajikistan. 3D "
+"PC configurator, delivery across the country."
+msgstr ""
+
+#: templates/base.html:30
+msgid "Skip to content"
+msgstr ""
+
+#: templates/base.html:36 templates/catalog/product.html:56
+#: templates/core/home.html:128
+msgid "Delivery across Tajikistan"
+msgstr ""
+
+#: templates/base.html:37 templates/base.html:133 templates/base.html:169
+#: templates/core/delivery.html:2 templates/core/delivery.html:5
+msgid "Delivery & payment"
+msgstr ""
+
+#: templates/base.html:38 templates/base.html:134 templates/base.html:164
+#: templates/core/contacts.html:2 templates/core/contacts.html:5
+msgid "Contacts"
+msgstr ""
+
+#: templates/base.html:42 templates/base.html:168
+#: templates/core/contacts.html:7
+msgid "Mon–Sat 9:00–20:00"
+msgstr ""
+
+#: templates/base.html:48
+msgid "Menu"
+msgstr ""
+
+#: templates/base.html:53
+msgid "Search: RTX 4070, Ryzen 7, SSD 1TB…"
+msgstr ""
+
+#: templates/base.html:53 templates/base.html:121
+msgid "Search"
+msgstr ""
+
+#: templates/base.html:56
+msgid "Language"
+msgstr ""
+
+#: templates/base.html:61 templates/base.html:63
+msgid "Colour scheme"
+msgstr ""
+
+#: templates/base.html:67
+msgid "Switch theme"
+msgstr ""
+
+#: templates/base.html:68 templates/cabinet/base.html:16
+#: templates/cabinet/favorites.html:2 templates/cabinet/favorites.html:4
+#: templates/cabinet/profile.html:9
+msgid "Favorites"
+msgstr ""
+
+#: templates/base.html:69 templates/base.html:183 templates/cart/cart.html:2
+#: templates/cart/cart.html:5
+msgid "Cart"
+msgstr ""
+
+#: templates/base.html:72 templates/base.html:184
+#: templates/cabinet/base.html:11
+msgid "Account"
+msgstr ""
+
+#: templates/base.html:76
+msgid "My account"
+msgstr ""
+
+#: templates/base.html:77 templates/cabinet/base.html:13
+#: templates/cabinet/orders.html:2 templates/cabinet/orders.html:4
+#: templates/payments/pay.html:6
+msgid "My orders"
+msgstr ""
+
+#: templates/base.html:78 templates/cabinet/base.html:15
+#: templates/cabinet/builds.html:2 templates/cabinet/builds.html:4
+msgid "My PC builds"
+msgstr ""
+
+#: templates/base.html:79 templates/cabinet/base.html:18
+#: templates/cabinet/settings.html:15 templates/notifications/list.html:2
+#: templates/notifications/list.html:4
+msgid "Notifications"
+msgstr ""
+
+#: templates/base.html:80 templates/cabinet/base.html:20
+#: templates/dashboard/base.html:6
+msgid "Admin panel"
+msgstr ""
+
+#: templates/base.html:82 templates/cabinet/base.html:21
+msgid "Sign out"
+msgstr ""
+
+#: templates/base.html:91 templates/dashboard/base.html:16
+#: templates/dashboard/categories.html:2 templates/dashboard/categories.html:4
+#: templates/dashboard/category_form.html:4
+msgid "Categories"
+msgstr ""
+
+#: templates/base.html:92 templates/base.html:107 templates/base.html:127
+msgid "Build your PC in 3D"
+msgstr ""
+
+#: templates/base.html:94 templates/catalog/list.html:46
+#: templates/core/home.html:72 templates/core/home.html:85
+msgid "Special offers"
+msgstr ""
+
+#: templates/base.html:117
+msgid "Close"
+msgstr ""
+
+#: templates/base.html:148
+msgid ""
+"Premium computers, laptops and components. Assembly, testing and delivery "
+"across Tajikistan."
+msgstr ""
+
+#: templates/base.html:159
+msgid "Systems"
+msgstr ""
+
+#: templates/base.html:161 templates/builder/builder.html:2
+#: templates/builder/builder.html:8 templates/core/home.html:63
+msgid "PC configurator"
+msgstr ""
+
+#: templates/base.html:167 templates/core/contacts.html:9
+msgid "Dushanbe, Tajikistan"
+msgstr ""
+
+#: templates/base.html:173
+msgid "All prices are in Tajik somoni (TJS)."
+msgstr ""
+
+#: templates/base.html:174
+msgid "Made in Tajikistan"
+msgstr ""
+
+#: templates/base.html:179
+msgid "Mobile navigation"
+msgstr ""
+
+#: templates/base.html:180 templates/builder/builder.html:8
+#: templates/catalog/list.html:7 templates/catalog/product.html:8
+msgid "Home"
+msgstr ""
+
+#: templates/base.html:182
+msgid "3D build"
+msgstr ""
+
+#: templates/base.html:195
+msgid "Added to cart"
+msgstr ""
+
+#: templates/base.html:196
+msgid "Copied"
+msgstr ""
+
+#: templates/base.html:196 templates/payments/pay.html:15
+#: templates/payments/pay.html:19 templates/payments/pay.html:25
+#: templates/payments/pay.html:26 templates/payments/pay.html:27
+#: templates/payments/pay.html:28
+msgid "Copy"
+msgstr ""
+
+#: templates/builder/builder.html:3
+msgid ""
+"Build your own PC in 3D: choose components, check compatibility and power, "
+"and order the whole build in one click."
+msgstr ""
+
+#: templates/builder/builder.html:9
+msgid "Build your PC"
+msgstr ""
+
+#: templates/builder/builder.html:10
+#, python-format
+msgid "Editing build “%(name)s”"
+msgstr ""
+
+#: templates/builder/builder.html:13
+msgid "My builds"
+msgstr ""
+
+#: templates/builder/builder.html:14 templates/catalog/list.html:68
+msgid "Reset"
+msgstr ""
+
+#: templates/builder/builder.html:18 templates/builder/builder.html:24
+msgid "Components"
+msgstr ""
+
+#: templates/builder/builder.html:29 templates/cart/cart.html:35
+msgid "Remove"
+msgstr ""
+
+#: templates/builder/builder.html:36 templates/catalog/_results.html:5
+msgid "Sort"
+msgstr ""
+
+#: templates/builder/builder.html:40
+msgid "Search by name or brand"
+msgstr ""
+
+#: templates/builder/builder.html:45
+msgid "3D preview of the computer"
+msgstr ""
+
+#: templates/builder/builder.html:46
+msgid "Loading 3D…"
+msgstr ""
+
+#: templates/builder/builder.html:47
+msgid "Rotate · zoom · tap a component"
+msgstr ""
+
+#: templates/builder/builder.html:47
+msgid "Parts"
+msgstr ""
+
+#: templates/builder/builder.html:50
+msgid "Auto-rotate"
+msgstr ""
+
+#: templates/builder/builder.html:51
+msgid "Remove side panel"
+msgstr ""
+
+#: templates/builder/builder.html:52
+msgid "Exploded view"
+msgstr ""
+
+#: templates/builder/builder.html:53
+msgid "Labels"
+msgstr ""
+
+#: templates/builder/builder.html:54
+msgid "Reset view"
+msgstr ""
+
+#: templates/builder/builder.html:59
+msgid "Build total"
+msgstr ""
+
+#: templates/builder/builder.html:61
+msgid "Prices are fixed at the moment of checkout."
+msgstr ""
+
+#: templates/builder/builder.html:63
+msgid "Estimated power"
+msgstr ""
+
+#: templates/builder/builder.html:65
+msgid "Recommended PSU"
+msgstr ""
+
+#: templates/builder/builder.html:69
+msgid "Suggested power supply"
+msgstr ""
+
+#: templates/builder/builder.html:74
+msgid "Memory kits"
+msgstr ""
+
+#: templates/builder/builder.html:78
+msgid "Compatibility"
+msgstr ""
+
+#: templates/builder/builder.html:81
+msgid "Build name"
+msgstr ""
+
+#: templates/builder/builder.html:82
+msgid "My gaming PC"
+msgstr ""
+
+#: templates/builder/builder.html:84
+msgid "Add the build to cart"
+msgstr ""
+
+#: templates/builder/builder.html:86
+msgid "Save to my account"
+msgstr ""
+
+#: templates/builder/builder.html:88
+msgid "We assemble and test every build before delivery."
+msgstr ""
+
+#: templates/cabinet/address_form.html:2 templates/orders/checkout.html:19
+msgid "Delivery address"
+msgstr ""
+
+#: templates/cabinet/address_form.html:4
+msgid "Edit address"
+msgstr ""
+
+#: templates/cabinet/address_form.html:4
+msgid "New address"
+msgstr ""
+
+#: templates/cabinet/address_form.html:17 templates/cabinet/profile.html:19
+#: templates/cabinet/settings.html:18
+#: templates/dashboard/bank_accounts.html:15
+#: templates/dashboard/category_form.html:8
+#: templates/dashboard/products.html:23
+msgid "Save"
+msgstr ""
+
+#: templates/cabinet/address_form.html:17
+msgid "Cancel"
+msgstr ""
+
+#: templates/cabinet/addresses.html:2 templates/cabinet/addresses.html:4
+#: templates/cabinet/base.html:17
+msgid "Delivery addresses"
+msgstr ""
+
+#: templates/cabinet/addresses.html:4 templates/cabinet/addresses.html:19
+msgid "Add address"
+msgstr ""
+
+#: templates/cabinet/addresses.html:8 templates/core/contacts.html:9
+#: templates/dashboard/order_detail.html:63 templates/orders/detail.html:62
+msgid "Address"
+msgstr ""
+
+#: templates/cabinet/addresses.html:8
+msgid "Default"
+msgstr ""
+
+#: templates/cabinet/addresses.html:13
+#: templates/dashboard/bank_accounts.html:13
+msgid "Edit"
+msgstr ""
+
+#: templates/cabinet/addresses.html:14
+msgid "Make default"
+msgstr ""
+
+#: templates/cabinet/addresses.html:15
+msgid "Delete this address?"
+msgstr ""
+
+#: templates/cabinet/addresses.html:15 templates/cabinet/builds.html:17
+msgid "Delete"
+msgstr ""
+
+#: templates/cabinet/addresses.html:19
+msgid "No saved addresses"
+msgstr ""
+
+#: templates/cabinet/addresses.html:19
+msgid "Save an address to check out faster."
+msgstr ""
+
+#: templates/cabinet/base.html:12 templates/cabinet/profile.html:2
+msgid "My details"
+msgstr ""
+
+#: templates/cabinet/base.html:14 templates/cabinet/orders.html:2
+#: templates/cabinet/orders.html:4
+msgid "Purchase history"
+msgstr ""
+
+#: templates/cabinet/base.html:19 templates/cabinet/settings.html:2
+#: templates/cabinet/settings.html:4
+msgid "Settings"
+msgstr ""
+
+#: templates/cabinet/builds.html:4
+msgid "New build"
+msgstr ""
+
+#: templates/cabinet/builds.html:12
+msgid "Price at checkout"
+msgstr ""
+
+#: templates/cabinet/builds.html:12
+msgid "Current price"
+msgstr ""
+
+#: templates/cabinet/builds.html:15
+msgid "Open"
+msgstr ""
+
+#: templates/cabinet/builds.html:17
+msgid "Delete this build?"
+msgstr ""
+
+#: templates/cabinet/builds.html:19
+msgid "Order again"
+msgstr ""
+
+#: templates/cabinet/builds.html:25
+msgid "You have no saved builds"
+msgstr ""
+
+#: templates/cabinet/builds.html:25
+msgid "Assemble a PC in the 3D configurator and save it to your account."
+msgstr ""
+
+#: templates/cabinet/builds.html:25 templates/cart/cart.html:52
+#: templates/core/home.html:13
+msgid "Build a computer"
+msgstr ""
+
+#: templates/cabinet/favorites.html:8
+msgid "Your favorites list is empty"
+msgstr ""
+
+#: templates/cabinet/favorites.html:8
+msgid "Tap the heart on a product card to save it here."
+msgstr ""
+
+#: templates/cabinet/favorites.html:8 templates/cabinet/orders.html:14
+msgid "Go to catalog"
+msgstr ""
+
+#: templates/cabinet/orders.html:9
+msgid "items"
+msgstr ""
+
+#: templates/cabinet/orders.html:14
+msgid "No completed orders yet"
+msgstr ""
+
+#: templates/cabinet/orders.html:14
+msgid "No active orders"
+msgstr ""
+
+#: templates/cabinet/phone.html:2 templates/cabinet/phone.html:4
+msgid "Phone verification"
+msgstr ""
+
+#: templates/cabinet/phone.html:8
+msgid ""
+"The SMS service is not connected yet, so we cannot send a verification code "
+"right now. You can still place orders — the manager will confirm your number"
+" by phone."
+msgstr ""
+
+#: templates/cabinet/phone.html:10
+msgid ""
+"Development mode: no real SMS provider is connected. Codes are written to "
+"the server log and are NOT sent to the phone."
+msgstr ""
+
+#: templates/cabinet/phone.html:13
+msgid "Enter your phone number"
+msgstr ""
+
+#: templates/cabinet/phone.html:16
+msgid "Send the code again"
+msgstr ""
+
+#: templates/cabinet/phone.html:16
+msgid "Send code"
+msgstr ""
+
+#: templates/cabinet/phone.html:16
+msgid "sec"
+msgstr ""
+
+#: templates/cabinet/phone.html:21
+#, python-format
+msgid "Enter the code sent to %(phone)s"
+msgstr ""
+
+#: templates/cabinet/phone.html:23 templates/dashboard/payments.html:21
+msgid "Confirm"
+msgstr ""
+
+#: templates/cabinet/phone.html:24
+#, python-format
+msgid "The code is valid until %(t)s."
+msgstr ""
+
+#: templates/cabinet/phone.html:29
+msgid "Why verify your phone?"
+msgstr ""
+
+#: templates/cabinet/phone.html:31
+msgid "Order status and delivery SMS notifications"
+msgstr ""
+
+#: templates/cabinet/phone.html:32
+msgid "Faster order confirmation"
+msgstr ""
+
+#: templates/cabinet/phone.html:33
+msgid "Account protection"
+msgstr ""
+
+#: templates/cabinet/phone.html:36
+msgid ""
+"The code is valid for 5 minutes. After 5 wrong attempts the code is blocked."
+" Codes are stored only in hashed form."
+msgstr ""
+
+#: templates/cabinet/profile.html:4
+#, python-format
+msgid "Hello, %(name)s!"
+msgstr ""
+
+#: templates/cabinet/profile.html:6
+msgid "Active orders"
+msgstr ""
+
+#: templates/cabinet/profile.html:7
+msgid "Total orders"
+msgstr ""
+
+#: templates/cabinet/profile.html:14
+msgid "Personal details"
+msgstr ""
+
+#: templates/cabinet/profile.html:17
+msgid "Email"
+msgstr ""
+
+#: templates/cabinet/profile.html:18
+msgid "Change"
+msgstr ""
+
+#: templates/cabinet/profile.html:20 templates/cabinet/settings.html:23
+msgid "Change password"
+msgstr ""
+
+#: templates/cabinet/profile.html:27
+msgid "Verified"
+msgstr ""
+
+#: templates/cabinet/profile.html:28
+msgid "Not verified"
+msgstr ""
+
+#: templates/cabinet/profile.html:29
+msgid "Change number"
+msgstr ""
+
+#: templates/cabinet/profile.html:29
+msgid "Verify by SMS"
+msgstr ""
+
+#: templates/cabinet/profile.html:32
+msgid "Recent orders"
+msgstr ""
+
+#: templates/cabinet/profile.html:32 templates/catalog/list.html:22
+#: templates/dashboard/deliveries.html:5 templates/dashboard/payments.html:8
+msgid "All"
+msgstr ""
+
+#: templates/cabinet/profile.html:34
+msgid "You have no orders yet."
+msgstr ""
+
+#: templates/cabinet/settings.html:13
+msgid ""
+"The colour is applied instantly; press Save to keep it in your account."
+msgstr ""
+
+#: templates/cabinet/settings.html:21
+msgid "Security"
+msgstr ""
+
+#: templates/cabinet/settings.html:24
+msgid "Email addresses"
+msgstr ""
+
+#: templates/cabinet/settings.html:25
+msgid "Connected accounts"
+msgstr ""
+
+#: templates/cart/_summary.html:2 templates/orders/checkout.html:51
+msgid "Your order"
+msgstr ""
+
+#: templates/cart/_summary.html:3 templates/dashboard/order_detail.html:37
+#: templates/orders/detail.html:38
+msgid "Items"
+msgstr ""
+
+#: templates/cart/_summary.html:4 templates/dashboard/order_detail.html:40
+#: templates/orders/checkout.html:59 templates/orders/detail.html:41
+#: templates/orders/detail.html:60
+msgid "Delivery"
+msgstr ""
+
+#: templates/cart/_summary.html:4
+msgid "at checkout"
+msgstr ""
+
+#: templates/cart/_summary.html:5 templates/dashboard/order_detail.html:41
+#: templates/dashboard/orders.html:14 templates/orders/checkout.html:60
+#: templates/orders/detail.html:42
+msgid "Total"
+msgstr ""
+
+#: templates/cart/_summary.html:6
+msgid ""
+"Some items are not available in the requested quantity. Reduce the quantity "
+"or remove them."
+msgstr ""
+
+#: templates/cart/_summary.html:7
+msgid "Proceed to checkout"
+msgstr ""
+
+#: templates/cart/_summary.html:8
+msgid "You will be asked to sign in — your cart will be kept."
+msgstr ""
+
+#: templates/cart/cart.html:17
+msgid "Assembly and testing included"
+msgstr ""
+
+#: templates/cart/cart.html:18
+#, python-format
+msgid "%(name)s: not enough in stock"
+msgstr ""
+
+#: templates/cart/cart.html:25 templates/dashboard/index.html:32
+msgid "pcs."
+msgstr ""
+
+#: templates/cart/cart.html:26 templates/catalog/product.html:40
+#: templates/includes/product_card.html:23
+msgid "In stock"
+msgstr ""
+
+#: templates/cart/cart.html:26
+#, python-format
+msgid "Available: %(n)s pcs."
+msgstr ""
+
+#: templates/cart/cart.html:33 templates/catalog/product.html:44
+msgid "Quantity"
+msgstr ""
+
+#: templates/cart/cart.html:41
+msgid "Continue shopping"
+msgstr ""
+
+#: templates/cart/cart.html:48
+msgid "Your cart is empty"
+msgstr ""
+
+#: templates/cart/cart.html:49
+msgid ""
+"Choose components in the catalog or assemble a PC in the 3D configurator."
+msgstr ""
+
+#: templates/cart/cart.html:51 templates/core/home.html:14
+msgid "View catalog"
+msgstr ""
+
+#: templates/catalog/_results.html:3
+#, python-format
+msgid "%(n)s product found"
+msgid_plural "%(n)s products found"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/catalog/_results.html:20
+msgid "Try changing the filters or the search query."
+msgstr ""
+
+#: templates/catalog/_results.html:21
+msgid "Reset filters"
+msgstr ""
+
+#: templates/catalog/list.html:17
+msgid "Pick in the 3D configurator"
+msgstr ""
+
+#: templates/catalog/list.html:31
+msgid "Filters"
+msgstr ""
+
+#: templates/catalog/list.html:38 templates/dashboard/products.html:15
+msgid "Price, TJS"
+msgstr ""
+
+#: templates/catalog/list.html:40
+msgid "from"
+msgstr ""
+
+#: templates/catalog/list.html:40
+msgid "Minimum price"
+msgstr ""
+
+#: templates/catalog/list.html:41
+msgid "to"
+msgstr ""
+
+#: templates/catalog/list.html:41
+msgid "Maximum price"
+msgstr ""
+
+#: templates/catalog/list.html:45
+msgid "In stock only"
+msgstr ""
+
+#: templates/catalog/list.html:50 templates/catalog/product.html:71
+msgid "Manufacturer"
+msgstr ""
+
+#: templates/catalog/list.html:67
+msgid "Apply"
+msgstr ""
+
+#: templates/catalog/product.html:18 templates/includes/product_card.html:5
+msgid "New"
+msgstr ""
+
+#: templates/catalog/product.html:33
+#, python-format
+msgid "%(n)s review"
+msgid_plural "%(n)s reviews"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/catalog/product.html:33
+msgid "No reviews yet"
+msgstr ""
+
+#: templates/catalog/product.html:40 templates/includes/product_card.html:23
+#, python-format
+msgid "Only %(n)s left"
+msgid_plural "Only %(n)s left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/catalog/product.html:45 templates/includes/product_card.html:28
+msgid "Add to cart"
+msgstr ""
+
+#: templates/catalog/product.html:46 templates/catalog/product.html:50
+#: templates/includes/product_card.html:8
+msgid "Add to favorites"
+msgstr ""
+
+#: templates/catalog/product.html:49
+msgid ""
+"This product is temporarily out of stock. Add it to favorites to keep track "
+"of it."
+msgstr ""
+
+#: templates/catalog/product.html:52
+msgid "Add to the 3D configurator"
+msgstr ""
+
+#: templates/catalog/product.html:55
+#, python-format
+msgid "Warranty %(n)s month"
+msgid_plural "Warranty %(n)s months"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/catalog/product.html:64 templates/dashboard/product_form.html:25
+msgid "Specifications"
+msgstr ""
+
+#: templates/catalog/product.html:65
+msgid "Description"
+msgstr ""
+
+#: templates/catalog/product.html:66
+msgid "Reviews"
+msgstr ""
+
+#: templates/catalog/product.html:84
+msgid "Verified purchase"
+msgstr ""
+
+#: templates/catalog/product.html:88
+msgid "No reviews yet. Be the first!"
+msgstr ""
+
+#: templates/catalog/product.html:92
+msgid "Edit your review"
+msgstr ""
+
+#: templates/catalog/product.html:92
+msgid "Write a review"
+msgstr ""
+
+#: templates/catalog/product.html:96
+msgid "Publish"
+msgstr ""
+
+#: templates/catalog/product.html:99
+msgid "Sign in to leave a review."
+msgstr ""
+
+#: templates/catalog/product.html:110
+msgid "Similar products"
+msgstr ""
+
+#: templates/core/contacts.html:5
+msgid "We are happy to help you choose components and assemble a PC."
+msgstr ""
+
+#: templates/core/contacts.html:8
+msgid "We reply within one business day"
+msgstr ""
+
+#: templates/core/contacts.html:9
+msgid "Pickup and warranty service"
+msgstr ""
+
+#: templates/core/delivery.html:8 templates/dashboard/base.html:21
+#: templates/dashboard/cities.html:2 templates/dashboard/cities.html:4
+msgid "Delivery tariffs"
+msgstr ""
+
+#: templates/core/delivery.html:10 templates/dashboard/cities.html:6
+msgid "Region"
+msgstr ""
+
+#: templates/core/delivery.html:10
+msgid "Cost"
+msgstr ""
+
+#: templates/core/delivery.html:10
+msgid "Time, days"
+msgstr ""
+
+#: templates/core/delivery.html:13
+msgid "Free delivery in Dushanbe for orders over 5 000 TJS."
+msgstr ""
+
+#: templates/core/delivery.html:16
+msgid ""
+"Transfer the amount to the store's details and upload a photo of the "
+"receipt. The order is confirmed after the manager verifies the payment."
+msgstr ""
+
+#: templates/core/delivery.html:17
+msgid ""
+"The manager confirms the order by phone, the courier delivers it, and you "
+"pay in cash upon receipt."
+msgstr ""
+
+#: templates/core/home.html:2
+msgid "Computers, laptops and PC components"
+msgstr ""
+
+#: templates/core/home.html:9
+msgid "New: interactive PC configurator"
+msgstr ""
+
+#: templates/core/home.html:10
+msgid "A computer"
+msgstr ""
+
+#: templates/core/home.html:10
+msgid "worthy of you"
+msgstr ""
+
+#: templates/core/home.html:11
+msgid ""
+"Processors, graphics cards, laptops and ready-made PCs with official "
+"warranty. Assemble your build in 3D — we check compatibility, assemble, test"
+" and deliver across Tajikistan."
+msgstr ""
+
+#: templates/core/home.html:17
+msgid "products in stock"
+msgstr ""
+
+#: templates/core/home.html:18
+msgid "online orders"
+msgstr ""
+
+#: templates/core/home.html:19
+msgid "cities with delivery"
+msgstr ""
+
+#: templates/core/home.html:25
+msgid "Drag to rotate"
+msgstr ""
+
+#: templates/core/home.html:36
+msgid "Popular categories"
+msgstr ""
+
+#: templates/core/home.html:36
+msgid "Everything for building and upgrading your PC"
+msgstr ""
+
+#: templates/core/home.html:37 templates/dashboard/products.html:7
+msgid "All categories"
+msgstr ""
+
+#: templates/core/home.html:41
+#, python-format
+msgid "%(n)s product"
+msgid_plural "%(n)s products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/core/home.html:51 templates/dashboard/index.html:31
+msgid "Popular products"
+msgstr ""
+
+#: templates/core/home.html:51
+msgid "What our customers choose most often"
+msgstr ""
+
+#: templates/core/home.html:52 templates/core/home.html:96
+msgid "Show all"
+msgstr ""
+
+#: templates/core/home.html:64
+msgid "Assemble your PC in 3D"
+msgstr ""
+
+#: templates/core/home.html:65
+msgid ""
+"Choose components — we instantly check socket, memory, dimensions and power "
+"supply."
+msgstr ""
+
+#: templates/core/home.html:66
+msgid "Start building"
+msgstr ""
+
+#: templates/core/home.html:73
+#, python-format
+msgid "Discounts up to 15%% on selected components"
+msgstr ""
+
+#: templates/core/home.html:74
+msgid "See offers"
+msgstr ""
+
+#: templates/core/home.html:85
+msgid "Reduced prices while stocks last"
+msgstr ""
+
+#: templates/core/home.html:86
+msgid "All offers"
+msgstr ""
+
+#: templates/core/home.html:95
+msgid "New arrivals"
+msgstr ""
+
+#: templates/core/home.html:95
+msgid "Latest hardware in our warehouse"
+msgstr ""
+
+#: templates/core/home.html:105
+msgid "Ready-made computers"
+msgstr ""
+
+#: templates/core/home.html:105
+msgid "Assembled and stress-tested in our workshop"
+msgstr ""
+
+#: templates/core/home.html:106
+msgid "All systems"
+msgstr ""
+
+#: templates/core/home.html:115
+msgid "Laptops"
+msgstr ""
+
+#: templates/core/home.html:115
+msgid "For study, work and gaming"
+msgstr ""
+
+#: templates/core/home.html:116
+msgid "All laptops"
+msgstr ""
+
+#: templates/core/home.html:124
+msgid "Why TECHSTORE"
+msgstr ""
+
+#: templates/core/home.html:126
+msgid "Official warranty"
+msgstr ""
+
+#: templates/core/home.html:126
+msgid "From 12 to 36 months on every product, service in Dushanbe."
+msgstr ""
+
+#: templates/core/home.html:127
+msgid "Assembly & testing"
+msgstr ""
+
+#: templates/core/home.html:127
+msgid ""
+"We assemble your PC, route the cables and run stress tests before delivery."
+msgstr ""
+
+#: templates/core/home.html:128
+msgid ""
+"Dushanbe — next day, regions — 2–5 days. Free in Dushanbe for orders over 5 "
+"000 TJS."
+msgstr ""
+
+#: templates/core/home.html:129
+msgid "Convenient payment"
+msgstr ""
+
+#: templates/core/home.html:129
+msgid "Bank transfer or cash upon receipt — choose what suits you."
+msgstr ""
+
+#: templates/dashboard/bank_accounts.html:2
+#: templates/dashboard/bank_accounts.html:4 templates/dashboard/base.html:20
+msgid "Payment details"
+msgstr ""
+
+#: templates/dashboard/bank_accounts.html:5
+msgid ""
+"These details are shown to customers who choose bank transfer. Customers' "
+"card data is never collected."
+msgstr ""
+
+#: templates/dashboard/bank_accounts.html:8
+#: templates/dashboard/categories.html:6 templates/dashboard/cities.html:6
+#: templates/dashboard/cities.html:12 templates/dashboard/users.html:20
+msgid "Active"
+msgstr ""
+
+#: templates/dashboard/bank_accounts.html:8
+msgid "Hidden"
+msgstr ""
+
+#: templates/dashboard/bank_accounts.html:9
+msgid ""
+"No payment details yet — customers will see a message asking them to contact"
+" the store."
+msgstr ""
+
+#: templates/dashboard/bank_accounts.html:10
+#: templates/dashboard/bank_accounts.html:13
+msgid "Add new"
+msgstr ""
+
+#: templates/dashboard/base.html:9 templates/dashboard/index.html:2
+#: templates/dashboard/index.html:4
+msgid "Overview"
+msgstr ""
+
+#: templates/dashboard/base.html:10 templates/dashboard/index.html:7
+#: templates/dashboard/orders.html:2 templates/dashboard/orders.html:4
+#: templates/dashboard/users.html:12
+msgid "Orders"
+msgstr ""
+
+#: templates/dashboard/base.html:11 templates/dashboard/payments.html:2
+#: templates/dashboard/payments.html:4
+msgid "Receipt review"
+msgstr ""
+
+#: templates/dashboard/base.html:13 templates/dashboard/deliveries.html:2
+#: templates/dashboard/deliveries.html:4
+msgid "Deliveries"
+msgstr ""
+
+#: templates/dashboard/base.html:15 templates/dashboard/products.html:4
+msgid "Products, prices & stock"
+msgstr ""
+
+#: templates/dashboard/base.html:19 templates/dashboard/users.html:2
+#: templates/dashboard/users.html:4
+msgid "Users & roles"
+msgstr ""
+
+#: templates/dashboard/categories.html:4
+msgid "Add category"
+msgstr ""
+
+#: templates/dashboard/categories.html:6
+msgid "Type"
+msgstr ""
+
+#: templates/dashboard/categories.html:6
+#: templates/dashboard/product_form.html:4 templates/dashboard/products.html:2
+msgid "Products"
+msgstr ""
+
+#: templates/dashboard/category_form.html:2
+msgid "Category"
+msgstr ""
+
+#: templates/dashboard/category_form.html:5
+msgid "New category"
+msgstr ""
+
+#: templates/dashboard/cities.html:6 templates/dashboard/cities.html:10
+msgid "Cost, TJS"
+msgstr ""
+
+#: templates/dashboard/cities.html:6 templates/dashboard/cities.html:11
+msgid "Days"
+msgstr ""
+
+#: templates/dashboard/cities.html:15
+msgid "Add city"
+msgstr ""
+
+#: templates/dashboard/cities.html:17
+msgid "Add"
+msgstr ""
+
+#: templates/dashboard/deliveries.html:10
+msgid "date not set"
+msgstr ""
+
+#: templates/dashboard/deliveries.html:16
+msgid "No deliveries"
+msgstr ""
+
+#: templates/dashboard/index.html:6
+msgid "Revenue (paid)"
+msgstr ""
+
+#: templates/dashboard/index.html:6
+msgid "this month"
+msgstr ""
+
+#: templates/dashboard/index.html:7
+msgid "today"
+msgstr ""
+
+#: templates/dashboard/index.html:8
+msgid "Users"
+msgstr ""
+
+#: templates/dashboard/index.html:9
+msgid "Receipts to review"
+msgstr ""
+
+#: templates/dashboard/index.html:9
+msgid "low stock"
+msgstr ""
+
+#: templates/dashboard/index.html:13
+msgid "Paid revenue, last 14 days"
+msgstr ""
+
+#: templates/dashboard/index.html:17
+msgid "Orders by status"
+msgstr ""
+
+#: templates/dashboard/index.html:23
+msgid "New orders"
+msgstr ""
+
+#: templates/dashboard/index.html:23
+msgid "All orders"
+msgstr ""
+
+#: templates/dashboard/index.html:26
+msgid "No new orders"
+msgstr ""
+
+#: templates/dashboard/index.html:33
+msgid "No sales yet"
+msgstr ""
+
+#: templates/dashboard/index.html:36
+msgid "Low stock"
+msgstr ""
+
+#: templates/dashboard/index.html:38
+msgid "All good"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:5
+msgid "Back"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:13
+msgid "Payment verification"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:17
+msgid "Open PDF"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:18
+msgid "Receipt"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:19
+msgid "Customer note"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:22
+msgid "The customer has not uploaded a receipt yet."
+msgstr ""
+
+#: templates/dashboard/order_detail.html:23
+msgid "Amount due"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:26
+#: templates/dashboard/payments.html:20
+msgid "Comment (required to reject)"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:28
+#: templates/dashboard/payments.html:21
+msgid "Confirm that the money has been received in the account?"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:28
+msgid "Confirm payment"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:29
+#: templates/dashboard/payments.html:21
+msgid "Reject"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:31
+msgid ""
+"Confirm only after you have checked that the money has actually arrived in "
+"the bank account."
+msgstr ""
+
+#: templates/dashboard/order_detail.html:33
+msgid "Reviewed by"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:39 templates/orders/checkout.html:58
+#: templates/orders/detail.html:40
+msgid "Goods"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:46
+msgid "Change status"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:50
+msgid "Update status"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:52
+msgid "Waiting for payment verification before the order can be confirmed."
+msgstr ""
+
+#: templates/dashboard/order_detail.html:52
+msgid "No status changes are available."
+msgstr ""
+
+#: templates/dashboard/order_detail.html:54
+msgid "Confirm that the cash has been received from the customer?"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:56
+msgid "Cash received"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:61
+msgid "Customer & delivery"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:62 templates/orders/checkout.html:11
+#: templates/orders/detail.html:61 templates/payments/pay.html:25
+msgid "Recipient"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:65
+msgid "Delivery status"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:69
+msgid "Save delivery"
+msgstr ""
+
+#: templates/dashboard/order_detail.html:74 templates/orders/detail.html:68
+msgid "Status history"
+msgstr ""
+
+#: templates/dashboard/orders.html:6
+msgid "Number, phone, name, email"
+msgstr ""
+
+#: templates/dashboard/orders.html:7
+msgid "All statuses"
+msgstr ""
+
+#: templates/dashboard/orders.html:8
+msgid "Payment: all"
+msgstr ""
+
+#: templates/dashboard/orders.html:9
+msgid "Method: all"
+msgstr ""
+
+#: templates/dashboard/orders.html:10
+msgid "Oldest"
+msgstr ""
+
+#: templates/dashboard/orders.html:10
+msgid "Total ↓"
+msgstr ""
+
+#: templates/dashboard/orders.html:10
+msgid "Total ↑"
+msgstr ""
+
+#: templates/dashboard/orders.html:11 templates/dashboard/users.html:9
+msgid "Find"
+msgstr ""
+
+#: templates/dashboard/orders.html:14 templates/orders/detail.html:2
+#: templates/orders/detail.html:6
+msgid "Order"
+msgstr ""
+
+#: templates/dashboard/orders.html:14 templates/dashboard/users.html:12
+msgid "Status"
+msgstr ""
+
+#: templates/dashboard/orders.html:14 templates/payments/pay.html:2
+#: templates/payments/pay.html:6
+msgid "Payment"
+msgstr ""
+
+#: templates/dashboard/orders.html:21
+msgid "No orders found"
+msgstr ""
+
+#: templates/dashboard/payments.html:26
+msgid "No payments in this list"
+msgstr ""
+
+#: templates/dashboard/product_form.html:2
+#: templates/dashboard/product_form.html:5
+msgid "New product"
+msgstr ""
+
+#: templates/dashboard/product_form.html:10
+msgid "Main"
+msgstr ""
+
+#: templates/dashboard/product_form.html:14
+msgid "Descriptions"
+msgstr ""
+
+#: templates/dashboard/product_form.html:27
+#: templates/dashboard/products.html:11
+msgid "Name"
+msgstr ""
+
+#: templates/dashboard/product_form.html:27
+msgid "Value"
+msgstr ""
+
+#: templates/dashboard/product_form.html:29
+#: templates/dashboard/product_form.html:48
+msgid "delete"
+msgstr ""
+
+#: templates/dashboard/product_form.html:33
+msgid "3D configurator data"
+msgstr ""
+
+#: templates/dashboard/product_form.html:36
+msgid "Examples"
+msgstr ""
+
+#: templates/dashboard/product_form.html:40
+msgid "Price & stock"
+msgstr ""
+
+#: templates/dashboard/product_form.html:44
+msgid "Photos"
+msgstr ""
+
+#: templates/dashboard/product_form.html:50
+msgid "JPG, PNG or WEBP, up to 8 MB. Save to add more."
+msgstr ""
+
+#: templates/dashboard/product_form.html:52
+msgid "Save product"
+msgstr ""
+
+#: templates/dashboard/products.html:4
+msgid "Add product"
+msgstr ""
+
+#: templates/dashboard/products.html:6
+msgid "Name or SKU"
+msgstr ""
+
+#: templates/dashboard/products.html:8
+msgid "All brands"
+msgstr ""
+
+#: templates/dashboard/products.html:9
+msgid "Any stock"
+msgstr ""
+
+#: templates/dashboard/products.html:9
+msgid "Low (≤3)"
+msgstr ""
+
+#: templates/dashboard/products.html:11
+msgid "Price ↑"
+msgstr ""
+
+#: templates/dashboard/products.html:11
+msgid "Price ↓"
+msgstr ""
+
+#: templates/dashboard/products.html:11
+msgid "Stock ↑"
+msgstr ""
+
+#: templates/dashboard/products.html:11
+msgid "Best sellers"
+msgstr ""
+
+#: templates/dashboard/products.html:15
+msgid "Product"
+msgstr ""
+
+#: templates/dashboard/products.html:15 templates/dashboard/products.html:20
+msgid "Old price"
+msgstr ""
+
+#: templates/dashboard/products.html:15 templates/dashboard/products.html:21
+msgid "Stock"
+msgstr ""
+
+#: templates/dashboard/products.html:15 templates/dashboard/products.html:22
+msgid "Published"
+msgstr ""
+
+#: templates/dashboard/products.html:19
+msgid "Price"
+msgstr ""
+
+#: templates/dashboard/products.html:24
+msgid "View on site"
+msgstr ""
+
+#: templates/dashboard/products.html:25
+msgid "No products found"
+msgstr ""
+
+#: templates/dashboard/users.html:6
+msgid "Email, name or phone"
+msgstr ""
+
+#: templates/dashboard/users.html:7
+msgid "All roles"
+msgstr ""
+
+#: templates/dashboard/users.html:7
+msgid "Customers"
+msgstr ""
+
+#: templates/dashboard/users.html:7
+msgid "Managers"
+msgstr ""
+
+#: templates/dashboard/users.html:7
+msgid "Couriers"
+msgstr ""
+
+#: templates/dashboard/users.html:7
+msgid "Administrators"
+msgstr ""
+
+#: templates/dashboard/users.html:8
+msgid "Most orders"
+msgstr ""
+
+#: templates/dashboard/users.html:12
+msgid "User"
+msgstr ""
+
+#: templates/dashboard/users.html:19
+msgid "You"
+msgstr ""
+
+#: templates/dashboard/users.html:20
+msgid "Blocked"
+msgstr ""
+
+#: templates/errors/403.html:2 templates/errors/403.html:7
+msgid "Access denied"
+msgstr ""
+
+#: templates/errors/403.html:7
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#: templates/errors/403.html:8 templates/errors/404.html:8
+#: templates/errors/500.html:8
+msgid "Go to the home page"
+msgstr ""
+
+#: templates/errors/404.html:2 templates/errors/404.html:7
+msgid "Page not found"
+msgstr ""
+
+#: templates/errors/404.html:7
+msgid "The page you are looking for does not exist or has been moved."
+msgstr ""
+
+#: templates/errors/500.html:2 templates/errors/500.html:7
+msgid "Server error"
+msgstr ""
+
+#: templates/errors/500.html:7
+msgid "Something went wrong on our side. We are already working on it."
+msgstr ""
+
+#: templates/includes/pagination.html:2
+msgid "Pages"
+msgstr ""
+
+#: templates/includes/pagination.html:4
+msgid "Previous"
+msgstr ""
+
+#: templates/includes/pagination.html:9
+msgid "Next"
+msgstr ""
+
+#: templates/notifications/list.html:5
+msgid "Mark all as read"
+msgstr ""
+
+#: templates/notifications/list.html:16
+msgid "No notifications yet"
+msgstr ""
+
+#: templates/orders/checkout.html:2 templates/orders/checkout.html:5
+msgid "Checkout"
+msgstr ""
+
+#: templates/orders/checkout.html:42
+msgid ""
+"Transfer to the store's bank card or account, then upload a photo of the "
+"receipt. The order is confirmed after a manager verifies the payment."
+msgstr ""
+
+#: templates/orders/checkout.html:42
+msgid ""
+"Pay the courier in cash when you receive the order. A manager will call you "
+"to confirm."
+msgstr ""
+
+#: templates/orders/checkout.html:61
+msgid "Place order"
+msgstr ""
+
+#: templates/orders/checkout.html:62
+msgid ""
+"Prices of all items, including PC builds, are fixed at the moment the order "
+"is placed."
+msgstr ""
+
+#: templates/orders/checkout.html:76
+msgid "TJS"
+msgstr ""
+
+#: templates/orders/checkout.html:81 templates/orders/detail.html:41
+msgid "Free"
+msgstr ""
+
+#: templates/orders/checkout.html:83
+msgid "Delivery time:"
+msgstr ""
+
+#: templates/orders/checkout.html:83
+msgid "days"
+msgstr ""
+
+#: templates/orders/detail.html:8
+msgid "Placed"
+msgstr ""
+
+#: templates/orders/detail.html:26
+msgid ""
+"The payment was not confirmed. Please check the details and upload a new "
+"receipt."
+msgstr ""
+
+#: templates/orders/detail.html:26
+msgid "The order is awaiting payment by bank transfer."
+msgstr ""
+
+#: templates/orders/detail.html:27
+msgid "Pay and upload receipt"
+msgstr ""
+
+#: templates/orders/detail.html:30
+msgid ""
+"Receipt received — the manager is verifying the payment. The order will be "
+"confirmed only after the money is received."
+msgstr ""
+
+#: templates/orders/detail.html:32
+msgid "Payment in cash upon receipt. Please prepare the exact amount:"
+msgstr ""
+
+#: templates/orders/detail.html:46
+msgid "Payment receipts"
+msgstr ""
+
+#: templates/orders/detail.html:64
+msgid "Planned delivery date"
+msgstr ""
+
+#: templates/orders/detail.html:73
+msgid "Cancel this order?"
+msgstr ""
+
+#: templates/orders/detail.html:73
+msgid "Cancel order"
+msgstr ""
+
+#: templates/payments/pay.html:7
+msgid "Payment by bank transfer"
+msgstr ""
+
+#: templates/payments/pay.html:8
+#, python-format
+msgid ""
+"Order %(num)s has been created. Transfer the amount using the details below "
+"and upload the receipt."
+msgstr ""
+
+#: templates/payments/pay.html:14
+msgid "Amount to pay"
+msgstr ""
+
+#: templates/payments/pay.html:18
+msgid "Payment purpose / comment"
+msgstr ""
+
+#: templates/payments/pay.html:26
+msgid "Card number"
+msgstr ""
+
+#: templates/payments/pay.html:27
+msgid "Account number"
+msgstr ""
+
+#: templates/payments/pay.html:28
+msgid "Phone for transfer"
+msgstr ""
+
+#: templates/payments/pay.html:32
+msgid ""
+"Payment details have not been configured by the store yet. Please contact us"
+" by phone — your order is saved."
+msgstr ""
+
+#: templates/payments/pay.html:35
+msgid "How to pay"
+msgstr ""
+
+#: templates/payments/pay.html:37
+msgid "Open your bank's mobile app or visit a branch."
+msgstr ""
+
+#: templates/payments/pay.html:38
+msgid "Transfer the exact amount to the details above."
+msgstr ""
+
+#: templates/payments/pay.html:39
+msgid "In the comment, specify the order number."
+msgstr ""
+
+#: templates/payments/pay.html:40
+msgid "Take a screenshot or photo of the receipt and upload it on this page."
+msgstr ""
+
+#: templates/payments/pay.html:41
+msgid ""
+"The manager will verify the payment and confirm the order. You will receive "
+"a notification."
+msgstr ""
+
+#: templates/payments/pay.html:48
+msgid "Payment confirmation"
+msgstr ""
+
+#: templates/payments/pay.html:52
+msgid "The previous receipt was rejected"
+msgstr ""
+
+#: templates/payments/pay.html:54
+#, python-format
+msgid "The file is too large. Maximum size is %(max_mb)s MB."
+msgstr ""
+
+#: templates/payments/pay.html:55
+msgid "Receipt file"
+msgstr ""
+
+#: templates/payments/pay.html:57
+msgid "Upload a photo or screenshot of the receipt"
+msgstr ""
+
+#: templates/payments/pay.html:58
+#, python-format
+msgid "JPG, PNG, WEBP or PDF, up to %(max_mb)s MB"
+msgstr ""
+
+#: templates/payments/pay.html:62
+msgid "Send for verification"
+msgstr ""
+
+#: templates/payments/pay.html:64
+msgid ""
+"Uploading a receipt does not mean the payment is received: the order is "
+"confirmed only after a manager checks the transfer. We never ask for your "
+"card details."
+msgstr ""
+
+#: templates/payments/pay.html:67
+msgid ""
+"The manager is checking your payment. This usually takes up to 2 hours "
+"during working hours."
+msgstr ""
+
+#: templates/payments/pay.html:69
+msgid "Payment confirmed. Thank you!"
+msgstr ""
+
+#: templates/payments/pay.html:71
+msgid "Uploaded receipts"
+msgstr ""
+
+#: templates/payments/pay.html:73
+msgid "Go to order"
+msgstr ""

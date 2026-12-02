@@ -1,0 +1,19 @@
+{% extends "cabinet/base.html" %}{% load i18n %}
+{% block title %}{% translate "Delivery address" %}{% endblock %}
+{% block cabinet %}
+<h1 class="h3 mb-3">{% if instance %}{% translate "Edit address" %}{% else %}{% translate "New address" %}{% endif %}</h1>
+<form class="surface p-4" method="post" novalidate>{% csrf_token %}
+  <div class="row">
+    <div class="col-md-4">{% include "forms/field.html" with field=form.label %}</div>
+    <div class="col-md-4">{% include "forms/field.html" with field=form.recipient %}</div>
+    <div class="col-md-4">{% include "forms/field.html" with field=form.phone %}</div>
+    <div class="col-md-6">{% include "forms/field.html" with field=form.city %}</div>
+    <div class="col-md-6">{% include "forms/field.html" with field=form.district %}</div>
+    <div class="col-md-8">{% include "forms/field.html" with field=form.street %}</div>
+    <div class="col-md-4">{% include "forms/field.html" with field=form.apartment %}</div>
+    <div class="col-12">{% include "forms/field.html" with field=form.landmark %}</div>
+    <div class="col-12">{% include "forms/field.html" with field=form.is_default %}</div>
+  </div>
+  <div class="d-flex gap-2"><button class="btn btn-accent" type="submit">{% translate "Save" %}</button><a class="btn btn-ghost" href="{% url 'accounts:addresses' %}">{% translate "Cancel" %}</a></div>
+</form>
+{% endblock %}

@@ -1,0 +1,149 @@
+{% extends "base.html" %}{% load i18n static store %}
+{% block title %}{% translate "Computers, laptops and PC components" %}{% endblock %}
+{% block main %}
+<section class="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="container-xl position-relative">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 reveal">
+        <span class="eyebrow mb-4"><span class="pill">3D</span> {% translate "New: interactive PC configurator" %}</span>
+        <h1 class="mb-4">{% translate "A computer" %} <span class="accent">{% translate "worthy of you" %}</span></h1>
+        <p class="lead mb-4">{% translate "Processors, graphics cards, laptops and ready-made PCs with official warranty. Assemble your build in 3D — we check compatibility, assemble, test and deliver across Tajikistan." %}</p>
+        <div class="d-flex flex-wrap gap-2 mb-5">
+          <a class="btn btn-accent btn-lg" href="{% url 'builder:page' %}"><i class="bi bi-box"></i> {% translate "Build a computer" %}</a>
+          <a class="btn btn-ghost btn-lg" href="{% url 'catalog:index' %}">{% translate "View catalog" %} <i class="bi bi-arrow-right"></i></a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="num">{{ products_count }}+</div><div class="lbl">{% translate "products in stock" %}</div></div>
+          <div><div class="num">24/7</div><div class="lbl">{% translate "online orders" %}</div></div>
+          <div><div class="num">15</div><div class="lbl">{% translate "cities with delivery" %}</div></div>
+        </div>
+      </div>
+      <div class="col-lg-6 reveal">
+        <div class="hero-stage" id="heroStage">
+          <div class="stage-loader" data-loader><div class="spinner-border spinner-border-sm"></div></div>
+          <div class="stage-badge"><i class="bi bi-arrows-move text-green me-1"></i> {% translate "Drag to rotate" %}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% if component_categories %}
+<section class="section pt-3">
+  <div class="container-xl">
+    <div class="section-head reveal">
+      <div><h2>{% translate "Popular categories" %}</h2><p>{% translate "Everything for building and upgrading your PC" %}</p></div>
+      <a class="link-arrow" href="{% url 'catalog:index' %}">{% translate "All categories" %} <i class="bi bi-arrow-right"></i></a>
+    </div>
+    <div class="row g-3 row-cols-2 row-cols-sm-3 row-cols-lg-6">
+      {% for c in component_categories|slice:":12" %}
+      <div class="col"><a class="cat-tile reveal" href="{{ c.get_absolute_url }}"><img src="{% static c.illustration %}" alt="" loading="lazy"><div><div class="name">{{ c.name }}</div><div class="count">{% blocktranslate count n=c.n %}{{ n }} product{% plural %}{{ n }} products{% endblocktranslate %}</div></div></a></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% if popular %}
+<section class="section">
+  <div class="container-xl">
+    <div class="section-head reveal"><div><h2>{% translate "Popular products" %}</h2><p>{% translate "What our customers choose most often" %}</p></div>
+      <a class="link-arrow" href="{% url 'catalog:index' %}?sort=popular">{% translate "Show all" %} <i class="bi bi-arrow-right"></i></a></div>
+    {% include "includes/product_grid.html" with products=popular wide=True %}
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="container-xl">
+    <div class="row g-3">
+      <div class="col-lg-7">
+        <div class="promo beige reveal h-100">
+          <div class="small-caps" style="color:rgba(27,26,23,.6)">{% translate "PC configurator" %}</div>
+          <h3 class="h2 my-3" style="max-width:380px">{% translate "Assemble your PC in 3D" %}</h3>
+          <p class="text-muted-2" style="max-width:340px">{% translate "Choose components — we instantly check socket, memory, dimensions and power supply." %}</p>
+          <a class="btn btn-lg mt-2" style="background:#1b1a17;color:#eeeae3" href="{% url 'builder:page' %}">{% translate "Start building" %} <i class="bi bi-arrow-right"></i></a>
+          <img class="promo-img" src="{% static 'img/products/gaming_pc.svg' %}" alt="">
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="promo reveal h-100">
+          <div class="small-caps">{% translate "Special offers" %}</div>
+          <h3 class="h3 my-3" style="max-width:260px">{% translate "Discounts up to 15% on selected components" %}</h3>
+          <a class="btn btn-ghost mt-2" href="{% url 'catalog:index' %}?special=1">{% translate "See offers" %}</a>
+          <img class="promo-img" style="width:56%" src="{% static 'img/products/gpu.svg' %}" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% if specials %}
+<section class="section">
+  <div class="container-xl">
+    <div class="section-head reveal"><div><h2>{% translate "Special offers" %}</h2><p>{% translate "Reduced prices while stocks last" %}</p></div>
+      <a class="link-arrow" href="{% url 'catalog:index' %}?special=1">{% translate "All offers" %} <i class="bi bi-arrow-right"></i></a></div>
+    {% include "includes/product_grid.html" with products=specials wide=True %}
+  </div>
+</section>
+{% endif %}
+
+{% if new_arrivals %}
+<section class="section">
+  <div class="container-xl">
+    <div class="section-head reveal"><div><h2>{% translate "New arrivals" %}</h2><p>{% translate "Latest hardware in our warehouse" %}</p></div>
+      <a class="link-arrow" href="{% url 'catalog:index' %}?sort=new">{% translate "Show all" %} <i class="bi bi-arrow-right"></i></a></div>
+    {% include "includes/product_grid.html" with products=new_arrivals wide=True %}
+  </div>
+</section>
+{% endif %}
+
+{% if ready_pcs %}
+<section class="section">
+  <div class="container-xl">
+    <div class="section-head reveal"><div><h2>{% translate "Ready-made computers" %}</h2><p>{% translate "Assembled and stress-tested in our workshop" %}</p></div>
+      <a class="link-arrow" href="{% url 'catalog:index' %}?group=ready">{% translate "All systems" %} <i class="bi bi-arrow-right"></i></a></div>
+    {% include "includes/product_grid.html" with products=ready_pcs wide=True %}
+  </div>
+</section>
+{% endif %}
+
+{% if laptops %}
+<section class="section">
+  <div class="container-xl">
+    <div class="section-head reveal"><div><h2>{% translate "Laptops" %}</h2><p>{% translate "For study, work and gaming" %}</p></div>
+      {% for c in ready_categories %}{% if c.kind == "laptop" %}<a class="link-arrow" href="{{ c.get_absolute_url }}">{% translate "All laptops" %} <i class="bi bi-arrow-right"></i></a>{% endif %}{% endfor %}</div>
+    {% include "includes/product_grid.html" with products=laptops wide=True %}
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="container-xl">
+    <div class="section-head reveal"><div><h2>{% translate "Why TECHSTORE" %}</h2></div></div>
+    <div class="row g-3 row-cols-1 row-cols-sm-2 row-cols-lg-4">
+      <div class="col"><div class="feature reveal"><div class="ico"><i class="bi bi-shield-check"></i></div><h3>{% translate "Official warranty" %}</h3><p>{% translate "From 12 to 36 months on every product, service in Dushanbe." %}</p></div></div>
+      <div class="col"><div class="feature reveal"><div class="ico"><i class="bi bi-tools"></i></div><h3>{% translate "Assembly & testing" %}</h3><p>{% translate "We assemble your PC, route the cables and run stress tests before delivery." %}</p></div></div>
+      <div class="col"><div class="feature reveal"><div class="ico"><i class="bi bi-truck"></i></div><h3>{% translate "Delivery across Tajikistan" %}</h3><p>{% translate "Dushanbe — next day, regions — 2–5 days. Free in Dushanbe for orders over 5 000 TJS." %}</p></div></div>
+      <div class="col"><div class="feature reveal"><div class="ico"><i class="bi bi-wallet2"></i></div><h3>{% translate "Convenient payment" %}</h3><p>{% translate "Bank transfer or cash upon receipt — choose what suits you." %}</p></div></div>
+    </div>
+  </div>
+</section>
+{% endblock %}
+{% block extra_js %}
+{% include "builder/_importmap.html" %}
+<script type="module">
+  import { PCScene } from "{% static 'js/builder/pc-scene.js' %}";
+  const el = document.getElementById('heroStage');
+  const start = () => {
+    const scene = new PCScene(el, { autoRotate: true, showcase: true, interactiveZoom: false });
+    scene.showDefaultBuild();
+    el.querySelector('[data-loader]')?.remove();
+  };
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(e => { if (e[0].isIntersecting) { io.disconnect(); start(); } });
+    io.observe(el);
+  } else start();
+</script>
+{% endblock %}

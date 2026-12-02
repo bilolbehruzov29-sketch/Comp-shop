@@ -1,0 +1,19 @@
+{% extends "cabinet/base.html" %}{% load i18n %}
+{% block title %}{% translate "Notifications" %}{% endblock %}
+{% block cabinet %}
+<div class="d-flex justify-content-between align-items-center mb-3"><h1 class="h3 mb-0">{% translate "Notifications" %}</h1>
+{% if unread_notifications %}<form method="post" action="{% url 'notifications:read_all' %}">{% csrf_token %}<button class="btn btn-ghost btn-sm" type="submit">{% translate "Mark all as read" %}</button></form>{% endif %}</div>
+<div class="surface p-2">
+{% for n in notifications %}
+  <form method="post" action="{% url 'notifications:read' n.pk %}">{% csrf_token %}
+    <button class="w-100 text-start d-flex gap-3 p-3 border-0 bg-transparent text-body rounded-3 {% if not n.is_read %}fw-semi{% endif %}" type="submit" style="border-bottom:1px solid var(--line)!important">
+      <span class="avatar" style="{% if n.is_read %}opacity:.5{% endif %}"><i class="bi {% if 'order' in n.kind %}bi-box-seam{% elif 'payment' in n.kind %}bi-wallet2{% elif n.kind == 'phone_verified' %}bi-phone{% else %}bi-stars{% endif %}"></i></span>
+      <span class="flex-fill"><span class="d-flex justify-content-between gap-2"><span>{{ n.title }}</span><span class="small text-muted-2 fw-normal text-nowrap">{{ n.created_at|date:"d.m H:i" }}</span></span><span class="d-block small text-2 fw-normal">{{ n.message }}</span></span>
+      {% if not n.is_read %}<span class="count-badge position-static mt-1" style="min-width:10px;height:10px;padding:0"></span>{% endif %}
+    </button>
+  </form>
+{% empty %}
+  <div class="empty-state"><div class="ico"><i class="bi bi-bell"></i></div><div class="text-muted-2">{% translate "No notifications yet" %}</div></div>
+{% endfor %}
+</div>
+{% endblock %}

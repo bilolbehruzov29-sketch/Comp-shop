@@ -1,0 +1,57 @@
+{% extends "dashboard/base.html" %}{% load i18n %}
+{% block title %}{% if product %}{{ product.name }}{% else %}{% translate "New product" %}{% endif %}{% endblock %}
+{% block dash %}
+<a class="small" href="{% url 'dashboard:products' %}"><i class="bi bi-arrow-left"></i> {% translate "Products" %}</a>
+<h1 class="h3 my-2">{% if product %}{{ product.name }}{% else %}{% translate "New product" %}{% endif %}</h1>
+<form method="post" enctype="multipart/form-data" novalidate>{% csrf_token %}
+  {% if form.non_field_errors %}<div class="alert alert-danger">{{ form.non_field_errors }}</div>{% endif %}
+  <div class="row g-4">
+    <div class="col-xl-8 d-flex flex-column gap-4">
+      <div class="surface p-4"><h2 class="h6 mb-3">{% translate "Main" %}</h2><div class="row">
+        <div class="col-md-8">{% include "forms/field.html" with field=form.name %}</div><div class="col-md-4">{% include "forms/field.html" with field=form.sku %}</div>
+        <div class="col-md-4">{% include "forms/field.html" with field=form.slug %}</div><div class="col-md-4">{% include "forms/field.html" with field=form.category %}</div><div class="col-md-4">{% include "forms/field.html" with field=form.brand %}</div>
+      </div></div>
+      <div class="surface p-4"><h2 class="h6 mb-3">{% translate "Descriptions" %}</h2>
+        <ul class="nav nav-pills-soft mb-3" role="tablist">{% for code, label in LANGUAGES_LIST %}{% endfor %}
+          <li class="nav-item"><button class="nav-link active" type="button" data-bs-toggle="pill" data-bs-target="#lTg">Тоҷикӣ</button></li>
+          <li class="nav-item"><button class="nav-link" type="button" data-bs-toggle="pill" data-bs-target="#lRu">Русский</button></li>
+          <li class="nav-item"><button class="nav-link" type="button" data-bs-toggle="pill" data-bs-target="#lEn">English</button></li></ul>
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="lTg">{% include "forms/field.html" with field=form.short_description_tg %}{% include "forms/field.html" with field=form.description_tg %}</div>
+          <div class="tab-pane fade" id="lRu">{% include "forms/field.html" with field=form.short_description_ru %}{% include "forms/field.html" with field=form.description_ru %}</div>
+          <div class="tab-pane fade" id="lEn">{% include "forms/field.html" with field=form.short_description_en %}{% include "forms/field.html" with field=form.description_en %}</div>
+        </div>
+      </div>
+      <div class="surface p-4"><h2 class="h6 mb-3">{% translate "Specifications" %}</h2>
+        {{ specs.management_form }}
+        <div class="table-wrap"><table class="table table-sm align-middle"><thead><tr><th>{% translate "Name" %} TG / RU / EN</th><th>{% translate "Value" %} TG / RU / EN</th><th>#</th><th></th></tr></thead><tbody>
+        {% for f in specs %}<tr>{% for h in f.hidden_fields %}{{ h }}{% endfor %}
+          <td style="min-width:200px">{{ f.name_tg }}{{ f.name_ru }}{{ f.name_en }}</td><td style="min-width:200px">{{ f.value_tg }}{{ f.value_ru }}{{ f.value_en }}</td><td style="width:70px">{{ f.sort_order }}</td><td>{% if f.instance.pk %}<label class="small text-red">{{ f.DELETE }} {% translate "delete" %}</label>{% endif %}</td></tr>
+          {% if f.errors %}<tr><td colspan="4" class="text-red small">{{ f.errors }}</td></tr>{% endif %}{% endfor %}
+        </tbody></table></div>
+      </div>
+      <div class="surface p-4"><h2 class="h6 mb-3">{% translate "3D configurator data" %}</h2>
+        <div class="row"><div class="col-md-4">{% include "forms/field.html" with field=form.power_draw %}</div><div class="col-md-4">{% include "forms/field.html" with field=form.accent_color %}</div><div class="col-md-4">{% include "forms/field.html" with field=form.model_3d %}</div></div>
+        {% include "forms/field.html" with field=form.compat %}
+        <div class="small text-muted-2">{% translate "Examples" %}: <code>{"socket": "AM5", "tdp": 120, "igpu": true}</code> · <code>{"length_mm": 305, "tdp": 285, "recommended_psu": 750}</code> · <code>{"form_factors": ["ATX","mATX"], "max_gpu_length": 365}</code></div>
+      </div>
+    </div>
+    <div class="col-xl-4 d-flex flex-column gap-4">
+      <div class="surface p-4"><h2 class="h6 mb-3">{% translate "Price & stock" %}</h2>
+        {% include "forms/field.html" with field=form.price %}{% include "forms/field.html" with field=form.old_price %}{% include "forms/field.html" with field=form.stock %}{% include "forms/field.html" with field=form.warranty_months %}
+        {% include "forms/field.html" with field=form.is_active %}{% include "forms/field.html" with field=form.is_featured %}{% include "forms/field.html" with field=form.is_new %}
+      </div>
+      <div class="surface p-4"><h2 class="h6 mb-3">{% translate "Photos" %}</h2>
+        {{ images.management_form }}
+        {% for f in images %}<div class="surface-2 p-3 mb-2">{% for h in f.hidden_fields %}{{ h }}{% endfor %}
+          {% if f.instance.pk %}<img src="{{ f.instance.image.url }}" alt="" style="max-height:90px" class="mb-2 d-block">{% endif %}
+          {{ f.image }}{{ f.alt.as_widget }}<div class="d-flex gap-2 mt-1 align-items-center">{{ f.sort_order }}{% if f.instance.pk %}<label class="small text-red">{{ f.DELETE }} {% translate "delete" %}</label>{% endif %}</div>
+          {% for e in f.errors.values %}<div class="text-red small">{{ e }}</div>{% endfor %}</div>{% endfor %}
+        <div class="small text-muted-2">{% translate "JPG, PNG or WEBP, up to 8 MB. Save to add more." %}</div>
+      </div>
+      <button class="btn btn-accent btn-lg" type="submit">{% translate "Save product" %}</button>
+    </div>
+  </div>
+</form>
+{% endblock %}
+{% block extra_js %}<script>document.querySelectorAll('form input:not([type=checkbox]):not([type=hidden]):not(.form-control), form select:not(.form-select), form textarea:not(.form-control)').forEach(el => el.classList.add(el.tagName === 'SELECT' ? 'form-select' : 'form-control', 'form-control-sm', 'mb-1'));</script>{% endblock %}

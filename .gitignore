@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+/media/
+/private_media/
+/staticfiles/
+*.sqlite3
+.coverage
+htmlcov/

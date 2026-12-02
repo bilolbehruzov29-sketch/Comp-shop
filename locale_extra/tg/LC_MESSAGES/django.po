@@ -1,0 +1,262 @@
+#
+msgid ""
+msgstr ""
+"Language: tg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "This account is currently inactive."
+msgstr "Ин ҳисоб ҳоло ғайрифаъол аст."
+
+msgid "You cannot remove your primary email address."
+msgstr "Шумо суроғаи асосии email-ро нест карда наметавонед."
+
+msgid "This email address is already associated with this account."
+msgstr "Ин суроғаи email аллакай ба ин ҳисоб пайваст аст."
+
+msgid "The email address and/or password you specified are not correct."
+msgstr "Суроғаи email ва/ё пароли воридшуда нодуруст аст."
+
+msgid "A user is already registered with this email address."
+msgstr "Корбар бо ин суроғаи email аллакай қайд шудааст."
+
+msgid "Please type your current password."
+msgstr "Пароли ҷории худро ворид кунед."
+
+msgid "Incorrect code."
+msgstr "Рамз нодуруст аст."
+
+msgid "Incorrect password."
+msgstr "Парол нодуруст аст."
+
+msgid "Invalid or expired key."
+msgstr "Калид нодуруст аст ё мӯҳлаташ гузаштааст."
+
+msgid "Invalid login."
+msgstr "Воридшавии нодуруст."
+
+msgid "The password reset token was invalid."
+msgstr "Рамзи барқарорсозии парол нодуруст буд."
+
+msgid "Too many failed login attempts. Try again later."
+msgstr "Кӯшишҳои ноком барои ворид шудан аз ҳад зиёд. Баъдтар кӯшиш кунед."
+
+msgid "The email address is not assigned to any user account."
+msgstr "Ин суроғаи email ба ягон ҳисоб тааллуқ надорад."
+
+msgid "Your primary email address must be verified."
+msgstr "Суроғаи асосии email бояд тасдиқ шавад."
+
+msgid "The new value must be different from the current one."
+msgstr "Қимати нав бояд аз қимати ҷорӣ фарқ кунад."
+
+msgid "Be patient, you are sending too many requests."
+msgstr "Лутфан сабр кунед, шумо дархостҳои аз ҳад зиёд мефиристед."
+
+msgid "Email"
+msgstr "Email"
+
+msgid "You must type the same password each time."
+msgstr "Ҳар ду маротиба паролро якхела ворид кунед."
+
+msgid "Password"
+msgstr "Парол"
+
+msgid "Remember Me"
+msgstr "Маро дар хотир дор"
+
+msgid "Email (again)"
+msgstr "Email (боз як бор)"
+
+msgid "Email address confirmation"
+msgstr "Тасдиқи суроғаи email"
+
+msgid "You must type the same email each time."
+msgstr "Ҳар ду маротиба email-ро якхела ворид кунед."
+
+msgid "Password (again)"
+msgstr "Парол (боз як бор)"
+
+msgid "Current Password"
+msgstr "Пароли ҷорӣ"
+
+msgid "New Password"
+msgstr "Пароли нав"
+
+msgid "New Password (again)"
+msgstr "Пароли нав (боз як бор)"
+
+msgid "Code"
+msgstr "Рамз"
+
+msgid "verified"
+msgstr "тасдиқшуда"
+
+msgid "primary"
+msgstr "асосӣ"
+
+#, python-format
+msgid ""
+"An account already exists with this email address. Please sign in to that "
+"account first, then connect your %s account."
+msgstr ""
+"Ҳисоб бо ин суроғаи email аллакай вуҷуд дорад. Аввал ба он ворид шавед, баъд"
+" ҳисоби %s-ро пайваст кунед."
+
+msgid "Your account has no password set up."
+msgstr "Барои ҳисоби шумо парол гузошта нашудааст."
+
+msgid "Your account has no verified email address."
+msgstr "Ҳисоби шумо суроғаи тасдиқшудаи email надорад."
+
+msgid "You cannot disconnect your last remaining third-party account."
+msgstr "Шумо охирин ҳисоби берунаи худро ҷудо карда наметавонед."
+
+msgid "The third-party account is already connected to a different account."
+msgstr "Ҳисоби берунӣ аллакай ба ҳисоби дигар пайваст аст."
+
+msgid "Account Inactive"
+msgstr "Ҳисоб ғайрифаъол аст"
+
+msgid "This account is inactive."
+msgstr "Ин ҳисоб ғайрифаъол аст."
+
+msgid "Sign In"
+msgstr "Даромадан"
+
+msgid "Password Reset"
+msgstr "Барқарорсозии парол"
+
+msgid "Email Addresses"
+msgstr "Суроғаҳои email"
+
+msgid "The following email addresses are associated with your account:"
+msgstr "Суроғаҳои зерини email ба ҳисоби шумо пайваст мебошанд:"
+
+msgid "Unverified"
+msgstr "Тасдиқнашуда"
+
+msgid "Primary"
+msgstr "Асосӣ"
+
+msgid "Make Primary"
+msgstr "Асосӣ кардан"
+
+msgid "Re-send Verification"
+msgstr "Тасдиқро дубора фиристодан"
+
+msgid "Add Email Address"
+msgstr "Илова кардани суроғаи email"
+
+msgid "Add Email"
+msgstr "Илова кардани email"
+
+msgid "Do you really want to remove the selected email address?"
+msgstr "Шумо воқеан мехоҳед суроғаи интихобшударо нест кунед?"
+
+#, python-format
+msgid "Hello from %(site_name)s!"
+msgstr "Салом аз %(site_name)s!"
+
+msgid "Please Confirm Your Email Address"
+msgstr "Лутфан суроғаи email-и худро тасдиқ кунед"
+
+msgid "Password Reset Email"
+msgstr "Мактуби барқарорсозии парол"
+
+msgid "Confirm Email Address"
+msgstr "Тасдиқи суроғаи email"
+
+msgid "Sign Out"
+msgstr "Баромадан"
+
+msgid "Are you sure you want to sign out?"
+msgstr "Шумо мутмаинед, ки мехоҳед бароед?"
+
+#, python-format
+msgid "You cannot remove your primary email address (%(email)s)."
+msgstr "Шумо суроғаи асосии email (%(email)s)-ро нест карда наметавонед."
+
+#, python-format
+msgid "Confirmation email sent to %(email)s."
+msgstr "Мактуби тасдиқ ба %(email)s фиристода шуд."
+
+#, python-format
+msgid "You have confirmed %(email)s."
+msgstr "Шумо %(email)s-ро тасдиқ кардед."
+
+#, python-format
+msgid "Removed email address %(email)s."
+msgstr "Суроғаи email %(email)s нест карда шуд."
+
+#, python-format
+msgid "Successfully signed in as %(name)s."
+msgstr "Шумо ҳамчун %(name)s бомуваффақият ворид шудед."
+
+msgid "You have signed out."
+msgstr "Шумо баромадед."
+
+msgid "Password successfully changed."
+msgstr "Парол бомуваффақият иваз карда шуд."
+
+msgid "Password successfully set."
+msgstr "Парол бомуваффақият гузошта шуд."
+
+msgid "Primary email address set."
+msgstr "Суроғаи асосии email муқаррар шуд."
+
+msgid "Change Password"
+msgstr "Иваз кардани парол"
+
+msgid ""
+"Forgotten your password? Enter your email address below, and we'll send you "
+"an email allowing you to reset it."
+msgstr ""
+"Паролро фаромӯш кардед? Суроғаи email-и худро ворид кунед, мо мактуб барои "
+"барқарорсозии парол мефиристем."
+
+msgid "Reset My Password"
+msgstr "Барқарор кардани парол"
+
+msgid "Please contact us if you have any trouble resetting your password."
+msgstr ""
+"Агар ҳангоми барқарорсозии парол мушкилӣ пайдо шавад, бо мо тамос гиред."
+
+msgid ""
+"We have sent you an email. If you have not received it please check your "
+"spam folder. Otherwise contact us if you do not receive it in a few minutes."
+msgstr ""
+"Мо ба шумо мактуб фиристодем. Агар онро нагирифта бошед, ҷузвдони спамро "
+"санҷед. Агар дар чанд дақиқа нарасад, бо мо тамос гиред."
+
+msgid "Bad Token"
+msgstr "Калиди нодуруст"
+
+msgid "Your password is now changed."
+msgstr "Пароли шумо иваз карда шуд."
+
+msgid "Set Password"
+msgstr "Гузоштани парол"
+
+msgid "Enter your password:"
+msgstr "Пароли худро ворид кунед:"
+
+msgid "Signup"
+msgstr "Бақайдгирӣ"
+
+msgid "Sign Up"
+msgstr "Бақайдгирӣ"
+
+msgid "Note"
+msgstr "Эзоҳ"
+
+#, python-format
+msgid "You are already logged in as %(user_display)s."
+msgstr "Шумо аллакай ҳамчун %(user_display)s ворид шудаед."
+
+msgid "Warning:"
+msgstr "Диққат:"
+
+msgid "Verify Your Email Address"
+msgstr "Суроғаи email-и худро тасдиқ кунед"

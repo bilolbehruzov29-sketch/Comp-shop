@@ -1,0 +1,79 @@
+{% extends "dashboard/base.html" %}{% load i18n store %}
+{% block title %}{{ order.number }}{% endblock %}
+{% block dash %}
+<div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-3">
+  <div><a class="small" href="{% if is_manager %}{% url 'dashboard:orders' %}{% else %}{% url 'dashboard:deliveries' %}{% endif %}"><i class="bi bi-arrow-left"></i> {% translate "Back" %}</a>
+    <h1 class="h3 mb-0 mt-1">{{ order.number }}</h1><div class="small text-muted-2">{{ order.created_at|date:"d.m.Y H:i" }} · {{ order.get_payment_method_display }}</div></div>
+  <div class="d-flex gap-2"><span class="status-pill st-{{ order.status }}">{{ order.get_status_display }}</span><span class="status-pill st-{{ order.payment_status }}">{{ order.get_payment_status_display }}</span></div>
+</div>
+<div class="row g-4">
+  <div class="col-xl-7 d-flex flex-column gap-4">
+    {% if is_manager and order.is_bank_transfer %}
+    <div class="surface p-4">
+      <h2 class="h5 mb-3"><i class="bi bi-patch-check text-accent"></i> {% translate "Payment verification" %}</h2>
+      {% for r in receipts %}
+      <div class="mb-3 pb-3 border-bottom" style="border-color:var(--line)!important">
+        <div class="d-flex justify-content-between align-items-center mb-2"><span class="small text-muted-2">{{ r.uploaded_at|date:"d.m.Y H:i" }} · {{ r.original_name }}</span><span class="status-pill st-{{ r.status }}">{{ r.get_status_display }}</span></div>
+        {% if r.is_pdf %}<a class="btn btn-ghost btn-sm" href="{% url 'payments:receipt' r.pk %}" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i> {% translate "Open PDF" %}</a>
+        {% else %}<a href="{% url 'payments:receipt' r.pk %}" target="_blank" rel="noopener"><img class="receipt-thumb" src="{% url 'payments:receipt' r.pk %}" alt="{% translate 'Receipt' %}"></a>{% endif %}
+        {% if r.note %}<div class="small mt-2">{% translate "Customer note" %}: {{ r.note }}</div>{% endif %}
+        {% if r.review_comment %}<div class="small text-muted-2">{% translate "Comment" %}: {{ r.review_comment }} ({{ r.reviewed_by }})</div>{% endif %}
+      </div>
+      {% empty %}<p class="text-muted-2 small">{% translate "The customer has not uploaded a receipt yet." %}</p>{% endfor %}
+      <div class="small mb-2">{% translate "Amount due" %}: <b>{{ order.payment.amount|money }}</b></div>
+      {% if order.payment_status != "confirmed" and order.status != "cancelled" %}
+      <form method="post" action="{% url 'dashboard:order_payment' order.number %}">{% csrf_token %}
+        <textarea class="form-control mb-2" name="comment" rows="2" placeholder="{% translate 'Comment (required to reject)' %}"></textarea>
+        <div class="d-flex flex-wrap gap-2">
+          <button class="btn btn-green" name="action" value="confirm" type="submit" onclick="return confirm('{% translate "Confirm that the money has been received in the account?" %}')"><i class="bi bi-check2-circle"></i> {% translate "Confirm payment" %}</button>
+          {% if order.payment_status == "pending_review" %}<button class="btn btn-outline-danger" name="action" value="reject" type="submit"><i class="bi bi-x-circle"></i> {% translate "Reject" %}</button>{% endif %}
+        </div>
+        <div class="small text-muted-2 mt-2">{% translate "Confirm only after you have checked that the money has actually arrived in the bank account." %}</div>
+      </form>
+      {% else %}<div class="small text-muted-2">{% if order.payment.reviewed_by %}{% translate "Reviewed by" %} {{ order.payment.reviewed_by }} · {{ order.payment.reviewed_at|date:"d.m.Y H:i" }}{% endif %}</div>{% endif %}
+    </div>
+    {% endif %}
+    <div class="surface p-4">
+      <h2 class="h5 mb-3">{% translate "Items" %}</h2>
+      {% include "orders/_items.html" %}
+      <div class="summary-row mt-2"><span>{% translate "Goods" %}</span><span>{{ order.subtotal|money }}</span></div>
+      <div class="summary-row"><span>{% translate "Delivery" %}</span><span>{{ order.delivery_cost|money }}</span></div>
+      <div class="summary-row total"><span>{% translate "Total" %}</span><span>{{ order.total|money }}</span></div>
+    </div>
+  </div>
+  <div class="col-xl-5 d-flex flex-column gap-4">
+    <div class="surface p-4">
+      <h2 class="h5 mb-3">{% translate "Change status" %}</h2>
+      {% if status_form %}
+      <form method="post" action="{% url 'dashboard:order_status' order.number %}">{% csrf_token %}
+        {% include "forms/form.html" with form=status_form %}
+        <button class="btn btn-accent w-100" type="submit">{% translate "Update status" %}</button>
+      </form>
+      {% else %}<p class="small text-muted-2 mb-0">{% if order.is_bank_transfer and not order.is_paid and order.status != "cancelled" %}{% translate "Waiting for payment verification before the order can be confirmed." %}{% else %}{% translate "No status changes are available." %}{% endif %}</p>{% endif %}
+      {% if can_mark_cash %}
+      <form method="post" action="{% url 'dashboard:order_cash' order.number %}" class="mt-3" data-confirm="{% translate 'Confirm that the cash has been received from the customer?' %}">{% csrf_token %}
+        <input type="hidden" name="next" value="{{ request.path }}">
+        <button class="btn btn-green w-100" type="submit"><i class="bi bi-cash-coin"></i> {% translate "Cash received" %} · {{ order.total|money }}</button>
+      </form>
+      {% endif %}
+    </div>
+    <div class="surface p-4">
+      <h2 class="h5 mb-3">{% translate "Customer & delivery" %}</h2>
+      <div class="small text-muted-2">{% translate "Recipient" %}</div><div class="mb-2">{{ order.full_name }} · <a href="tel:{{ order.phone }}">{{ order.phone|phone }}</a>{% if order.email %}<div class="small">{{ order.email }}</div>{% endif %}</div>
+      <div class="small text-muted-2">{% translate "Address" %}</div><div class="mb-2">{{ order.full_address }}{% if order.landmark %}<div class="small">{% translate "Landmark" %}: {{ order.landmark }}</div>{% endif %}</div>
+      {% if order.comment %}<div class="small text-muted-2">{% translate "Comment" %}</div><div class="mb-2">{{ order.comment }}</div>{% endif %}
+      <div class="small text-muted-2">{% translate "Delivery status" %}</div><div class="mb-3"><span class="status-pill st-{{ order.delivery.status }}">{{ order.delivery.get_status_display }}</span> {% if order.delivery.courier %}· {{ order.delivery.courier }}{% endif %}{% if order.delivery.cash_collected %} · <span class="text-green">{% translate "cash received" %}</span>{% endif %}</div>
+      {% if delivery_form %}
+      <form method="post" action="{% url 'dashboard:order_delivery' order.number %}">{% csrf_token %}
+        {% include "forms/form.html" with form=delivery_form %}
+        <button class="btn btn-ghost w-100" type="submit">{% translate "Save delivery" %}</button>
+      </form>
+      {% endif %}
+    </div>
+    <div class="surface p-4">
+      <h2 class="h5 mb-3">{% translate "Status history" %}</h2>
+      <ul class="timeline">{% for h in history %}<li><div class="fw-semi">{{ h.get_status_display }} <span class="small text-muted-2 fw-normal">· {{ h.get_payment_status_display }}</span></div>{% if h.comment %}<div class="small text-2">{{ h.comment }}</div>{% endif %}<div class="when">{{ h.created_at|date:"d.m.Y H:i" }}{% if h.changed_by %} · {{ h.changed_by }}{% endif %}</div></li>{% endfor %}</ul>
+    </div>
+  </div>
+</div>
+{% endblock %}

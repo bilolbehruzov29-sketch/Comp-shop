@@ -1,0 +1,97 @@
+{% extends "base.html" %}{% load i18n static %}
+{% block title %}{% translate "PC configurator" %}{% endblock %}
+{% block meta_description %}{% translate "Build your own PC in 3D: choose components, check compatibility and power, and order the whole build in one click." %}{% endblock %}
+{% block main %}
+<div class="container-xl pt-3 pb-4">
+  <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
+    <div>
+      <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="{% url 'core:home' %}">{% translate "Home" %}</a></li><li class="breadcrumb-item active">{% translate "PC configurator" %}</li></ol></nav>
+      <h1 class="h2 mb-0">{% translate "Build your PC" %}</h1>
+      {% if editing %}<div class="text-muted-2 small mt-1"><i class="bi bi-pencil"></i> {% blocktranslate with name=editing.name %}Editing build “{{ name }}”{% endblocktranslate %}</div>{% endif %}
+    </div>
+    <div class="d-flex gap-2">
+      {% if user.is_authenticated %}<a class="btn btn-ghost btn-sm" href="{% url 'builder:mine' %}"><i class="bi bi-collection"></i> {% translate "My builds" %}</a>{% endif %}
+      <button class="btn btn-ghost btn-sm" id="resetBuild" type="button"><i class="bi bi-arrow-counterclockwise"></i> {% translate "Reset" %}</button>
+    </div>
+  </div>
+
+  <div class="builder-mobile-tabs" role="tablist" aria-label="{% translate 'Components' %}">
+    {% for s in slots %}<button type="button" class="chip" data-slot="{{ s.key }}" data-icon="{{ s.icon }}"><i class="bi {{ s.icon }}"></i> {{ s.label }}</button>{% endfor %}
+  </div>
+
+  <div class="builder-layout">
+    <aside class="d-flex flex-column gap-3">
+      <div class="slot-list desktop-only" aria-label="{% translate 'Components' %}">
+        {% for s in slots %}
+        <div class="slot" data-slot="{{ s.key }}" data-icon="{{ s.icon }}" role="button" tabindex="0">
+          <span class="slot-ico"><i class="bi {{ s.icon }}"></i></span>
+          <span class="min-w-0"><span class="slot-label d-block">{{ forloop.counter }}. {{ s.label }}</span><span class="slot-name empty d-block">{% translate "Not selected" %}</span><span class="slot-price d-block text-accent"></span></span>
+          <button class="remove" type="button" hidden aria-label="{% translate 'Remove' %}"><i class="bi bi-x-lg"></i></button>
+        </div>
+        {% endfor %}
+      </div>
+      <div class="surface p-3 option-panel">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <h2 class="h6 mb-0" id="optTitle"></h2>
+          <select class="form-select form-select-sm w-auto py-1" id="optSort" aria-label="{% translate 'Sort' %}">
+            <option value="price">{% translate "Cheaper first" %}</option><option value="price_desc">{% translate "More expensive first" %}</option>
+          </select>
+        </div>
+        <input class="form-control form-control-sm mb-2" id="optSearch" type="search" placeholder="{% translate 'Search by name or brand' %}">
+        <div class="option-list" id="options"></div>
+      </div>
+    </aside>
+
+    <section class="builder-stage" id="stage" aria-label="{% translate '3D preview of the computer' %}">
+      <div class="stage-loader" data-stage-loader><div class="text-center"><div class="spinner-border mb-2"></div><div class="small">{% translate "Loading 3D…" %}</div></div></div>
+      <div class="stage-hint"><span class="tag"><i class="bi bi-hand-index"></i> {% translate "Rotate · zoom · tap a component" %}</span><span class="tag">{% translate "Parts" %}: <b id="partsCount">0/8</b></span></div>
+      <div class="part-labels" id="partLabels"></div>
+      <div class="stage-toolbar" role="toolbar">
+        <button type="button" data-tool="rotate" aria-pressed="false" title="{% translate 'Auto-rotate' %}"><i class="bi bi-arrow-repeat"></i></button>
+        <button type="button" data-tool="glass" aria-pressed="false" title="{% translate 'Remove side panel' %}"><i class="bi bi-layout-sidebar-inset-reverse"></i></button>
+        <button type="button" data-tool="explode" aria-pressed="false" title="{% translate 'Exploded view' %}"><i class="bi bi-arrows-angle-expand"></i></button>
+        <button type="button" data-tool="labels" aria-pressed="false" title="{% translate 'Labels' %}"><i class="bi bi-tag"></i></button>
+        <button type="button" data-tool="reset" title="{% translate 'Reset view' %}"><i class="bi bi-bullseye"></i></button>
+      </div>
+    </section>
+
+    <aside class="surface p-3 p-lg-4 summary-panel">
+      <div class="small-caps">{% translate "Build total" %}</div>
+      <div class="big-total my-1" id="total">0</div>
+      <div class="text-muted-2 small mb-3">{% translate "Prices are fixed at the moment of checkout." %}</div>
+
+      <div class="d-flex justify-content-between small mb-1"><span>{% translate "Estimated power" %}</span><b id="power">0</b></div>
+      <div class="power-meter mb-1"><div class="fill" id="powerFill" style="width:0"></div></div>
+      <div class="d-flex justify-content-between small text-muted-2 mb-3"><span id="powerHint"></span><span>{% translate "Recommended PSU" %}: <b class="text-2" id="recPsu"></b></span></div>
+
+      <button class="w-100 surface-2 p-2 mb-3 text-start d-flex gap-2 align-items-center" id="suggestPsu" type="button" hidden style="color:inherit">
+        <i class="bi bi-lightning-charge-fill text-green fs-5"></i>
+        <span class="small"><span class="d-block text-muted-2">{% translate "Suggested power supply" %}</span><b data-suggest-name></b> · <span data-suggest-price></span></span>
+        <i class="bi bi-plus-circle ms-auto"></i>
+      </button>
+
+      <div class="d-flex justify-content-between align-items-center mb-3" id="ramRow" hidden>
+        <label class="small" for="ramQty">{% translate "Memory kits" %}</label>
+        <input class="form-control form-control-sm w-auto" id="ramQty" type="number" min="1" max="{{ max_ram }}" value="1" style="width:80px!important">
+      </div>
+
+      <div class="small-caps mb-2">{% translate "Compatibility" %}</div>
+      <div id="issues" class="mb-3"></div>
+
+      <label class="form-label small" for="buildName">{% translate "Build name" %}</label>
+      <input class="form-control mb-3" id="buildName" maxlength="100" placeholder="{% translate 'My gaming PC' %}" value="{{ editing.name|default:'' }}">
+      <div class="d-grid gap-2">
+        <button class="btn btn-accent btn-lg" id="addToCart" type="button" disabled><i class="bi bi-bag-plus"></i> {% translate "Add the build to cart" %}</button>
+        <div class="small text-muted-2 text-center" id="addHint"></div>
+        <button class="btn btn-ghost" id="saveBuild" type="button"><i class="bi bi-bookmark"></i> {% translate "Save to my account" %}</button>
+      </div>
+      <div class="small text-muted-2 mt-3"><i class="bi bi-tools text-green"></i> {% translate "We assemble and test every build before delivery." %}</div>
+    </aside>
+  </div>
+</div>
+{{ config|json_script:"builder-config" }}
+{% endblock %}
+{% block extra_js %}
+{% include "builder/_importmap.html" %}
+<script type="module" src="{% static 'js/builder/builder.js' %}"></script>
+{% endblock %}

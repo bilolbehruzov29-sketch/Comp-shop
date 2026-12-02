@@ -1,0 +1,18 @@
+{% extends "dashboard/base.html" %}{% load i18n store %}
+{% block title %}{% translate "Deliveries" %}{% endblock %}
+{% block dash %}
+<h1 class="h3 mb-3">{% translate "Deliveries" %}</h1>
+<div class="d-flex flex-wrap gap-2 mb-3"><a class="chip {% if not request.GET.status %}active{% endif %}" href="?">{% translate "All" %}</a>{% for k, l in statuses %}<a class="chip {% if request.GET.status == k %}active{% endif %}" href="?status={{ k }}">{{ l }}</a>{% endfor %}</div>
+<div class="d-flex flex-column gap-2">
+{% for d in deliveries %}
+  <div class="surface p-3 p-md-4">
+    <div class="row g-2 align-items-center">
+      <div class="col-md-3"><a href="{% url 'dashboard:order' d.order.number %}"><b>{{ d.order.number }}</b></a><div class="small text-muted-2">{% if d.scheduled_date %}{{ d.scheduled_date|date:"d.m.Y" }}{% else %}{% translate "date not set" %}{% endif %}</div></div>
+      <div class="col-md-4">{{ d.order.full_name }} · <a href="tel:{{ d.order.phone }}">{{ d.order.phone|phone }}</a><div class="small text-muted-2">{{ d.order.full_address }}{% if d.order.landmark %} · {{ d.order.landmark }}{% endif %}</div></div>
+      <div class="col-md-3"><span class="status-pill st-{{ d.order.status }}">{{ d.order.get_status_display }}</span><div class="small text-muted-2 mt-1">{{ d.get_status_display }}{% if d.courier %} · {{ d.courier }}{% endif %}</div></div>
+      <div class="col-md-2 text-md-end"><div class="fw-semi">{{ d.order.total|money }}</div><div class="small {% if d.order.payment_status == 'confirmed' %}text-green{% else %}text-muted-2{% endif %}">{{ d.order.get_payment_status_display }}</div></div>
+    </div>
+  </div>
+{% empty %}<div class="surface empty-state"><div class="ico"><i class="bi bi-truck"></i></div><div class="text-muted-2">{% translate "No deliveries" %}</div></div>{% endfor %}
+</div>
+{% endblock %}

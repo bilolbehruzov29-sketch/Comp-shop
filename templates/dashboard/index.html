@@ -1,0 +1,42 @@
+{% extends "dashboard/base.html" %}{% load i18n store %}
+{% block title %}{% translate "Overview" %}{% endblock %}
+{% block dash %}
+<h1 class="h3 mb-3">{% translate "Overview" %}</h1>
+<div class="row g-3 mb-4 row-cols-2 row-cols-xl-4">
+  <div class="col"><div class="kpi"><div class="l"><i class="bi bi-cash-stack"></i>{% translate "Revenue (paid)" %}</div><div class="v">{{ stats.revenue|money }}</div><div class="small text-muted-2">{% translate "this month" %}: {{ stats.revenue_month|money }}</div></div></div>
+  <div class="col"><div class="kpi"><div class="l"><i class="bi bi-receipt"></i>{% translate "Orders" %}</div><div class="v">{{ stats.orders }}</div><div class="small text-muted-2">{% translate "today" %}: {{ stats.orders_today }}</div></div></div>
+  <div class="col"><div class="kpi"><div class="l"><i class="bi bi-people"></i>{% translate "Users" %}</div><div class="v">{{ stats.users }}</div></div></div>
+  <div class="col"><a class="kpi d-block text-body" href="{% url 'dashboard:payments' %}"><div class="l"><i class="bi bi-patch-check"></i>{% translate "Receipts to review" %}</div><div class="v {% if stats.pending_receipts %}text-accent{% endif %}">{{ stats.pending_receipts }}</div><div class="small text-muted-2">{% translate "low stock" %}: {{ stats.low_stock }}</div></a></div>
+</div>
+<div class="row g-4 mb-4">
+  <div class="col-xl-8"><div class="surface p-4 h-100">
+    <h2 class="h6 mb-3">{% translate "Paid revenue, last 14 days" %}</h2>
+    <div class="bars pb-4">{% for d in days %}<div class="bar" style="height:{{ d.pct }}%" title="{{ d.date|date:'d.m' }}: {{ d.value|money }}"><span>{{ d.date|date:"d" }}</span></div>{% endfor %}</div>
+  </div></div>
+  <div class="col-xl-4"><div class="surface p-4 h-100">
+    <h2 class="h6 mb-3">{% translate "Orders by status" %}</h2>
+    {% for key, label, n in status_counts %}{% if n %}<a class="d-flex justify-content-between py-1 text-body" href="{% url 'dashboard:orders' %}?status={{ key }}"><span class="status-pill st-{{ key }}">{{ label }}</span><b>{{ n }}</b></a>{% endif %}{% empty %}<div class="text-muted-2 small">—</div>{% endfor %}
+  </div></div>
+</div>
+<div class="row g-4">
+  <div class="col-xl-7"><div class="surface p-4">
+    <div class="d-flex justify-content-between mb-2"><h2 class="h6 mb-0">{% translate "New orders" %}</h2><a class="small" href="{% url 'dashboard:orders' %}">{% translate "All orders" %}</a></div>
+    <div class="table-wrap"><table class="table table-hover mb-0"><tbody>
+      {% for o in new_orders %}<tr><td><a href="{% url 'dashboard:order' o.number %}"><b>{{ o.number }}</b></a><div class="small text-muted-2">{{ o.created_at|date:"d.m H:i" }}</div></td><td>{{ o.full_name }}<div class="small text-muted-2">{{ o.city }}</div></td><td><span class="status-pill st-{{ o.status }}">{{ o.get_status_display }}</span></td><td class="text-end fw-semi text-nowrap">{{ o.total|money }}</td></tr>
+      {% empty %}<tr><td class="text-muted-2">{% translate "No new orders" %}</td></tr>{% endfor %}
+    </tbody></table></div>
+  </div></div>
+  <div class="col-xl-5">
+    <div class="surface p-4 mb-4">
+      <h2 class="h6 mb-2">{% translate "Popular products" %}</h2>
+      {% for p in popular %}<div class="d-flex justify-content-between py-1 small"><a class="text-body text-truncate me-2" href="{% url 'catalog:product' p.product__slug %}">{{ p.product__name }}</a><span class="text-nowrap"><b>{{ p.qty }}</b> {% translate "pcs." %} · {{ p.revenue|money }}</span></div>
+      {% empty %}<div class="text-muted-2 small">{% translate "No sales yet" %}</div>{% endfor %}
+    </div>
+    <div class="surface p-4">
+      <h2 class="h6 mb-2">{% translate "Low stock" %}</h2>
+      {% for p in low_stock_items %}<div class="d-flex justify-content-between py-1 small"><a class="text-body text-truncate me-2" href="{% url 'dashboard:product_edit' p.pk %}">{{ p.name }}</a><span class="badge-soft {% if p.stock %}badge-warn{% else %}badge-out{% endif %}">{{ p.stock }}</span></div>
+      {% empty %}<div class="text-muted-2 small">{% translate "All good" %}</div>{% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

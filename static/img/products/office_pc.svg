@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none"><defs>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a4f57"/><stop offset=".5" stop-color="#2b2f35"/><stop offset="1" stop-color="#1c1f23"/></linearGradient>
+<linearGradient id="metalLight" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e9e6e0"/><stop offset=".55" stop-color="#b9b6b0"/><stop offset="1" stop-color="#8d8a85"/></linearGradient>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3138"/><stop offset="1" stop-color="#15171a"/></linearGradient>
+<linearGradient id="beige" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ead8b8"/><stop offset="1" stop-color="#b8996a"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d78a"/><stop offset="1" stop-color="#b98d2d"/></linearGradient>
+<linearGradient id="pcb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#25382f"/><stop offset="1" stop-color="#12201a"/></linearGradient>
+<linearGradient id="rgb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6fd39c"/><stop offset=".5" stop-color="#d8c3a0"/><stop offset="1" stop-color="#7aa7ff"/></linearGradient>
+<linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f3b33"/><stop offset=".45" stop-color="#2a2f45"/><stop offset="1" stop-color="#4a3b2a"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6fd39c" stop-opacity=".55"/><stop offset="1" stop-color="#6fd39c" stop-opacity="0"/></radialGradient>
+<radialGradient id="fanHub" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#5a5f68"/><stop offset="1" stop-color="#1a1c20"/></radialGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000" flood-opacity=".35"/></filter>
+</defs><g filter="url(#sh)"><rect x="140" y="56" width="120" height="216" rx="12" fill="url(#metalLight)"/>
+<rect x="152" y="70" width="96" height="10" rx="5" fill="#1c1f23" opacity=".75"/><rect x="152" y="88" width="96" height="10" rx="5" fill="#1c1f23" opacity=".55"/>
+<circle cx="200" cy="130" r="10" fill="none" stroke="#1c1f23" stroke-width="3"/><path d="M200 120 v8" stroke="#1c1f23" stroke-width="3"/>
+<circle cx="200" cy="130" r="14" fill="#6fd39c" opacity=".2"/>
+<rect x="168" y="160" width="10" height="6" rx="2" fill="#1c1f23"/><rect x="184" y="160" width="10" height="6" rx="2" fill="#1c1f23"/>
+<path d="M152 196 h96 M152 206 h96 M152 216 h96 M152 226 h96 M152 236 h96 M152 246 h96" stroke="#8d8a85" stroke-width="2"/>
+<rect x="140" y="56" width="120" height="216" rx="12" fill="none" stroke="#fff" stroke-opacity=".5"/></g></svg>

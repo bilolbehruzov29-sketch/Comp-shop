@@ -1,0 +1,16 @@
+{% load i18n static store %}
+{% for item in singles %}
+<div class="d-flex justify-content-between gap-3 py-2 border-bottom" style="border-color:var(--line)!important">
+  <div>{% if item.product %}<a class="text-body fw-semi" href="{{ item.product.get_absolute_url }}">{{ item.product_name }}</a>{% else %}<span class="fw-semi">{{ item.product_name }}</span>{% endif %}
+    <div class="small text-muted-2">{{ item.sku }} · {{ item.unit_price|money }} × {{ item.quantity }}</div></div>
+  <div class="fw-semi text-nowrap">{{ item.line_total|money }}</div>
+</div>
+{% endfor %}
+{% for key, items in builds.items %}
+<div class="surface-2 p-3 my-2">
+  <div class="d-flex align-items-center gap-2 mb-2"><span class="badge-soft badge-new"><i class="bi bi-box"></i> {% translate "PC build" %}</span><b>{{ key.1 }}</b></div>
+  {% for item in items %}
+  <div class="d-flex justify-content-between gap-3 small py-1"><span class="text-2">{{ item.product_name }}{% if item.quantity > 1 %} × {{ item.quantity }}{% endif %}</span><span class="text-nowrap">{{ item.line_total|money }}</span></div>
+  {% endfor %}
+</div>
+{% endfor %}

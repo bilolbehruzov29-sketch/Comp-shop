@@ -1,0 +1,23 @@
+{% load i18n %}
+<div class="toolbar">
+  <div class="text-muted-2">{% blocktranslate count n=total_found %}{{ n }} product found{% plural %}{{ n }} products found{% endblocktranslate %}</div>
+  <div class="d-flex align-items-center gap-2">
+    <label class="small text-muted-2 text-nowrap" for="sortSel">{% translate "Sort" %}</label>
+    <select class="form-select form-select-sm" id="sortSel" name="sort" style="min-width:190px">
+      {% for key, label in sort_labels %}<option value="{{ key }}" {% if state.sort == key %}selected{% endif %}>{{ label }}</option>{% endfor %}
+    </select>
+  </div>
+</div>
+{% if products %}
+<div class="row g-3 row-cols-2 row-cols-md-3">
+  {% for p in products %}<div class="col">{% include "includes/product_card.html" %}</div>{% endfor %}
+</div>
+{% include "includes/pagination.html" %}
+{% else %}
+<div class="surface empty-state">
+  <div class="ico"><i class="bi bi-search"></i></div>
+  <h2 class="h5">{% translate "Nothing found" %}</h2>
+  <p class="text-muted-2">{% translate "Try changing the filters or the search query." %}</p>
+  <a class="btn btn-ghost" href="{{ request.path }}">{% translate "Reset filters" %}</a>
+</div>
+{% endif %}

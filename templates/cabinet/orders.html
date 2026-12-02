@@ -1,0 +1,18 @@
+{% extends "cabinet/base.html" %}{% load i18n store %}
+{% block title %}{% if history %}{% translate "Purchase history" %}{% else %}{% translate "My orders" %}{% endif %}{% endblock %}
+{% block cabinet %}
+<h1 class="h3 mb-3">{% if history %}{% translate "Purchase history" %}{% else %}{% translate "My orders" %}{% endif %}</h1>
+<div class="d-flex flex-column gap-2">
+{% for o in orders %}
+  <a class="order-row" href="{{ o.get_absolute_url }}">
+    <div><b>{{ o.number }}</b><div class="small text-muted-2">{{ o.created_at|date:"d.m.Y H:i" }}</div></div>
+    <div class="hide-xs small text-2">{{ o.items.all|length }} {% translate "items" %} · {{ o.city }}<div class="text-muted-2">{{ o.get_payment_method_display }}</div></div>
+    <div class="hide-xs"><span class="status-pill st-{{ o.status }}">{{ o.get_status_display }}</span></div>
+    <div class="text-end"><div class="price" style="font-size:1rem">{{ o.total|money }}</div><span class="d-sm-none status-pill st-{{ o.status }} mt-1">{{ o.get_status_display }}</span></div>
+  </a>
+{% empty %}
+  <div class="surface empty-state"><div class="ico"><i class="bi bi-box-seam"></i></div><h2 class="h5">{% if history %}{% translate "No completed orders yet" %}{% else %}{% translate "No active orders" %}{% endif %}</h2><a class="btn btn-accent mt-2" href="{% url 'catalog:index' %}">{% translate "Go to catalog" %}</a></div>
+{% endfor %}
+</div>
+{% include "includes/pagination.html" %}
+{% endblock %}

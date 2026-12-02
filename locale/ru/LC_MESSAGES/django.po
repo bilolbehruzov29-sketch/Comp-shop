@@ -1,0 +1,3608 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 13:23+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: apps/accounts/admin.py:21
+msgid "Personal info"
+msgstr "Личные данные"
+
+#: apps/accounts/admin.py:22
+msgid "Permissions"
+msgstr "Права доступа"
+
+#: apps/accounts/admin.py:23
+msgid "Important dates"
+msgstr "Важные даты"
+
+#: apps/accounts/forms.py:28 apps/orders/forms.py:11
+msgid "First name"
+msgstr "Имя"
+
+#: apps/accounts/forms.py:30 apps/orders/forms.py:13
+msgid "Last name"
+msgstr "Фамилия"
+
+#: apps/accounts/forms.py:32
+msgid "Phone (optional)"
+msgstr "Телефон (необязательно)"
+
+#: apps/accounts/forms.py:65 templates/cabinet/profile.html:25
+msgid "Phone number"
+msgstr "Номер телефона"
+
+#: apps/accounts/forms.py:69 templates/cabinet/phone.html:22
+msgid "Code from SMS"
+msgstr "Код из SMS"
+
+#: apps/accounts/forms.py:74 apps/orders/forms.py:15
+#: templates/core/contacts.html:7 templates/dashboard/users.html:12
+msgid "Phone"
+msgstr "Телефон"
+
+#: apps/accounts/forms.py:79 apps/orders/forms.py:23
+msgid "e.g. near the Sadbarg shopping center"
+msgstr "например, возле ТЦ «Садбарг»"
+
+#: apps/accounts/models.py:37
+msgid "email address"
+msgstr "адрес эл. почты"
+
+#: apps/accounts/models.py:38 apps/accounts/models.py:102
+#: apps/orders/models.py:52
+msgid "phone"
+msgstr "телефон"
+
+#: apps/accounts/models.py:39
+msgid "phone verified"
+msgstr "телефон подтверждён"
+
+#: apps/accounts/models.py:47
+msgid "user"
+msgstr "пользователь"
+
+#: apps/accounts/models.py:48
+msgid "users"
+msgstr "пользователи"
+
+#: apps/accounts/models.py:61
+msgid "Sand"
+msgstr "Песочная"
+
+#: apps/accounts/models.py:62
+msgid "Blue"
+msgstr "Синяя"
+
+#: apps/accounts/models.py:63
+msgid "Pink"
+msgstr "Розовая"
+
+#: apps/accounts/models.py:64
+msgid "Red"
+msgstr "Красная"
+
+#: apps/accounts/models.py:65
+msgid "Purple"
+msgstr "Фиолетовая"
+
+#: apps/accounts/models.py:66
+#| msgid "Change"
+msgid "Orange"
+msgstr "Оранжевая"
+
+#: apps/accounts/models.py:67
+#| msgid "Screen"
+msgid "Green"
+msgstr "Зелёная"
+
+#: apps/accounts/models.py:68
+msgid "Turquoise"
+msgstr "Бирюзовая"
+
+#: apps/accounts/models.py:69
+msgid "Monochrome"
+msgstr "Монохром"
+
+#: apps/accounts/models.py:77
+msgid "Dark"
+msgstr "Тёмная"
+
+#: apps/accounts/models.py:78
+msgid "Light"
+msgstr "Светлая"
+
+#: apps/accounts/models.py:81
+msgid "language"
+msgstr "язык"
+
+#: apps/accounts/models.py:82
+msgid "theme"
+msgstr "тема"
+
+#: apps/accounts/models.py:83
+msgid "colour scheme"
+msgstr "цветовая схема"
+
+#: apps/accounts/models.py:84
+msgid "date of birth"
+msgstr "дата рождения"
+
+#: apps/accounts/models.py:85
+msgid "email notifications"
+msgstr "уведомления по email"
+
+#: apps/accounts/models.py:86
+msgid "SMS notifications"
+msgstr "SMS-уведомления"
+
+#: apps/accounts/models.py:89
+msgid "user profile"
+msgstr "профиль пользователя"
+
+#: apps/accounts/models.py:90
+msgid "user profiles"
+msgstr "профили пользователей"
+
+#: apps/accounts/models.py:100
+msgid "label"
+msgstr "название"
+
+#: apps/accounts/models.py:100
+msgid "e.g. Home, Office"
+msgstr "например, Дом, Офис"
+
+#: apps/accounts/models.py:101 apps/payments/models.py:31
+msgid "recipient"
+msgstr "получатель"
+
+#: apps/accounts/models.py:103 apps/core/models.py:39 apps/orders/models.py:54
+msgid "city"
+msgstr "город"
+
+#: apps/accounts/models.py:104 apps/orders/models.py:55
+msgid "district / microdistrict"
+msgstr "район / микрорайон"
+
+#: apps/accounts/models.py:105 apps/orders/models.py:56
+msgid "street, house"
+msgstr "улица, дом"
+
+#: apps/accounts/models.py:106 apps/orders/models.py:57
+msgid "apartment / office"
+msgstr "квартира / офис"
+
+#: apps/accounts/models.py:107 apps/orders/models.py:58
+msgid "landmark"
+msgstr "ориентир"
+
+#: apps/accounts/models.py:108
+msgid "default address"
+msgstr "адрес по умолчанию"
+
+#: apps/accounts/models.py:112
+msgid "address"
+msgstr "адрес"
+
+#: apps/accounts/models.py:113
+msgid "addresses"
+msgstr "адреса"
+
+#: apps/accounts/models.py:146
+msgid "phone verification"
+msgstr "подтверждение телефона"
+
+#: apps/accounts/models.py:147
+msgid "phone verifications"
+msgstr "подтверждения телефона"
+
+#: apps/accounts/phone.py:55
+msgid ""
+"SMS service is not connected yet. Please try again later or contact support."
+msgstr ""
+"SMS-сервис ещё не подключён. Попробуйте позже или свяжитесь с поддержкой."
+
+#: apps/accounts/phone.py:61
+#, python-format
+msgid "Please wait %(sec)s seconds before requesting a new code."
+msgstr "Подождите %(sec)s сек. перед запросом нового кода."
+
+#: apps/accounts/phone.py:69
+msgid "Too many code requests. Please try again in an hour."
+msgstr "Слишком много запросов кода. Попробуйте через час."
+
+#: apps/accounts/phone.py:82
+#, python-format
+msgid "%(store)s verification code: %(code)s. Do not share it with anyone."
+msgstr "Код подтверждения %(store)s: %(code)s. Никому его не сообщайте."
+
+#: apps/accounts/phone.py:91
+#, python-format
+msgid "Could not send SMS: %(err)s"
+msgstr "Не удалось отправить SMS: %(err)s"
+
+#: apps/accounts/phone.py:105
+msgid "No active code. Request a new code."
+msgstr "Нет активного кода. Запросите новый код."
+
+#: apps/accounts/phone.py:109
+msgid "The code has expired. Request a new code."
+msgstr "Срок действия кода истёк. Запросите новый код."
+
+#: apps/accounts/phone.py:113 apps/accounts/phone.py:129
+msgid "Too many wrong attempts. Request a new code."
+msgstr "Слишком много неверных попыток. Запросите новый код."
+
+#: apps/accounts/phone.py:131
+#, python-format
+msgid "Wrong code. Attempts left: %(n)s."
+msgstr "Неверный код. Осталось попыток: %(n)s."
+
+#: apps/accounts/views.py:35
+msgid "Your data has been saved."
+msgstr "Ваши данные сохранены."
+
+#: apps/accounts/views.py:70
+msgid ""
+"Development mode: SMS provider is not connected, no SMS was sent. The code "
+"was written to the server log."
+msgstr ""
+"Режим разработки: SMS-провайдер не подключён, SMS не отправлено. Код записан"
+" в журнал сервера."
+
+#: apps/accounts/views.py:73
+#, python-format
+msgid "We have sent a 6-digit code to %(phone)s."
+msgstr "Мы отправили 6-значный код на %(phone)s."
+
+#: apps/accounts/views.py:85
+msgid "Phone number confirmed."
+msgstr "Номер телефона подтверждён."
+
+#: apps/accounts/views.py:108
+msgid "Address saved."
+msgstr "Адрес сохранён."
+
+#: apps/accounts/views.py:129
+msgid "Address deleted."
+msgstr "Адрес удалён."
+
+#: apps/accounts/views.py:149
+msgid "Settings saved."
+msgstr "Настройки сохранены."
+
+#: apps/builder/compatibility.py:127
+#, python-format
+msgid "Processor socket %(cpu)s does not match motherboard socket %(mb)s."
+msgstr ""
+"Сокет процессора %(cpu)s не совпадает с сокетом материнской платы %(mb)s."
+
+#: apps/builder/compatibility.py:132
+#, python-format
+msgid "Memory type %(ram)s is not supported by the motherboard (%(mb)s)."
+msgstr "Тип памяти %(ram)s не поддерживается материнской платой (%(mb)s)."
+
+#: apps/builder/compatibility.py:140
+#, python-format
+msgid "Too many memory modules: %(n)s, the motherboard has %(s)s slots."
+msgstr "Слишком много модулей памяти: %(n)s, на плате %(s)s слотов."
+
+#: apps/builder/compatibility.py:146
+#, python-format
+msgid "Total memory %(t)s GB exceeds the motherboard maximum of %(m)s GB."
+msgstr "Общий объём памяти %(t)s ГБ превышает максимум платы %(m)s ГБ."
+
+#: apps/builder/compatibility.py:154
+#, python-format
+msgid "The %(ff)s motherboard does not fit in this case (supports: %(list)s)."
+msgstr ""
+"Плата формата %(ff)s не помещается в этот корпус (поддерживает: %(list)s)."
+
+#: apps/builder/compatibility.py:161
+#, python-format
+msgid ""
+"The graphics card (%(l)s mm) is longer than the case allows (%(m)s mm)."
+msgstr "Видеокарта (%(l)s мм) длиннее, чем допускает корпус (%(m)s мм)."
+
+#: apps/builder/compatibility.py:166
+msgid "The motherboard has no M.2 slot for an NVMe SSD."
+msgstr "На материнской плате нет слота M.2 для NVMe SSD."
+
+#: apps/builder/compatibility.py:172
+#, python-format
+msgid "The cooler does not support socket %(s)s."
+msgstr "Кулер не поддерживает сокет %(s)s."
+
+#: apps/builder/compatibility.py:176
+#, python-format
+msgid ""
+"The cooler is rated for %(r)s W, the processor can dissipate up to %(t)s W —"
+" expect throttling."
+msgstr ""
+"Кулер рассчитан на %(r)s Вт, а процессор выделяет до %(t)s Вт — возможен "
+"троттлинг."
+
+#: apps/builder/compatibility.py:184
+#, python-format
+msgid "The cooler (%(h)s mm) is taller than the case allows (%(m)s mm)."
+msgstr "Кулер (%(h)s мм) выше, чем допускает корпус (%(m)s мм)."
+
+#: apps/builder/compatibility.py:191
+#, python-format
+msgid "The case does not support a %(r)s mm radiator."
+msgstr "Корпус не поддерживает радиатор %(r)s мм."
+
+#: apps/builder/compatibility.py:212
+#, python-format
+msgid ""
+"The power supply (%(w)s W) is weaker than the estimated consumption (%(p)s "
+"W)."
+msgstr "Блок питания (%(w)s Вт) слабее расчётного потребления (%(p)s Вт)."
+
+#: apps/builder/compatibility.py:216
+#, python-format
+msgid ""
+"The power supply (%(w)s W) has little headroom. Recommended: %(r)s W or "
+"more."
+msgstr ""
+"У блока питания (%(w)s Вт) маленький запас. Рекомендуется: %(r)s Вт и более."
+
+#: apps/builder/compatibility.py:221
+msgid "This processor has no integrated graphics — add a graphics card."
+msgstr "У этого процессора нет встроенной графики — добавьте видеокарту."
+
+#: apps/builder/compatibility.py:224
+msgid "This processor is sold without a cooler — choose a cooling system."
+msgstr "Процессор продаётся без кулера — выберите систему охлаждения."
+
+#: apps/builder/compatibility.py:228
+#, python-format
+msgid "Choose a component: %(slot)s."
+msgstr "Выберите комплектующее: %(slot)s."
+
+#: apps/builder/compatibility.py:235
+#, python-format
+msgid "%(name)s is out of stock."
+msgstr "%(name)s нет в наличии."
+
+#: apps/builder/models.py:12 apps/catalog/models.py:19
+msgid "Processor"
+msgstr "Процессор"
+
+#: apps/builder/models.py:13 apps/catalog/models.py:20
+msgid "Graphics card"
+msgstr "Видеокарта"
+
+#: apps/builder/models.py:14 apps/catalog/models.py:21
+msgid "Motherboard"
+msgstr "Материнская плата"
+
+#: apps/builder/models.py:15 apps/catalog/models.py:22
+msgid "Memory"
+msgstr "Оперативная память"
+
+#: apps/builder/models.py:16 apps/catalog/models.py:23
+msgid "SSD"
+msgstr "SSD"
+
+#: apps/builder/models.py:17 apps/catalog/models.py:25
+msgid "Power supply"
+msgstr "Блок питания"
+
+#: apps/builder/models.py:18 apps/catalog/models.py:26
+msgid "Case"
+msgstr "Корпус"
+
+#: apps/builder/models.py:19 apps/catalog/models.py:27
+msgid "Cooling"
+msgstr "Охлаждение"
+
+#: apps/builder/models.py:27
+msgid "Saved"
+msgstr "Сохранена"
+
+#: apps/builder/models.py:28
+msgid "In cart"
+msgstr "В корзине"
+
+#: apps/builder/models.py:29
+msgid "Ordered"
+msgstr "Заказана"
+
+#: apps/builder/models.py:35 apps/catalog/models.py:77
+#: apps/catalog/models.py:104
+msgid "name"
+msgstr "название"
+
+#: apps/builder/models.py:36 apps/orders/models.py:44
+#: apps/orders/models.py:154 apps/payments/models.py:56
+#: apps/payments/models.py:84
+msgid "status"
+msgstr "статус"
+
+#: apps/builder/models.py:37
+msgid "estimated power, W"
+msgstr "расчётная мощность, Вт"
+
+#: apps/builder/models.py:41 apps/orders/models.py:136
+#: templates/cart/cart.html:15 templates/orders/_items.html:11
+msgid "PC build"
+msgstr "Сборка ПК"
+
+#: apps/builder/models.py:42 templates/cabinet/profile.html:8
+msgid "PC builds"
+msgstr "Сборки ПК"
+
+#: apps/builder/models.py:78
+msgid "slot"
+msgstr "слот"
+
+#: apps/builder/models.py:80 apps/cart/models.py:48 apps/orders/models.py:134
+msgid "quantity"
+msgstr "количество"
+
+#: apps/builder/models.py:81
+msgid "price at the moment of saving"
+msgstr "цена на момент сохранения"
+
+#: apps/builder/models.py:86
+msgid "build component"
+msgstr "комплектующее сборки"
+
+#: apps/builder/models.py:87
+msgid "build components"
+msgstr "комплектующие сборки"
+
+#: apps/builder/views.py:89 templates/builder/builder.html:28
+msgid "Not selected"
+msgstr "Не выбрано"
+
+#: apps/builder/views.py:89 templates/cabinet/builds.html:8
+msgid "W"
+msgstr "Вт"
+
+#: apps/builder/views.py:89
+msgid "of"
+msgstr "из"
+
+#: apps/builder/views.py:89
+msgid "Choose a power supply"
+msgstr "Выберите блок питания"
+
+#: apps/builder/views.py:90
+msgid "Choose components — compatibility is checked automatically."
+msgstr "Выбирайте комплектующие — совместимость проверяется автоматически."
+
+#: apps/builder/views.py:91
+msgid "All selected components are compatible."
+msgstr "Все выбранные комплектующие совместимы."
+
+#: apps/builder/views.py:92
+msgid "Fix compatibility errors to continue."
+msgstr "Исправьте ошибки совместимости, чтобы продолжить."
+
+#: apps/builder/views.py:93
+msgid ""
+"Choose the required components: CPU, motherboard, memory, SSD, PSU, case."
+msgstr ""
+"Выберите обязательные комплектующие: процессор, плату, память, SSD, БП, "
+"корпус."
+
+#: apps/builder/views.py:94 templates/catalog/_results.html:19
+msgid "Nothing found"
+msgstr "Ничего не найдено"
+
+#: apps/builder/views.py:94
+msgid "Selected"
+msgstr "Выбрано"
+
+#: apps/builder/views.py:94 templates/catalog/product.html:40
+#: templates/dashboard/products.html:9 templates/includes/product_card.html:6
+#: templates/includes/product_card.html:23
+msgid "Out of stock"
+msgstr "Нет в наличии"
+
+#: apps/builder/views.py:95 templates/base.html:195
+msgid "Something went wrong. Please try again."
+msgstr "Что-то пошло не так. Попробуйте ещё раз."
+
+#: apps/builder/views.py:96
+msgid "Clear the whole build?"
+msgstr "Очистить всю сборку?"
+
+#: apps/builder/views.py:97
+msgid ""
+"3D preview is not supported by this browser, but the configurator still "
+"works."
+msgstr "Этот браузер не поддерживает 3D-просмотр, но конструктор работает."
+
+#: apps/builder/views.py:159
+msgid "My PC"
+msgstr "Мой ПК"
+
+#: apps/builder/views.py:167
+msgid "Choose all required components first."
+msgstr "Сначала выберите все обязательные комплектующие."
+
+#: apps/builder/views.py:169
+msgid "Fix compatibility errors before adding the build to cart."
+msgstr "Исправьте ошибки совместимости перед добавлением сборки в корзину."
+
+#: apps/builder/views.py:177 apps/builder/views.py:239
+msgid "The build has been added to your cart."
+msgstr "Сборка добавлена в корзину."
+
+#: apps/builder/views.py:184
+msgid "Sign in to save builds."
+msgstr "Войдите, чтобы сохранять сборки."
+
+#: apps/builder/views.py:189
+msgid "The build is empty."
+msgstr "Сборка пуста."
+
+#: apps/builder/views.py:204
+msgid "Build saved to your account."
+msgstr "Сборка сохранена в вашем аккаунте."
+
+#: apps/builder/views.py:225
+msgid "Build deleted."
+msgstr "Сборка удалена."
+
+#: apps/builder/views.py:235
+msgid ""
+"This build has compatibility or availability problems. Open it in the "
+"configurator."
+msgstr ""
+"В сборке есть проблемы совместимости или наличия. Откройте её в "
+"конструкторе."
+
+#: apps/cart/models.py:22
+msgid "cart"
+msgstr "корзина"
+
+#: apps/cart/models.py:23
+msgid "carts"
+msgstr "корзины"
+
+#: apps/cart/models.py:60
+msgid "cart item"
+msgstr "позиция корзины"
+
+#: apps/cart/models.py:61
+msgid "cart items"
+msgstr "позиции корзины"
+
+#: apps/cart/views.py:34
+#, python-format
+msgid "Sorry, %(name)s is out of stock."
+msgstr "К сожалению, %(name)s нет в наличии."
+
+#: apps/cart/views.py:38
+#, python-format
+msgid "%(name)s added to cart."
+msgstr "%(name)s добавлен в корзину."
+
+#: apps/cart/views.py:88
+msgid "Item removed from cart."
+msgstr "Позиция удалена из корзины."
+
+#: apps/catalog/filters.py:9 apps/catalog/filters.py:11
+msgid "Socket"
+msgstr "Сокет"
+
+#: apps/catalog/filters.py:9
+msgid "Cores"
+msgstr "Ядра"
+
+#: apps/catalog/filters.py:10
+msgid "GPU vendor"
+msgstr "Производитель GPU"
+
+#: apps/catalog/filters.py:10
+msgid "Video memory, GB"
+msgstr "Видеопамять, ГБ"
+
+#: apps/catalog/filters.py:11
+msgid "Form factor"
+msgstr "Форм-фактор"
+
+#: apps/catalog/filters.py:11 apps/catalog/filters.py:12
+msgid "Memory type"
+msgstr "Тип памяти"
+
+#: apps/catalog/filters.py:12
+msgid "Kit capacity, GB"
+msgstr "Объём комплекта, ГБ"
+
+#: apps/catalog/filters.py:13
+msgid "Interface"
+msgstr "Интерфейс"
+
+#: apps/catalog/filters.py:13 apps/catalog/filters.py:14
+msgid "Capacity, GB"
+msgstr "Объём, ГБ"
+
+#: apps/catalog/filters.py:14
+msgid "Spindle speed, rpm"
+msgstr "Скорость вращения, об/мин"
+
+#: apps/catalog/filters.py:15
+msgid "Power, W"
+msgstr "Мощность, Вт"
+
+#: apps/catalog/filters.py:15
+msgid "Certificate"
+msgstr "Сертификат"
+
+#: apps/catalog/filters.py:16
+msgid "Case type"
+msgstr "Тип корпуса"
+
+#: apps/catalog/filters.py:17
+msgid "Cooler type"
+msgstr "Тип охлаждения"
+
+#: apps/catalog/filters.py:18
+msgid "Diagonal"
+msgstr "Диагональ"
+
+#: apps/catalog/filters.py:18
+msgid "Refresh rate, Hz"
+msgstr "Частота обновления, Гц"
+
+#: apps/catalog/filters.py:18
+msgid "Panel"
+msgstr "Матрица"
+
+#: apps/catalog/filters.py:19
+msgid "Switches"
+msgstr "Переключатели"
+
+#: apps/catalog/filters.py:19 apps/catalog/filters.py:20
+msgid "Connection"
+msgstr "Подключение"
+
+#: apps/catalog/filters.py:21 apps/catalog/filters.py:22
+#: apps/catalog/filters.py:23 apps/catalog/filters.py:24
+#: apps/catalog/filters.py:25
+msgid "Memory, GB"
+msgstr "Память, ГБ"
+
+#: apps/catalog/filters.py:21
+msgid "Screen"
+msgstr "Экран"
+
+#: apps/catalog/filters.py:22 apps/catalog/filters.py:23
+msgid "Graphics"
+msgstr "Графика"
+
+#: apps/catalog/filters.py:36
+msgid "Popular"
+msgstr "Популярные"
+
+#: apps/catalog/filters.py:37 templates/dashboard/orders.html:10
+#: templates/dashboard/products.html:11 templates/dashboard/users.html:8
+msgid "Newest"
+msgstr "Новинки"
+
+#: apps/catalog/filters.py:38 templates/builder/builder.html:37
+msgid "Cheaper first"
+msgstr "Сначала дешевле"
+
+#: apps/catalog/filters.py:39 templates/builder/builder.html:37
+msgid "More expensive first"
+msgstr "Сначала дороже"
+
+#: apps/catalog/filters.py:40
+msgid "Top rated"
+msgstr "С высоким рейтингом"
+
+#: apps/catalog/forms.py:8
+msgid "Rating"
+msgstr "Оценка"
+
+#: apps/catalog/models.py:24
+msgid "HDD"
+msgstr "HDD"
+
+#: apps/catalog/models.py:28
+msgid "Monitor"
+msgstr "Монитор"
+
+#: apps/catalog/models.py:29
+msgid "Keyboard"
+msgstr "Клавиатура"
+
+#: apps/catalog/models.py:30
+msgid "Mouse"
+msgstr "Мышь"
+
+#: apps/catalog/models.py:31
+msgid "Gaming PC"
+msgstr "Игровой ПК"
+
+#: apps/catalog/models.py:32
+msgid "Office PC"
+msgstr "Офисный ПК"
+
+#: apps/catalog/models.py:33
+msgid "Laptop"
+msgstr "Ноутбук"
+
+#: apps/catalog/models.py:34
+msgid "Gaming laptop"
+msgstr "Игровой ноутбук"
+
+#: apps/catalog/models.py:35
+msgid "Workstation"
+msgstr "Рабочая станция"
+
+#: apps/catalog/models.py:39 templates/base.html:101 templates/base.html:128
+msgid "Components & peripherals"
+msgstr "Комплектующие и периферия"
+
+#: apps/catalog/models.py:40 templates/base.html:105 templates/base.html:130
+msgid "Ready-made systems"
+msgstr "Готовая техника"
+
+#: apps/catalog/models.py:44 apps/catalog/models.py:78
+#: apps/catalog/models.py:105
+msgid "slug"
+msgstr "slug"
+
+#: apps/catalog/models.py:45
+msgid "type"
+msgstr "тип"
+
+#: apps/catalog/models.py:46
+msgid "group"
+msgstr "группа"
+
+#: apps/catalog/models.py:47 apps/catalog/models.py:213 apps/core/models.py:26
+msgid "name (Tajik)"
+msgstr "название (тадж.)"
+
+#: apps/catalog/models.py:48 apps/catalog/models.py:214 apps/core/models.py:27
+msgid "name (Russian)"
+msgstr "название (рус.)"
+
+#: apps/catalog/models.py:49 apps/catalog/models.py:215 apps/core/models.py:28
+msgid "name (English)"
+msgstr "название (англ.)"
+
+#: apps/catalog/models.py:50 apps/catalog/models.py:110
+msgid "description (Tajik)"
+msgstr "описание (тадж.)"
+
+#: apps/catalog/models.py:51 apps/catalog/models.py:111
+msgid "description (Russian)"
+msgstr "описание (рус.)"
+
+#: apps/catalog/models.py:52 apps/catalog/models.py:112
+msgid "description (English)"
+msgstr "описание (англ.)"
+
+#: apps/catalog/models.py:53
+msgid "icon"
+msgstr "иконка"
+
+#: apps/catalog/models.py:53
+msgid "Bootstrap Icons name"
+msgstr "название иконки Bootstrap Icons"
+
+#: apps/catalog/models.py:54 apps/catalog/models.py:196
+#: apps/catalog/models.py:219 apps/core/models.py:33 apps/orders/models.py:69
+#: apps/payments/models.py:39
+msgid "order"
+msgstr "порядок"
+
+#: apps/catalog/models.py:55 apps/core/models.py:32 apps/payments/models.py:38
+msgid "active"
+msgstr "активна"
+
+#: apps/catalog/models.py:62 apps/catalog/models.py:102
+msgid "category"
+msgstr "категория"
+
+#: apps/catalog/models.py:63
+msgid "categories"
+msgstr "категории"
+
+#: apps/catalog/models.py:79
+msgid "country"
+msgstr "страна"
+
+#: apps/catalog/models.py:83 apps/catalog/models.py:103
+msgid "manufacturer"
+msgstr "производитель"
+
+#: apps/catalog/models.py:84
+msgid "manufacturers"
+msgstr "производители"
+
+#: apps/catalog/models.py:106 apps/orders/models.py:132
+#: templates/catalog/product.html:30
+msgid "SKU"
+msgstr "Артикул"
+
+#: apps/catalog/models.py:107
+msgid "short description (Tajik)"
+msgstr "краткое описание (тадж.)"
+
+#: apps/catalog/models.py:108
+msgid "short description (Russian)"
+msgstr "краткое описание (рус.)"
+
+#: apps/catalog/models.py:109
+msgid "short description (English)"
+msgstr "краткое описание (англ.)"
+
+#: apps/catalog/models.py:114
+msgid "price, TJS"
+msgstr "цена, смн"
+
+#: apps/catalog/models.py:117
+msgid "old price, TJS"
+msgstr "старая цена, смн"
+
+#: apps/catalog/models.py:118
+msgid "Filled in → the product is shown as a special offer"
+msgstr "Если заполнено — товар показывается как спецпредложение"
+
+#: apps/catalog/models.py:120
+msgid "in stock"
+msgstr "на складе"
+
+#: apps/catalog/models.py:121
+msgid "published"
+msgstr "опубликован"
+
+#: apps/catalog/models.py:122
+msgid "popular"
+msgstr "популярный"
+
+#: apps/catalog/models.py:123
+msgid "new arrival"
+msgstr "новинка"
+
+#: apps/catalog/models.py:124
+msgid "warranty, months"
+msgstr "гарантия, мес."
+
+#: apps/catalog/models.py:127
+msgid "compatibility attributes"
+msgstr "атрибуты совместимости"
+
+#: apps/catalog/models.py:128
+msgid "power draw, W"
+msgstr "потребление, Вт"
+
+#: apps/catalog/models.py:130
+msgid "3D model (GLB/GLTF)"
+msgstr "3D-модель (GLB/GLTF)"
+
+#: apps/catalog/models.py:132
+msgid "accent color"
+msgstr "акцентный цвет"
+
+#: apps/catalog/models.py:133 apps/catalog/models.py:248
+msgid "rating"
+msgstr "рейтинг"
+
+#: apps/catalog/models.py:134 apps/catalog/models.py:257
+msgid "reviews"
+msgstr "отзывы"
+
+#: apps/catalog/models.py:135 templates/dashboard/products.html:17
+msgid "sold"
+msgstr "продано"
+
+#: apps/catalog/models.py:144 apps/orders/models.py:131
+msgid "product"
+msgstr "товар"
+
+#: apps/catalog/models.py:145
+msgid "products"
+msgstr "товары"
+
+#: apps/catalog/models.py:194
+msgid "image"
+msgstr "изображение"
+
+#: apps/catalog/models.py:195
+msgid "alt text"
+msgstr "альтернативный текст"
+
+#: apps/catalog/models.py:198
+msgid "3D render"
+msgstr "3D-рендер"
+
+#: apps/catalog/models.py:199
+msgid ""
+"Generated studio render; replaced automatically when real photos are "
+"uploaded."
+msgstr ""
+"Сгенерированный студийный рендер; автоматически уступает место настоящим "
+"фото."
+
+#: apps/catalog/models.py:204
+msgid "product image"
+msgstr "фото товара"
+
+#: apps/catalog/models.py:205
+msgid "product images"
+msgstr "фото товаров"
+
+#: apps/catalog/models.py:216
+msgid "value (Tajik)"
+msgstr "значение (тадж.)"
+
+#: apps/catalog/models.py:217
+msgid "value (Russian)"
+msgstr "значение (рус.)"
+
+#: apps/catalog/models.py:218
+msgid "value (English)"
+msgstr "значение (англ.)"
+
+#: apps/catalog/models.py:226
+msgid "specification"
+msgstr "характеристика"
+
+#: apps/catalog/models.py:227
+msgid "specifications"
+msgstr "характеристики"
+
+#: apps/catalog/models.py:241
+msgid "favorite"
+msgstr "избранное"
+
+#: apps/catalog/models.py:242
+msgid "favorites"
+msgstr "избранное"
+
+#: apps/catalog/models.py:249 apps/catalog/models.py:256
+msgid "review"
+msgstr "отзыв"
+
+#: apps/catalog/models.py:250
+msgid "verified purchase"
+msgstr "подтверждённая покупка"
+
+#: apps/catalog/models.py:251
+msgid "approved"
+msgstr "одобрен"
+
+#: apps/catalog/views.py:59 templates/base.html:50 templates/base.html:155
+#: templates/base.html:181 templates/catalog/list.html:8
+#: templates/catalog/list.html:9
+msgid "Catalog"
+msgstr "Каталог"
+
+#: apps/catalog/views.py:61
+msgid "Search results"
+msgstr "Результаты поиска"
+
+#: apps/catalog/views.py:94 templates/base.html:196
+msgid "Sign in to add products to favorites."
+msgstr "Войдите, чтобы добавлять товары в избранное."
+
+#: apps/catalog/views.py:101
+msgid "Added to favorites"
+msgstr "Добавлено в избранное"
+
+#: apps/catalog/views.py:101
+msgid "Removed from favorites"
+msgstr "Удалено из избранного"
+
+#: apps/catalog/views.py:130
+msgid "Thank you for your review!"
+msgstr "Спасибо за отзыв!"
+
+#: apps/catalog/views.py:132
+msgid "Please check the review form."
+msgstr "Проверьте форму отзыва."
+
+#: apps/core/models.py:8
+msgid "created"
+msgstr "создано"
+
+#: apps/core/models.py:9
+msgid "updated"
+msgstr "обновлено"
+
+#: apps/core/models.py:16
+msgid "Dushanbe"
+msgstr "Душанбе"
+
+#: apps/core/models.py:17
+msgid "Sughd region"
+msgstr "Согдийская область"
+
+#: apps/core/models.py:18
+msgid "Khatlon region"
+msgstr "Хатлонская область"
+
+#: apps/core/models.py:19
+msgid "Districts of Republican Subordination"
+msgstr "Районы республиканского подчинения"
+
+#: apps/core/models.py:20
+msgid "Gorno-Badakhshan Autonomous Region"
+msgstr "Горно-Бадахшанская автономная область"
+
+#: apps/core/models.py:29
+msgid "region"
+msgstr "регион"
+
+#: apps/core/models.py:30
+msgid "delivery cost, TJS"
+msgstr "стоимость доставки, смн"
+
+#: apps/core/models.py:31
+msgid "delivery time"
+msgstr "срок доставки"
+
+#: apps/core/models.py:40
+msgid "cities"
+msgstr "города"
+
+#: apps/core/validators.py:22
+#, python-format
+msgid "The file is too large. Maximum size is %(mb)s MB."
+msgstr "Файл слишком большой. Максимальный размер — %(mb)s МБ."
+
+#: apps/core/validators.py:34
+msgid "The file is not a valid image."
+msgstr "Файл не является корректным изображением."
+
+#: apps/core/validators.py:38 apps/core/validators.py:46
+msgid "Allowed image formats: JPG, PNG, WEBP."
+msgstr "Допустимые форматы: JPG, PNG, WEBP."
+
+#: apps/core/validators.py:40
+msgid "The image resolution is too large."
+msgstr "Слишком большое разрешение изображения."
+
+#: apps/core/validators.py:59
+msgid "The file is not a valid PDF document."
+msgstr "Файл не является корректным PDF-документом."
+
+#: apps/core/validators.py:62
+msgid "Upload a JPG, PNG, WEBP image or a PDF file."
+msgstr "Загрузите изображение JPG, PNG, WEBP или файл PDF."
+
+#: apps/core/validators.py:76
+msgid "Upload a GLB or GLTF 3D model."
+msgstr "Загрузите 3D-модель GLB или GLTF."
+
+#: apps/core/validators.py:96
+msgid "Enter a valid Tajikistan phone number, e.g. +992 90 123 4567."
+msgstr "Введите корректный номер Таджикистана, например +992 90 123 4567."
+
+#: apps/dashboard/forms.py:65
+msgid "New status"
+msgstr "Новый статус"
+
+#: apps/dashboard/forms.py:66 apps/payments/forms.py:15
+#: templates/dashboard/order_detail.html:20
+#: templates/dashboard/order_detail.html:64 templates/orders/detail.html:53
+#: templates/orders/detail.html:65
+msgid "Comment"
+msgstr "Комментарий"
+
+#: apps/dashboard/forms.py:86 templates/dashboard/orders.html:14
+msgid "Customer"
+msgstr "Покупатель"
+
+#: apps/dashboard/forms.py:86
+msgid "Manager"
+msgstr "Менеджер"
+
+#: apps/dashboard/forms.py:86
+msgid "Courier"
+msgstr "Курьер"
+
+#: apps/dashboard/forms.py:87
+msgid "Administrator"
+msgstr "Администратор"
+
+#: apps/dashboard/forms.py:88 templates/dashboard/users.html:12
+msgid "Role"
+msgstr "Роль"
+
+#: apps/dashboard/views.py:146
+msgid "Order status updated."
+msgstr "Статус заказа обновлён."
+
+#: apps/dashboard/views.py:150 apps/orders/services.py:184
+msgid "This status change is not allowed."
+msgstr "Такое изменение статуса недопустимо."
+
+#: apps/dashboard/views.py:163
+msgid "Payment confirmed."
+msgstr "Оплата подтверждена."
+
+#: apps/dashboard/views.py:166
+msgid "Payment rejected. The customer has been notified."
+msgstr "Оплата отклонена. Покупатель уведомлён."
+
+#: apps/dashboard/views.py:178
+msgid "Cash payment marked as received."
+msgstr "Наличная оплата отмечена как полученная."
+
+#: apps/dashboard/views.py:194
+msgid "Delivery details saved."
+msgstr "Данные доставки сохранены."
+
+#: apps/dashboard/views.py:196
+msgid "Please check the delivery form."
+msgstr "Проверьте форму доставки."
+
+#: apps/dashboard/views.py:242
+msgid "Saved."
+msgstr "Сохранено."
+
+#: apps/dashboard/views.py:244
+msgid "Please check the form."
+msgstr "Проверьте форму."
+
+#: apps/dashboard/views.py:288
+msgid "Invalid price"
+msgstr "Некорректная цена"
+
+#: apps/dashboard/views.py:293
+msgid "Invalid old price"
+msgstr "Некорректная старая цена"
+
+#: apps/dashboard/views.py:297
+msgid "Invalid stock"
+msgstr "Некорректный остаток"
+
+#: apps/dashboard/views.py:303
+#, python-format
+msgid "%(name)s updated."
+msgstr "%(name)s обновлён."
+
+#: apps/dashboard/views.py:319
+msgid "Product saved."
+msgstr "Товар сохранён."
+
+#: apps/dashboard/views.py:337
+msgid "Category saved."
+msgstr "Категория сохранена."
+
+#: apps/dashboard/views.py:373
+msgid "You cannot change your own role or status."
+msgstr "Нельзя изменить собственную роль или статус."
+
+#: apps/dashboard/views.py:376 apps/orders/services.py:252
+#: apps/payments/services.py:26 apps/payments/services.py:47
+msgid "You are not allowed to do this."
+msgstr "У вас нет прав на это действие."
+
+#: apps/dashboard/views.py:393
+#, python-format
+msgid "User %(email)s updated."
+msgstr "Пользователь %(email)s обновлён."
+
+#: apps/dashboard/views.py:404
+msgid "Payment details saved."
+msgstr "Реквизиты сохранены."
+
+#: apps/notifications/models.py:8
+msgid "Registration"
+msgstr "Регистрация"
+
+#: apps/notifications/models.py:9
+msgid "Phone verified"
+msgstr "Телефон подтверждён"
+
+#: apps/notifications/models.py:10
+msgid "Order created"
+msgstr "Заказ создан"
+
+#: apps/notifications/models.py:11
+msgid "Order status changed"
+msgstr "Статус заказа изменён"
+
+#: apps/notifications/models.py:12 apps/notifications/services.py:37
+#: apps/orders/models.py:16
+msgid "Payment confirmed"
+msgstr "Оплата подтверждена"
+
+#: apps/notifications/models.py:13
+msgid "Payment rejected"
+msgstr "Оплата отклонена"
+
+#: apps/notifications/models.py:14
+msgid "Order shipped"
+msgstr "Заказ отправлен"
+
+#: apps/notifications/models.py:15
+msgid "Order delivered"
+msgstr "Заказ доставлен"
+
+#: apps/notifications/models.py:29
+msgid "notification"
+msgstr "уведомление"
+
+#: apps/notifications/models.py:30
+msgid "notifications"
+msgstr "уведомления"
+
+#: apps/notifications/services.py:27
+#, python-format
+msgid "Welcome to %(store)s!"
+msgstr "Добро пожаловать в %(store)s!"
+
+#: apps/notifications/services.py:28
+msgid ""
+"Your account has been created. Build your dream PC in our 3D configurator."
+msgstr "Ваш аккаунт создан. Соберите компьютер мечты в нашем 3D-конструкторе."
+
+#: apps/notifications/services.py:31
+msgid "Phone number confirmed"
+msgstr "Номер телефона подтверждён"
+
+#: apps/notifications/services.py:31
+msgid "Your phone number has been successfully verified."
+msgstr "Ваш номер телефона успешно подтверждён."
+
+#: apps/notifications/services.py:33
+#, python-format
+msgid "Order %(num)s placed"
+msgstr "Заказ %(num)s оформлен"
+
+#: apps/notifications/services.py:34
+#, python-format
+msgid "Thank you! Your order %(num)s has been placed. Total: %(total)s TJS."
+msgstr "Спасибо! Ваш заказ %(num)s оформлен. Сумма: %(total)s смн."
+
+#: apps/notifications/services.py:37
+#, python-format
+msgid "Payment for order %(num)s has been confirmed."
+msgstr "Оплата заказа %(num)s подтверждена."
+
+#: apps/notifications/services.py:39
+msgid "Payment not confirmed"
+msgstr "Оплата не подтверждена"
+
+#: apps/notifications/services.py:40
+#, python-format
+msgid "We could not confirm the payment for order %(num)s. Comment: %(c)s"
+msgstr "Мы не смогли подтвердить оплату заказа %(num)s. Комментарий: %(c)s"
+
+#: apps/notifications/services.py:43
+#, python-format
+msgid "Order %(num)s is on its way"
+msgstr "Заказ %(num)s в пути"
+
+#: apps/notifications/services.py:44
+#, python-format
+msgid "Your order %(num)s has been handed to the courier."
+msgstr "Ваш заказ %(num)s передан курьеру."
+
+#: apps/notifications/services.py:47
+#, python-format
+msgid "Order %(num)s delivered"
+msgstr "Заказ %(num)s доставлен"
+
+#: apps/notifications/services.py:48
+#, python-format
+msgid "Your order %(num)s has been delivered. Thank you for shopping with us!"
+msgstr "Ваш заказ %(num)s доставлен. Спасибо за покупку!"
+
+#: apps/notifications/services.py:51
+#, python-format
+msgid "Order %(num)s: status updated"
+msgstr "Заказ %(num)s: статус обновлён"
+
+#: apps/notifications/services.py:52
+#, python-format
+msgid "New status of order %(num)s: %(status)s."
+msgstr "Новый статус заказа %(num)s: %(status)s."
+
+#: apps/orders/forms.py:16 templates/core/delivery.html:10
+#: templates/dashboard/cities.html:6 templates/dashboard/orders.html:14
+msgid "City"
+msgstr "Город"
+
+#: apps/orders/forms.py:16
+msgid "Choose a city"
+msgstr "Выберите город"
+
+#: apps/orders/forms.py:17
+msgid "District / microdistrict"
+msgstr "Район / микрорайон"
+
+#: apps/orders/forms.py:18
+msgid "Street, house"
+msgstr "Улица, дом"
+
+#: apps/orders/forms.py:19
+msgid "e.g. Rudaki Ave, 45"
+msgstr "например, пр. Рудаки, 45"
+
+#: apps/orders/forms.py:21
+msgid "Apartment / office"
+msgstr "Квартира / офис"
+
+#: apps/orders/forms.py:22 templates/cabinet/addresses.html:10
+#: templates/dashboard/order_detail.html:63 templates/orders/detail.html:62
+msgid "Landmark"
+msgstr "Ориентир"
+
+#: apps/orders/forms.py:24
+msgid "Comment for the order"
+msgstr "Комментарий к заказу"
+
+#: apps/orders/forms.py:26 templates/orders/checkout.html:37
+#: templates/orders/detail.html:63
+msgid "Payment method"
+msgstr "Способ оплаты"
+
+#: apps/orders/forms.py:28
+msgid "Save this address to my account"
+msgstr "Сохранить адрес в аккаунте"
+
+#: apps/orders/models.py:13
+msgid "New order"
+msgstr "Новый заказ"
+
+#: apps/orders/models.py:14
+msgid "Awaiting payment"
+msgstr "Ожидает оплаты"
+
+#: apps/orders/models.py:15
+msgid "Payment under review"
+msgstr "Ожидает проверки платежа"
+
+#: apps/orders/models.py:17
+msgid "Order confirmed"
+msgstr "Заказ подтверждён"
+
+#: apps/orders/models.py:18
+msgid "Being assembled"
+msgstr "Собирается"
+
+#: apps/orders/models.py:19
+msgid "Handed to courier"
+msgstr "Передан курьеру"
+
+#: apps/orders/models.py:20
+msgid "Out for delivery"
+msgstr "Доставляется"
+
+#: apps/orders/models.py:21 apps/orders/models.py:171
+msgid "Delivered"
+msgstr "Доставлен"
+
+#: apps/orders/models.py:22
+msgid "Completed"
+msgstr "Завершён"
+
+#: apps/orders/models.py:23
+msgid "Cancelled"
+msgstr "Отменён"
+
+#: apps/orders/models.py:27 templates/base.html:150
+#: templates/core/delivery.html:16
+msgid "Bank transfer"
+msgstr "Банковский перевод"
+
+#: apps/orders/models.py:28 templates/base.html:151
+#: templates/core/delivery.html:17
+msgid "Cash on delivery"
+msgstr "Наличными при получении"
+
+#: apps/orders/models.py:32
+msgid "Not paid"
+msgstr "Не оплачено"
+
+#: apps/orders/models.py:33 apps/payments/models.py:74
+#: templates/dashboard/payments.html:6 templates/payments/pay.html:67
+msgid "Awaiting verification"
+msgstr "Ожидает проверки"
+
+#: apps/orders/models.py:34
+msgid "Paid"
+msgstr "Оплачено"
+
+#: apps/orders/models.py:35 apps/payments/models.py:76
+msgid "Rejected"
+msgstr "Отклонено"
+
+#: apps/orders/models.py:36
+msgid "Refunded"
+msgstr "Возвращено"
+
+#: apps/orders/models.py:40
+msgid "order number"
+msgstr "номер заказа"
+
+#: apps/orders/models.py:46
+msgid "payment method"
+msgstr "способ оплаты"
+
+#: apps/orders/models.py:47 apps/orders/models.py:155
+msgid "payment status"
+msgstr "статус оплаты"
+
+#: apps/orders/models.py:50
+msgid "first name"
+msgstr "имя"
+
+#: apps/orders/models.py:51
+msgid "last name"
+msgstr "фамилия"
+
+#: apps/orders/models.py:53
+msgid "email"
+msgstr "email"
+
+#: apps/orders/models.py:59 apps/orders/models.py:156
+#: apps/payments/models.py:91
+msgid "comment"
+msgstr "комментарий"
+
+#: apps/orders/models.py:61
+msgid "goods"
+msgstr "товары"
+
+#: apps/orders/models.py:62 apps/orders/models.py:186
+msgid "delivery"
+msgstr "доставка"
+
+#: apps/orders/models.py:63
+msgid "total"
+msgstr "итого"
+
+#: apps/orders/models.py:70
+msgid "orders"
+msgstr "заказы"
+
+#: apps/orders/models.py:133
+msgid "price"
+msgstr "цена"
+
+#: apps/orders/models.py:141
+msgid "order item"
+msgstr "позиция заказа"
+
+#: apps/orders/models.py:142
+msgid "order items"
+msgstr "позиции заказа"
+
+#: apps/orders/models.py:162
+msgid "status change"
+msgstr "изменение статуса"
+
+#: apps/orders/models.py:163
+msgid "status history"
+msgstr "история статусов"
+
+#: apps/orders/models.py:168
+msgid "Not assigned"
+msgstr "Не назначен"
+
+#: apps/orders/models.py:169
+msgid "Courier assigned"
+msgstr "Курьер назначен"
+
+#: apps/orders/models.py:170
+msgid "On the way"
+msgstr "В пути"
+
+#: apps/orders/models.py:172
+msgid "Delivery failed"
+msgstr "Доставка не удалась"
+
+#: apps/orders/models.py:177
+msgid "courier"
+msgstr "курьер"
+
+#: apps/orders/models.py:179
+msgid "delivery status"
+msgstr "статус доставки"
+
+#: apps/orders/models.py:180
+msgid "planned date"
+msgstr "плановая дата"
+
+#: apps/orders/models.py:181
+msgid "delivered at"
+msgstr "доставлен"
+
+#: apps/orders/models.py:182 templates/dashboard/order_detail.html:65
+msgid "cash received"
+msgstr "наличные получены"
+
+#: apps/orders/models.py:183
+msgid "courier notes"
+msgstr "заметки курьера"
+
+#: apps/orders/models.py:187
+msgid "deliveries"
+msgstr "доставки"
+
+#: apps/orders/services.py:71 apps/orders/views.py:25
+msgid "Your cart is empty."
+msgstr "Ваша корзина пуста."
+
+#: apps/orders/services.py:86
+#, python-format
+msgid "Not enough stock for: %(items)s"
+msgstr "Недостаточно на складе: %(items)s"
+
+#: apps/orders/services.py:138
+msgid "Order placed"
+msgstr "Заказ оформлен"
+
+#: apps/orders/services.py:200
+msgid "Refund required."
+msgstr "Требуется возврат средств."
+
+#: apps/orders/services.py:233
+msgid "This order can no longer be cancelled."
+msgstr "Этот заказ уже нельзя отменить."
+
+#: apps/orders/services.py:237
+msgid "Cancelled by customer"
+msgstr "Отменён покупателем"
+
+#: apps/orders/services.py:246
+msgid "Payment cannot be marked as received for this order."
+msgstr "Для этого заказа нельзя отметить оплату как полученную."
+
+#: apps/orders/services.py:248
+msgid "Cash can be marked as received only during or after delivery."
+msgstr "Наличные можно отметить только во время или после доставки."
+
+#: apps/orders/services.py:262
+msgid "Cash received from the customer"
+msgstr "Наличные получены от покупателя"
+
+#: apps/orders/views.py:39
+msgid "Some items are not available in the requested quantity."
+msgstr "Некоторых товаров нет в нужном количестве."
+
+#: apps/orders/views.py:58
+#, python-format
+msgid "Order %(num)s has been placed!"
+msgstr "Заказ %(num)s оформлен!"
+
+#: apps/orders/views.py:123
+msgid "The order has been cancelled."
+msgstr "Заказ отменён."
+
+#: apps/payments/forms.py:8
+msgid "Photo or screenshot of the receipt"
+msgstr "Фото или скриншот чека"
+
+#: apps/payments/forms.py:10
+msgid "Note (optional)"
+msgstr "Примечание (необязательно)"
+
+#: apps/payments/forms.py:11
+msgid "e.g. paid from a card ending in 1234"
+msgstr "например, оплачено с карты на …1234"
+
+#: apps/payments/models.py:30
+msgid "bank"
+msgstr "банк"
+
+#: apps/payments/models.py:32
+msgid "card number"
+msgstr "номер карты"
+
+#: apps/payments/models.py:33
+msgid "account number"
+msgstr "номер счёта"
+
+#: apps/payments/models.py:34
+msgid "phone for transfer"
+msgstr "телефон для перевода"
+
+#: apps/payments/models.py:35
+msgid "instructions (Tajik)"
+msgstr "инструкция (тадж.)"
+
+#: apps/payments/models.py:36
+msgid "instructions (Russian)"
+msgstr "инструкция (рус.)"
+
+#: apps/payments/models.py:37
+msgid "instructions (English)"
+msgstr "инструкция (англ.)"
+
+#: apps/payments/models.py:45 apps/payments/models.py:46
+msgid "bank details"
+msgstr "банковские реквизиты"
+
+#: apps/payments/models.py:54
+msgid "method"
+msgstr "способ"
+
+#: apps/payments/models.py:55
+msgid "amount, TJS"
+msgstr "сумма, смн"
+
+#: apps/payments/models.py:58
+msgid "paid to"
+msgstr "получатель платежа"
+
+#: apps/payments/models.py:62
+msgid "administrator comment"
+msgstr "комментарий администратора"
+
+#: apps/payments/models.py:65
+msgid "payment"
+msgstr "платёж"
+
+#: apps/payments/models.py:66
+msgid "payments"
+msgstr "платежи"
+
+#: apps/payments/models.py:75
+msgid "Accepted"
+msgstr "Принят"
+
+#: apps/payments/models.py:79
+msgid "receipt"
+msgstr "чек"
+
+#: apps/payments/models.py:83
+msgid "note for the manager"
+msgstr "примечание для менеджера"
+
+#: apps/payments/models.py:95
+msgid "payment receipt"
+msgstr "чек об оплате"
+
+#: apps/payments/models.py:96
+msgid "payment receipts"
+msgstr "чеки об оплате"
+
+#: apps/payments/services.py:28
+msgid "A receipt cannot be uploaded for this order now."
+msgstr "Сейчас нельзя загрузить чек для этого заказа."
+
+#: apps/payments/services.py:41
+msgid "Payment receipt uploaded"
+msgstr "Загружен чек об оплате"
+
+#: apps/payments/services.py:55
+msgid "Only bank transfers are verified here."
+msgstr "Здесь проверяются только банковские переводы."
+
+#: apps/payments/services.py:57
+msgid "The payment cannot be confirmed in its current state."
+msgstr "Платёж нельзя подтвердить в текущем состоянии."
+
+#: apps/payments/services.py:59
+msgid "The order is cancelled."
+msgstr "Заказ отменён."
+
+#: apps/payments/services.py:72
+msgid "Payment verified"
+msgstr "Оплата проверена"
+
+#: apps/payments/services.py:83
+msgid "Please specify the reason for rejection."
+msgstr "Укажите причину отклонения."
+
+#: apps/payments/services.py:86
+msgid "There is no payment awaiting verification."
+msgstr "Нет платежа, ожидающего проверки."
+
+#: apps/payments/views.py:32
+msgid ""
+"The receipt has been sent. Payment status: awaiting verification. We will "
+"notify you after the manager checks the transfer."
+msgstr ""
+"Чек отправлен. Статус оплаты: ожидает проверки. Мы сообщим вам, когда "
+"менеджер проверит перевод."
+
+#: config/settings.py:164
+msgid "Tajik"
+msgstr "Таджикский"
+
+#: config/settings.py:165
+msgid "Russian"
+msgstr "Русский"
+
+#: config/settings.py:166
+msgid "English"
+msgstr "Английский"
+
+#: templates/account/login.html:2 templates/account/login.html:19
+#: templates/account/signup.html:21 templates/base.html:86
+#: templates/base.html:87 templates/catalog/product.html:100
+msgid "Sign in"
+msgstr "Войти"
+
+#: templates/account/login.html:6
+msgid "Welcome back"
+msgstr "С возвращением"
+
+#: templates/account/login.html:7
+msgid "Sign in to track orders and save PC builds"
+msgstr "Войдите, чтобы отслеживать заказы и сохранять сборки"
+
+#: templates/account/login.html:11
+msgid "Continue with Google"
+msgstr "Продолжить с Google"
+
+#: templates/account/login.html:13 templates/account/signup.html:13
+msgid "or with email"
+msgstr "или по email"
+
+#: templates/account/login.html:18
+msgid "Forgot password?"
+msgstr "Забыли пароль?"
+
+#: templates/account/login.html:21
+msgid "No account yet?"
+msgstr "Ещё нет аккаунта?"
+
+#: templates/account/login.html:21
+msgid "Create one"
+msgstr "Создайте его"
+
+#: templates/account/signup.html:2
+msgid "Sign up"
+msgstr "Регистрация"
+
+#: templates/account/signup.html:6
+msgid "Create an account"
+msgstr "Создайте аккаунт"
+
+#: templates/account/signup.html:7
+msgid "Orders, PC builds and favorites in one place"
+msgstr "Заказы, сборки ПК и избранное в одном месте"
+
+#: templates/account/signup.html:11
+msgid "Sign up with Google"
+msgstr "Зарегистрироваться через Google"
+
+#: templates/account/signup.html:18
+msgid "Create account"
+msgstr "Создать аккаунт"
+
+#: templates/account/signup.html:19
+msgid ""
+"You can verify your phone number by SMS in your account after registration."
+msgstr ""
+"После регистрации вы сможете подтвердить телефон по SMS в личном кабинете."
+
+#: templates/account/signup.html:21
+msgid "Already have an account?"
+msgstr "Уже есть аккаунт?"
+
+#: templates/base.html:7
+msgid "Computers and components"
+msgstr "Компьютеры и комплектующие"
+
+#: templates/base.html:8
+msgid ""
+"TECHSTORE — premium computers, laptops and PC components in Tajikistan. 3D "
+"PC configurator, delivery across the country."
+msgstr ""
+"TECHSTORE — премиальные компьютеры, ноутбуки и комплектующие в Таджикистане."
+" 3D-конструктор ПК, доставка по всей стране."
+
+#: templates/base.html:30
+msgid "Skip to content"
+msgstr "Перейти к содержимому"
+
+#: templates/base.html:36 templates/catalog/product.html:56
+#: templates/core/home.html:128
+msgid "Delivery across Tajikistan"
+msgstr "Доставка по всему Таджикистану"
+
+#: templates/base.html:37 templates/base.html:133 templates/base.html:169
+#: templates/core/delivery.html:2 templates/core/delivery.html:5
+msgid "Delivery & payment"
+msgstr "Доставка и оплата"
+
+#: templates/base.html:38 templates/base.html:134 templates/base.html:164
+#: templates/core/contacts.html:2 templates/core/contacts.html:5
+msgid "Contacts"
+msgstr "Контакты"
+
+#: templates/base.html:42 templates/base.html:168
+#: templates/core/contacts.html:7
+msgid "Mon–Sat 9:00–20:00"
+msgstr "Пн–Сб 9:00–20:00"
+
+#: templates/base.html:48
+msgid "Menu"
+msgstr "Меню"
+
+#: templates/base.html:53
+msgid "Search: RTX 4070, Ryzen 7, SSD 1TB…"
+msgstr "Поиск: RTX 4070, Ryzen 7, SSD 1TB…"
+
+#: templates/base.html:53 templates/base.html:121
+msgid "Search"
+msgstr "Поиск"
+
+#: templates/base.html:56
+msgid "Language"
+msgstr "Язык"
+
+#: templates/base.html:61 templates/base.html:63
+msgid "Colour scheme"
+msgstr "Цветовая схема"
+
+#: templates/base.html:67
+msgid "Switch theme"
+msgstr "Сменить тему"
+
+#: templates/base.html:68 templates/cabinet/base.html:16
+#: templates/cabinet/favorites.html:2 templates/cabinet/favorites.html:4
+#: templates/cabinet/profile.html:9
+msgid "Favorites"
+msgstr "Избранное"
+
+#: templates/base.html:69 templates/base.html:183 templates/cart/cart.html:2
+#: templates/cart/cart.html:5
+msgid "Cart"
+msgstr "Корзина"
+
+#: templates/base.html:72 templates/base.html:184
+#: templates/cabinet/base.html:11
+msgid "Account"
+msgstr "Аккаунт"
+
+#: templates/base.html:76
+msgid "My account"
+msgstr "Личный кабинет"
+
+#: templates/base.html:77 templates/cabinet/base.html:13
+#: templates/cabinet/orders.html:2 templates/cabinet/orders.html:4
+#: templates/payments/pay.html:6
+msgid "My orders"
+msgstr "Мои заказы"
+
+#: templates/base.html:78 templates/cabinet/base.html:15
+#: templates/cabinet/builds.html:2 templates/cabinet/builds.html:4
+msgid "My PC builds"
+msgstr "Мои сборки ПК"
+
+#: templates/base.html:79 templates/cabinet/base.html:18
+#: templates/cabinet/settings.html:15 templates/notifications/list.html:2
+#: templates/notifications/list.html:4
+msgid "Notifications"
+msgstr "Уведомления"
+
+#: templates/base.html:80 templates/cabinet/base.html:20
+#: templates/dashboard/base.html:6
+msgid "Admin panel"
+msgstr "Панель управления"
+
+#: templates/base.html:82 templates/cabinet/base.html:21
+msgid "Sign out"
+msgstr "Выйти"
+
+#: templates/base.html:91 templates/dashboard/base.html:16
+#: templates/dashboard/categories.html:2 templates/dashboard/categories.html:4
+#: templates/dashboard/category_form.html:4
+msgid "Categories"
+msgstr "Категории"
+
+#: templates/base.html:92 templates/base.html:107 templates/base.html:127
+msgid "Build your PC in 3D"
+msgstr "Собрать ПК в 3D"
+
+#: templates/base.html:94 templates/catalog/list.html:46
+#: templates/core/home.html:72 templates/core/home.html:85
+msgid "Special offers"
+msgstr "Спецпредложения"
+
+#: templates/base.html:117
+msgid "Close"
+msgstr "Закрыть"
+
+#: templates/base.html:148
+msgid ""
+"Premium computers, laptops and components. Assembly, testing and delivery "
+"across Tajikistan."
+msgstr ""
+"Премиальные компьютеры, ноутбуки и комплектующие. Сборка, тестирование и "
+"доставка по Таджикистану."
+
+#: templates/base.html:159
+msgid "Systems"
+msgstr "Готовые системы"
+
+#: templates/base.html:161 templates/builder/builder.html:2
+#: templates/builder/builder.html:8 templates/core/home.html:63
+msgid "PC configurator"
+msgstr "Конструктор ПК"
+
+#: templates/base.html:167 templates/core/contacts.html:9
+msgid "Dushanbe, Tajikistan"
+msgstr "Душанбе, Таджикистан"
+
+#: templates/base.html:173
+msgid "All prices are in Tajik somoni (TJS)."
+msgstr "Все цены указаны в таджикских сомони (TJS)."
+
+#: templates/base.html:174
+msgid "Made in Tajikistan"
+msgstr "Сделано в Таджикистане"
+
+#: templates/base.html:179
+msgid "Mobile navigation"
+msgstr "Мобильная навигация"
+
+#: templates/base.html:180 templates/builder/builder.html:8
+#: templates/catalog/list.html:7 templates/catalog/product.html:8
+msgid "Home"
+msgstr "Главная"
+
+#: templates/base.html:182
+msgid "3D build"
+msgstr "3D-сборка"
+
+#: templates/base.html:195
+msgid "Added to cart"
+msgstr "Добавлено в корзину"
+
+#: templates/base.html:196
+msgid "Copied"
+msgstr "Скопировано"
+
+#: templates/base.html:196 templates/payments/pay.html:15
+#: templates/payments/pay.html:19 templates/payments/pay.html:25
+#: templates/payments/pay.html:26 templates/payments/pay.html:27
+#: templates/payments/pay.html:28
+msgid "Copy"
+msgstr "Копировать"
+
+#: templates/builder/builder.html:3
+msgid ""
+"Build your own PC in 3D: choose components, check compatibility and power, "
+"and order the whole build in one click."
+msgstr ""
+"Соберите свой ПК в 3D: выберите комплектующие, проверьте совместимость и "
+"мощность и закажите сборку в один клик."
+
+#: templates/builder/builder.html:9
+msgid "Build your PC"
+msgstr "Соберите свой ПК"
+
+#: templates/builder/builder.html:10
+#, python-format
+msgid "Editing build “%(name)s”"
+msgstr "Редактирование сборки «%(name)s»"
+
+#: templates/builder/builder.html:13
+msgid "My builds"
+msgstr "Мои сборки"
+
+#: templates/builder/builder.html:14 templates/catalog/list.html:68
+msgid "Reset"
+msgstr "Сбросить"
+
+#: templates/builder/builder.html:18 templates/builder/builder.html:24
+msgid "Components"
+msgstr "Комплектующие"
+
+#: templates/builder/builder.html:29 templates/cart/cart.html:35
+msgid "Remove"
+msgstr "Удалить"
+
+#: templates/builder/builder.html:36 templates/catalog/_results.html:5
+msgid "Sort"
+msgstr "Сортировка"
+
+#: templates/builder/builder.html:40
+msgid "Search by name or brand"
+msgstr "Поиск по названию или бренду"
+
+#: templates/builder/builder.html:45
+msgid "3D preview of the computer"
+msgstr "3D-просмотр компьютера"
+
+#: templates/builder/builder.html:46
+msgid "Loading 3D…"
+msgstr "Загрузка 3D…"
+
+#: templates/builder/builder.html:47
+msgid "Rotate · zoom · tap a component"
+msgstr "Вращайте · приближайте · выбирайте деталь"
+
+#: templates/builder/builder.html:47
+msgid "Parts"
+msgstr "Деталей"
+
+#: templates/builder/builder.html:50
+msgid "Auto-rotate"
+msgstr "Автовращение"
+
+#: templates/builder/builder.html:51
+msgid "Remove side panel"
+msgstr "Снять боковую панель"
+
+#: templates/builder/builder.html:52
+msgid "Exploded view"
+msgstr "Разнесённый вид"
+
+#: templates/builder/builder.html:53
+msgid "Labels"
+msgstr "Подписи"
+
+#: templates/builder/builder.html:54
+msgid "Reset view"
+msgstr "Сбросить вид"
+
+#: templates/builder/builder.html:59
+msgid "Build total"
+msgstr "Стоимость сборки"
+
+#: templates/builder/builder.html:61
+msgid "Prices are fixed at the moment of checkout."
+msgstr "Цены фиксируются в момент оформления заказа."
+
+#: templates/builder/builder.html:63
+msgid "Estimated power"
+msgstr "Расчётная мощность"
+
+#: templates/builder/builder.html:65
+msgid "Recommended PSU"
+msgstr "Рекомендуемый БП"
+
+#: templates/builder/builder.html:69
+msgid "Suggested power supply"
+msgstr "Подходящий блок питания"
+
+#: templates/builder/builder.html:74
+msgid "Memory kits"
+msgstr "Комплектов памяти"
+
+#: templates/builder/builder.html:78
+msgid "Compatibility"
+msgstr "Совместимость"
+
+#: templates/builder/builder.html:81
+msgid "Build name"
+msgstr "Название сборки"
+
+#: templates/builder/builder.html:82
+msgid "My gaming PC"
+msgstr "Мой игровой ПК"
+
+#: templates/builder/builder.html:84
+msgid "Add the build to cart"
+msgstr "Добавить сборку в корзину"
+
+#: templates/builder/builder.html:86
+msgid "Save to my account"
+msgstr "Сохранить в аккаунте"
+
+#: templates/builder/builder.html:88
+msgid "We assemble and test every build before delivery."
+msgstr "Мы собираем и тестируем каждую сборку перед доставкой."
+
+#: templates/cabinet/address_form.html:2 templates/orders/checkout.html:19
+msgid "Delivery address"
+msgstr "Адрес доставки"
+
+#: templates/cabinet/address_form.html:4
+msgid "Edit address"
+msgstr "Изменить адрес"
+
+#: templates/cabinet/address_form.html:4
+msgid "New address"
+msgstr "Новый адрес"
+
+#: templates/cabinet/address_form.html:17 templates/cabinet/profile.html:19
+#: templates/cabinet/settings.html:18
+#: templates/dashboard/bank_accounts.html:15
+#: templates/dashboard/category_form.html:8
+#: templates/dashboard/products.html:23
+msgid "Save"
+msgstr "Сохранить"
+
+#: templates/cabinet/address_form.html:17
+msgid "Cancel"
+msgstr "Отмена"
+
+#: templates/cabinet/addresses.html:2 templates/cabinet/addresses.html:4
+#: templates/cabinet/base.html:17
+msgid "Delivery addresses"
+msgstr "Адреса доставки"
+
+#: templates/cabinet/addresses.html:4 templates/cabinet/addresses.html:19
+msgid "Add address"
+msgstr "Добавить адрес"
+
+#: templates/cabinet/addresses.html:8 templates/core/contacts.html:9
+#: templates/dashboard/order_detail.html:63 templates/orders/detail.html:62
+msgid "Address"
+msgstr "Адрес"
+
+#: templates/cabinet/addresses.html:8
+msgid "Default"
+msgstr "По умолчанию"
+
+#: templates/cabinet/addresses.html:13
+#: templates/dashboard/bank_accounts.html:13
+msgid "Edit"
+msgstr "Изменить"
+
+#: templates/cabinet/addresses.html:14
+msgid "Make default"
+msgstr "Сделать основным"
+
+#: templates/cabinet/addresses.html:15
+msgid "Delete this address?"
+msgstr "Удалить этот адрес?"
+
+#: templates/cabinet/addresses.html:15 templates/cabinet/builds.html:17
+msgid "Delete"
+msgstr "Удалить"
+
+#: templates/cabinet/addresses.html:19
+msgid "No saved addresses"
+msgstr "Нет сохранённых адресов"
+
+#: templates/cabinet/addresses.html:19
+msgid "Save an address to check out faster."
+msgstr "Сохраните адрес, чтобы оформлять заказы быстрее."
+
+#: templates/cabinet/base.html:12 templates/cabinet/profile.html:2
+msgid "My details"
+msgstr "Мои данные"
+
+#: templates/cabinet/base.html:14 templates/cabinet/orders.html:2
+#: templates/cabinet/orders.html:4
+msgid "Purchase history"
+msgstr "История покупок"
+
+#: templates/cabinet/base.html:19 templates/cabinet/settings.html:2
+#: templates/cabinet/settings.html:4
+msgid "Settings"
+msgstr "Настройки"
+
+#: templates/cabinet/builds.html:4
+msgid "New build"
+msgstr "Новая сборка"
+
+#: templates/cabinet/builds.html:12
+msgid "Price at checkout"
+msgstr "Цена при оформлении"
+
+#: templates/cabinet/builds.html:12
+msgid "Current price"
+msgstr "Текущая цена"
+
+#: templates/cabinet/builds.html:15
+msgid "Open"
+msgstr "Открыть"
+
+#: templates/cabinet/builds.html:17
+msgid "Delete this build?"
+msgstr "Удалить эту сборку?"
+
+#: templates/cabinet/builds.html:19
+msgid "Order again"
+msgstr "Заказать снова"
+
+#: templates/cabinet/builds.html:25
+msgid "You have no saved builds"
+msgstr "У вас нет сохранённых сборок"
+
+#: templates/cabinet/builds.html:25
+msgid "Assemble a PC in the 3D configurator and save it to your account."
+msgstr "Соберите ПК в 3D-конструкторе и сохраните его в аккаунте."
+
+#: templates/cabinet/builds.html:25 templates/cart/cart.html:52
+#: templates/core/home.html:13
+msgid "Build a computer"
+msgstr "Собрать компьютер"
+
+#: templates/cabinet/favorites.html:8
+msgid "Your favorites list is empty"
+msgstr "Список избранного пуст"
+
+#: templates/cabinet/favorites.html:8
+msgid "Tap the heart on a product card to save it here."
+msgstr "Нажмите на сердечко на карточке товара, чтобы сохранить его здесь."
+
+#: templates/cabinet/favorites.html:8 templates/cabinet/orders.html:14
+msgid "Go to catalog"
+msgstr "Перейти в каталог"
+
+#: templates/cabinet/orders.html:9
+msgid "items"
+msgstr "поз."
+
+#: templates/cabinet/orders.html:14
+msgid "No completed orders yet"
+msgstr "Завершённых заказов пока нет"
+
+#: templates/cabinet/orders.html:14
+msgid "No active orders"
+msgstr "Нет активных заказов"
+
+#: templates/cabinet/phone.html:2 templates/cabinet/phone.html:4
+msgid "Phone verification"
+msgstr "Подтверждение телефона"
+
+#: templates/cabinet/phone.html:8
+msgid ""
+"The SMS service is not connected yet, so we cannot send a verification code "
+"right now. You can still place orders — the manager will confirm your number"
+" by phone."
+msgstr ""
+"SMS-сервис пока не подключён, поэтому сейчас мы не можем отправить код. Вы "
+"всё равно можете оформлять заказы — менеджер подтвердит номер по телефону."
+
+#: templates/cabinet/phone.html:10
+msgid ""
+"Development mode: no real SMS provider is connected. Codes are written to "
+"the server log and are NOT sent to the phone."
+msgstr ""
+"Режим разработки: настоящий SMS-провайдер не подключён. Коды записываются в "
+"журнал сервера и НЕ отправляются на телефон."
+
+#: templates/cabinet/phone.html:13
+msgid "Enter your phone number"
+msgstr "Введите номер телефона"
+
+#: templates/cabinet/phone.html:16
+msgid "Send the code again"
+msgstr "Отправить код повторно"
+
+#: templates/cabinet/phone.html:16
+msgid "Send code"
+msgstr "Отправить код"
+
+#: templates/cabinet/phone.html:16
+msgid "sec"
+msgstr "сек"
+
+#: templates/cabinet/phone.html:21
+#, python-format
+msgid "Enter the code sent to %(phone)s"
+msgstr "Введите код, отправленный на %(phone)s"
+
+#: templates/cabinet/phone.html:23 templates/dashboard/payments.html:21
+msgid "Confirm"
+msgstr "Подтвердить"
+
+#: templates/cabinet/phone.html:24
+#, python-format
+msgid "The code is valid until %(t)s."
+msgstr "Код действует до %(t)s."
+
+#: templates/cabinet/phone.html:29
+msgid "Why verify your phone?"
+msgstr "Зачем подтверждать телефон?"
+
+#: templates/cabinet/phone.html:31
+msgid "Order status and delivery SMS notifications"
+msgstr "SMS о статусе заказа и доставке"
+
+#: templates/cabinet/phone.html:32
+msgid "Faster order confirmation"
+msgstr "Быстрое подтверждение заказов"
+
+#: templates/cabinet/phone.html:33
+msgid "Account protection"
+msgstr "Защита аккаунта"
+
+#: templates/cabinet/phone.html:36
+msgid ""
+"The code is valid for 5 minutes. After 5 wrong attempts the code is blocked."
+" Codes are stored only in hashed form."
+msgstr ""
+"Код действует 5 минут. После 5 неверных попыток код блокируется. Коды "
+"хранятся только в хешированном виде."
+
+#: templates/cabinet/profile.html:4
+#, python-format
+msgid "Hello, %(name)s!"
+msgstr "Здравствуйте, %(name)s!"
+
+#: templates/cabinet/profile.html:6
+msgid "Active orders"
+msgstr "Активные заказы"
+
+#: templates/cabinet/profile.html:7
+msgid "Total orders"
+msgstr "Всего заказов"
+
+#: templates/cabinet/profile.html:14
+msgid "Personal details"
+msgstr "Личные данные"
+
+#: templates/cabinet/profile.html:17
+msgid "Email"
+msgstr "Email"
+
+#: templates/cabinet/profile.html:18
+msgid "Change"
+msgstr "Изменить"
+
+#: templates/cabinet/profile.html:20 templates/cabinet/settings.html:23
+msgid "Change password"
+msgstr "Сменить пароль"
+
+#: templates/cabinet/profile.html:27
+msgid "Verified"
+msgstr "Подтверждён"
+
+#: templates/cabinet/profile.html:28
+msgid "Not verified"
+msgstr "Не подтверждён"
+
+#: templates/cabinet/profile.html:29
+msgid "Change number"
+msgstr "Изменить номер"
+
+#: templates/cabinet/profile.html:29
+msgid "Verify by SMS"
+msgstr "Подтвердить по SMS"
+
+#: templates/cabinet/profile.html:32
+msgid "Recent orders"
+msgstr "Последние заказы"
+
+#: templates/cabinet/profile.html:32 templates/catalog/list.html:22
+#: templates/dashboard/deliveries.html:5 templates/dashboard/payments.html:8
+msgid "All"
+msgstr "Все"
+
+#: templates/cabinet/profile.html:34
+msgid "You have no orders yet."
+msgstr "У вас пока нет заказов."
+
+#: templates/cabinet/settings.html:13
+msgid ""
+"The colour is applied instantly; press Save to keep it in your account."
+msgstr ""
+"Цвет применяется сразу; нажмите «Сохранить», чтобы запомнить его в аккаунте."
+
+#: templates/cabinet/settings.html:21
+msgid "Security"
+msgstr "Безопасность"
+
+#: templates/cabinet/settings.html:24
+msgid "Email addresses"
+msgstr "Адреса email"
+
+#: templates/cabinet/settings.html:25
+msgid "Connected accounts"
+msgstr "Связанные аккаунты"
+
+#: templates/cart/_summary.html:2 templates/orders/checkout.html:51
+msgid "Your order"
+msgstr "Ваш заказ"
+
+#: templates/cart/_summary.html:3 templates/dashboard/order_detail.html:37
+#: templates/orders/detail.html:38
+msgid "Items"
+msgstr "Товары"
+
+#: templates/cart/_summary.html:4 templates/dashboard/order_detail.html:40
+#: templates/orders/checkout.html:59 templates/orders/detail.html:41
+#: templates/orders/detail.html:60
+msgid "Delivery"
+msgstr "Доставка"
+
+#: templates/cart/_summary.html:4
+msgid "at checkout"
+msgstr "при оформлении"
+
+#: templates/cart/_summary.html:5 templates/dashboard/order_detail.html:41
+#: templates/dashboard/orders.html:14 templates/orders/checkout.html:60
+#: templates/orders/detail.html:42
+msgid "Total"
+msgstr "Итого"
+
+#: templates/cart/_summary.html:6
+msgid ""
+"Some items are not available in the requested quantity. Reduce the quantity "
+"or remove them."
+msgstr ""
+"Некоторых товаров нет в нужном количестве. Уменьшите количество или удалите "
+"их."
+
+#: templates/cart/_summary.html:7
+msgid "Proceed to checkout"
+msgstr "Перейти к оформлению"
+
+#: templates/cart/_summary.html:8
+msgid "You will be asked to sign in — your cart will be kept."
+msgstr "Потребуется войти в аккаунт — корзина сохранится."
+
+#: templates/cart/cart.html:17
+msgid "Assembly and testing included"
+msgstr "Сборка и тестирование включены"
+
+#: templates/cart/cart.html:18
+#, python-format
+msgid "%(name)s: not enough in stock"
+msgstr "%(name)s: недостаточно на складе"
+
+#: templates/cart/cart.html:25 templates/dashboard/index.html:32
+msgid "pcs."
+msgstr "шт."
+
+#: templates/cart/cart.html:26 templates/catalog/product.html:40
+#: templates/includes/product_card.html:23
+msgid "In stock"
+msgstr "В наличии"
+
+#: templates/cart/cart.html:26
+#, python-format
+msgid "Available: %(n)s pcs."
+msgstr "Доступно: %(n)s шт."
+
+#: templates/cart/cart.html:33 templates/catalog/product.html:44
+msgid "Quantity"
+msgstr "Количество"
+
+#: templates/cart/cart.html:41
+msgid "Continue shopping"
+msgstr "Продолжить покупки"
+
+#: templates/cart/cart.html:48
+msgid "Your cart is empty"
+msgstr "Ваша корзина пуста"
+
+#: templates/cart/cart.html:49
+msgid ""
+"Choose components in the catalog or assemble a PC in the 3D configurator."
+msgstr "Выберите комплектующие в каталоге или соберите ПК в 3D-конструкторе."
+
+#: templates/cart/cart.html:51 templates/core/home.html:14
+msgid "View catalog"
+msgstr "Смотреть каталог"
+
+#: templates/catalog/_results.html:3
+#, python-format
+msgid "%(n)s product found"
+msgid_plural "%(n)s products found"
+msgstr[0] "Найден %(n)s товар"
+msgstr[1] "Найдено %(n)s товара"
+msgstr[2] "Найдено %(n)s товаров"
+
+#: templates/catalog/_results.html:20
+msgid "Try changing the filters or the search query."
+msgstr "Попробуйте изменить фильтры или запрос."
+
+#: templates/catalog/_results.html:21
+msgid "Reset filters"
+msgstr "Сбросить фильтры"
+
+#: templates/catalog/list.html:17
+msgid "Pick in the 3D configurator"
+msgstr "Подобрать в 3D-конструкторе"
+
+#: templates/catalog/list.html:31
+msgid "Filters"
+msgstr "Фильтры"
+
+#: templates/catalog/list.html:38 templates/dashboard/products.html:15
+msgid "Price, TJS"
+msgstr "Цена, смн"
+
+#: templates/catalog/list.html:40
+msgid "from"
+msgstr "от"
+
+#: templates/catalog/list.html:40
+msgid "Minimum price"
+msgstr "Минимальная цена"
+
+#: templates/catalog/list.html:41
+msgid "to"
+msgstr "до"
+
+#: templates/catalog/list.html:41
+msgid "Maximum price"
+msgstr "Максимальная цена"
+
+#: templates/catalog/list.html:45
+msgid "In stock only"
+msgstr "Только в наличии"
+
+#: templates/catalog/list.html:50 templates/catalog/product.html:71
+msgid "Manufacturer"
+msgstr "Производитель"
+
+#: templates/catalog/list.html:67
+msgid "Apply"
+msgstr "Применить"
+
+#: templates/catalog/product.html:18 templates/includes/product_card.html:5
+msgid "New"
+msgstr "Новинка"
+
+#: templates/catalog/product.html:33
+#, python-format
+msgid "%(n)s review"
+msgid_plural "%(n)s reviews"
+msgstr[0] "%(n)s отзыв"
+msgstr[1] "%(n)s отзыва"
+msgstr[2] "%(n)s отзывов"
+
+#: templates/catalog/product.html:33
+msgid "No reviews yet"
+msgstr "Пока нет отзывов"
+
+#: templates/catalog/product.html:40 templates/includes/product_card.html:23
+#, python-format
+msgid "Only %(n)s left"
+msgid_plural "Only %(n)s left"
+msgstr[0] "Осталась %(n)s шт."
+msgstr[1] "Осталось %(n)s шт."
+msgstr[2] "Осталось %(n)s шт."
+
+#: templates/catalog/product.html:45 templates/includes/product_card.html:28
+msgid "Add to cart"
+msgstr "В корзину"
+
+#: templates/catalog/product.html:46 templates/catalog/product.html:50
+#: templates/includes/product_card.html:8
+msgid "Add to favorites"
+msgstr "В избранное"
+
+#: templates/catalog/product.html:49
+msgid ""
+"This product is temporarily out of stock. Add it to favorites to keep track "
+"of it."
+msgstr ""
+"Товара временно нет в наличии. Добавьте его в избранное, чтобы не потерять."
+
+#: templates/catalog/product.html:52
+msgid "Add to the 3D configurator"
+msgstr "Добавить в 3D-конструктор"
+
+#: templates/catalog/product.html:55
+#, python-format
+msgid "Warranty %(n)s month"
+msgid_plural "Warranty %(n)s months"
+msgstr[0] "Гарантия %(n)s месяц"
+msgstr[1] "Гарантия %(n)s месяца"
+msgstr[2] "Гарантия %(n)s месяцев"
+
+#: templates/catalog/product.html:64 templates/dashboard/product_form.html:25
+msgid "Specifications"
+msgstr "Характеристики"
+
+#: templates/catalog/product.html:65
+msgid "Description"
+msgstr "Описание"
+
+#: templates/catalog/product.html:66
+msgid "Reviews"
+msgstr "Отзывы"
+
+#: templates/catalog/product.html:84
+msgid "Verified purchase"
+msgstr "Проверенная покупка"
+
+#: templates/catalog/product.html:88
+msgid "No reviews yet. Be the first!"
+msgstr "Отзывов пока нет. Будьте первым!"
+
+#: templates/catalog/product.html:92
+msgid "Edit your review"
+msgstr "Изменить отзыв"
+
+#: templates/catalog/product.html:92
+msgid "Write a review"
+msgstr "Написать отзыв"
+
+#: templates/catalog/product.html:96
+msgid "Publish"
+msgstr "Опубликовать"
+
+#: templates/catalog/product.html:99
+msgid "Sign in to leave a review."
+msgstr "Войдите, чтобы оставить отзыв."
+
+#: templates/catalog/product.html:110
+msgid "Similar products"
+msgstr "Похожие товары"
+
+#: templates/core/contacts.html:5
+msgid "We are happy to help you choose components and assemble a PC."
+msgstr "Мы с радостью поможем подобрать комплектующие и собрать ПК."
+
+#: templates/core/contacts.html:8
+msgid "We reply within one business day"
+msgstr "Отвечаем в течение рабочего дня"
+
+#: templates/core/contacts.html:9
+msgid "Pickup and warranty service"
+msgstr "Самовывоз и гарантийное обслуживание"
+
+#: templates/core/delivery.html:8 templates/dashboard/base.html:21
+#: templates/dashboard/cities.html:2 templates/dashboard/cities.html:4
+msgid "Delivery tariffs"
+msgstr "Тарифы доставки"
+
+#: templates/core/delivery.html:10 templates/dashboard/cities.html:6
+msgid "Region"
+msgstr "Регион"
+
+#: templates/core/delivery.html:10
+msgid "Cost"
+msgstr "Стоимость"
+
+#: templates/core/delivery.html:10
+msgid "Time, days"
+msgstr "Срок, дней"
+
+#: templates/core/delivery.html:13
+msgid "Free delivery in Dushanbe for orders over 5 000 TJS."
+msgstr "Бесплатная доставка по Душанбе для заказов от 5 000 смн."
+
+#: templates/core/delivery.html:16
+msgid ""
+"Transfer the amount to the store's details and upload a photo of the "
+"receipt. The order is confirmed after the manager verifies the payment."
+msgstr ""
+"Переведите сумму по реквизитам магазина и загрузите фото чека. Заказ "
+"подтверждается после проверки оплаты менеджером."
+
+#: templates/core/delivery.html:17
+msgid ""
+"The manager confirms the order by phone, the courier delivers it, and you "
+"pay in cash upon receipt."
+msgstr ""
+"Менеджер подтверждает заказ по телефону, курьер доставляет его, а вы "
+"оплачиваете наличными при получении."
+
+#: templates/core/home.html:2
+msgid "Computers, laptops and PC components"
+msgstr "Компьютеры, ноутбуки и комплектующие"
+
+#: templates/core/home.html:9
+msgid "New: interactive PC configurator"
+msgstr "Новинка: интерактивный конструктор ПК"
+
+#: templates/core/home.html:10
+msgid "A computer"
+msgstr "Компьютер,"
+
+#: templates/core/home.html:10
+msgid "worthy of you"
+msgstr "достойный вас"
+
+#: templates/core/home.html:11
+msgid ""
+"Processors, graphics cards, laptops and ready-made PCs with official "
+"warranty. Assemble your build in 3D — we check compatibility, assemble, test"
+" and deliver across Tajikistan."
+msgstr ""
+"Процессоры, видеокарты, ноутбуки и готовые ПК с официальной гарантией. "
+"Соберите конфигурацию в 3D — мы проверим совместимость, соберём, "
+"протестируем и доставим по Таджикистану."
+
+#: templates/core/home.html:17
+msgid "products in stock"
+msgstr "товаров в наличии"
+
+#: templates/core/home.html:18
+msgid "online orders"
+msgstr "онлайн-заказы"
+
+#: templates/core/home.html:19
+msgid "cities with delivery"
+msgstr "городов с доставкой"
+
+#: templates/core/home.html:25
+msgid "Drag to rotate"
+msgstr "Потяните, чтобы вращать"
+
+#: templates/core/home.html:36
+msgid "Popular categories"
+msgstr "Популярные категории"
+
+#: templates/core/home.html:36
+msgid "Everything for building and upgrading your PC"
+msgstr "Всё для сборки и апгрейда ПК"
+
+#: templates/core/home.html:37 templates/dashboard/products.html:7
+msgid "All categories"
+msgstr "Все категории"
+
+#: templates/core/home.html:41
+#, python-format
+msgid "%(n)s product"
+msgid_plural "%(n)s products"
+msgstr[0] "%(n)s товар"
+msgstr[1] "%(n)s товара"
+msgstr[2] "%(n)s товаров"
+
+#: templates/core/home.html:51 templates/dashboard/index.html:31
+msgid "Popular products"
+msgstr "Популярные товары"
+
+#: templates/core/home.html:51
+msgid "What our customers choose most often"
+msgstr "Что чаще всего выбирают наши покупатели"
+
+#: templates/core/home.html:52 templates/core/home.html:96
+msgid "Show all"
+msgstr "Показать все"
+
+#: templates/core/home.html:64
+msgid "Assemble your PC in 3D"
+msgstr "Соберите ПК в 3D"
+
+#: templates/core/home.html:65
+msgid ""
+"Choose components — we instantly check socket, memory, dimensions and power "
+"supply."
+msgstr ""
+"Выбирайте комплектующие — мы мгновенно проверим сокет, память, габариты и "
+"питание."
+
+#: templates/core/home.html:66
+msgid "Start building"
+msgstr "Начать сборку"
+
+#: templates/core/home.html:73
+#, python-format
+msgid "Discounts up to 15%% on selected components"
+msgstr "Скидки до 15%% на избранные комплектующие"
+
+#: templates/core/home.html:74
+msgid "See offers"
+msgstr "Смотреть предложения"
+
+#: templates/core/home.html:85
+msgid "Reduced prices while stocks last"
+msgstr "Сниженные цены, пока товар есть на складе"
+
+#: templates/core/home.html:86
+msgid "All offers"
+msgstr "Все предложения"
+
+#: templates/core/home.html:95
+msgid "New arrivals"
+msgstr "Новинки"
+
+#: templates/core/home.html:95
+msgid "Latest hardware in our warehouse"
+msgstr "Свежие поступления на нашем складе"
+
+#: templates/core/home.html:105
+msgid "Ready-made computers"
+msgstr "Готовые компьютеры"
+
+#: templates/core/home.html:105
+msgid "Assembled and stress-tested in our workshop"
+msgstr "Собраны и протестированы в нашей мастерской"
+
+#: templates/core/home.html:106
+msgid "All systems"
+msgstr "Все системы"
+
+#: templates/core/home.html:115
+msgid "Laptops"
+msgstr "Ноутбуки"
+
+#: templates/core/home.html:115
+msgid "For study, work and gaming"
+msgstr "Для учёбы, работы и игр"
+
+#: templates/core/home.html:116
+msgid "All laptops"
+msgstr "Все ноутбуки"
+
+#: templates/core/home.html:124
+msgid "Why TECHSTORE"
+msgstr "Почему TECHSTORE"
+
+#: templates/core/home.html:126
+msgid "Official warranty"
+msgstr "Официальная гарантия"
+
+#: templates/core/home.html:126
+msgid "From 12 to 36 months on every product, service in Dushanbe."
+msgstr "От 12 до 36 месяцев на каждый товар, сервис в Душанбе."
+
+#: templates/core/home.html:127
+msgid "Assembly & testing"
+msgstr "Сборка и тестирование"
+
+#: templates/core/home.html:127
+msgid ""
+"We assemble your PC, route the cables and run stress tests before delivery."
+msgstr ""
+"Собираем ПК, аккуратно прокладываем кабели и проводим стресс-тесты перед "
+"доставкой."
+
+#: templates/core/home.html:128
+msgid ""
+"Dushanbe — next day, regions — 2–5 days. Free in Dushanbe for orders over 5 "
+"000 TJS."
+msgstr ""
+"Душанбе — на следующий день, регионы — 2–5 дней. Бесплатно по Душанбе для "
+"заказов от 5 000 смн."
+
+#: templates/core/home.html:129
+msgid "Convenient payment"
+msgstr "Удобная оплата"
+
+#: templates/core/home.html:129
+msgid "Bank transfer or cash upon receipt — choose what suits you."
+msgstr "Банковский перевод или наличные при получении — как вам удобно."
+
+#: templates/dashboard/bank_accounts.html:2
+#: templates/dashboard/bank_accounts.html:4 templates/dashboard/base.html:20
+msgid "Payment details"
+msgstr "Реквизиты для оплаты"
+
+#: templates/dashboard/bank_accounts.html:5
+msgid ""
+"These details are shown to customers who choose bank transfer. Customers' "
+"card data is never collected."
+msgstr ""
+"Эти реквизиты видят покупатели, выбравшие банковский перевод. Данные карт "
+"покупателей никогда не собираются."
+
+#: templates/dashboard/bank_accounts.html:8
+#: templates/dashboard/categories.html:6 templates/dashboard/cities.html:6
+#: templates/dashboard/cities.html:12 templates/dashboard/users.html:20
+msgid "Active"
+msgstr "Активен"
+
+#: templates/dashboard/bank_accounts.html:8
+msgid "Hidden"
+msgstr "Скрыт"
+
+#: templates/dashboard/bank_accounts.html:9
+msgid ""
+"No payment details yet — customers will see a message asking them to contact"
+" the store."
+msgstr ""
+"Реквизитов пока нет — покупатели увидят просьбу связаться с магазином."
+
+#: templates/dashboard/bank_accounts.html:10
+#: templates/dashboard/bank_accounts.html:13
+msgid "Add new"
+msgstr "Добавить"
+
+#: templates/dashboard/base.html:9 templates/dashboard/index.html:2
+#: templates/dashboard/index.html:4
+msgid "Overview"
+msgstr "Обзор"
+
+#: templates/dashboard/base.html:10 templates/dashboard/index.html:7
+#: templates/dashboard/orders.html:2 templates/dashboard/orders.html:4
+#: templates/dashboard/users.html:12
+msgid "Orders"
+msgstr "Заказы"
+
+#: templates/dashboard/base.html:11 templates/dashboard/payments.html:2
+#: templates/dashboard/payments.html:4
+msgid "Receipt review"
+msgstr "Проверка чеков"
+
+#: templates/dashboard/base.html:13 templates/dashboard/deliveries.html:2
+#: templates/dashboard/deliveries.html:4
+msgid "Deliveries"
+msgstr "Доставки"
+
+#: templates/dashboard/base.html:15 templates/dashboard/products.html:4
+msgid "Products, prices & stock"
+msgstr "Товары, цены и остатки"
+
+#: templates/dashboard/base.html:19 templates/dashboard/users.html:2
+#: templates/dashboard/users.html:4
+msgid "Users & roles"
+msgstr "Пользователи и роли"
+
+#: templates/dashboard/categories.html:4
+msgid "Add category"
+msgstr "Добавить категорию"
+
+#: templates/dashboard/categories.html:6
+msgid "Type"
+msgstr "Тип"
+
+#: templates/dashboard/categories.html:6
+#: templates/dashboard/product_form.html:4 templates/dashboard/products.html:2
+msgid "Products"
+msgstr "Товары"
+
+#: templates/dashboard/category_form.html:2
+msgid "Category"
+msgstr "Категория"
+
+#: templates/dashboard/category_form.html:5
+msgid "New category"
+msgstr "Новая категория"
+
+#: templates/dashboard/cities.html:6 templates/dashboard/cities.html:10
+msgid "Cost, TJS"
+msgstr "Стоимость, смн"
+
+#: templates/dashboard/cities.html:6 templates/dashboard/cities.html:11
+msgid "Days"
+msgstr "Дней"
+
+#: templates/dashboard/cities.html:15
+msgid "Add city"
+msgstr "Добавить город"
+
+#: templates/dashboard/cities.html:17
+msgid "Add"
+msgstr "Добавить"
+
+#: templates/dashboard/deliveries.html:10
+msgid "date not set"
+msgstr "дата не назначена"
+
+#: templates/dashboard/deliveries.html:16
+msgid "No deliveries"
+msgstr "Нет доставок"
+
+#: templates/dashboard/index.html:6
+msgid "Revenue (paid)"
+msgstr "Выручка (оплачено)"
+
+#: templates/dashboard/index.html:6
+msgid "this month"
+msgstr "за месяц"
+
+#: templates/dashboard/index.html:7
+msgid "today"
+msgstr "сегодня"
+
+#: templates/dashboard/index.html:8
+msgid "Users"
+msgstr "Пользователи"
+
+#: templates/dashboard/index.html:9
+msgid "Receipts to review"
+msgstr "Чеки на проверку"
+
+#: templates/dashboard/index.html:9
+msgid "low stock"
+msgstr "мало на складе"
+
+#: templates/dashboard/index.html:13
+msgid "Paid revenue, last 14 days"
+msgstr "Оплаченная выручка за 14 дней"
+
+#: templates/dashboard/index.html:17
+msgid "Orders by status"
+msgstr "Заказы по статусам"
+
+#: templates/dashboard/index.html:23
+msgid "New orders"
+msgstr "Новые заказы"
+
+#: templates/dashboard/index.html:23
+msgid "All orders"
+msgstr "Все заказы"
+
+#: templates/dashboard/index.html:26
+msgid "No new orders"
+msgstr "Новых заказов нет"
+
+#: templates/dashboard/index.html:33
+msgid "No sales yet"
+msgstr "Продаж пока нет"
+
+#: templates/dashboard/index.html:36
+msgid "Low stock"
+msgstr "Заканчиваются"
+
+#: templates/dashboard/index.html:38
+msgid "All good"
+msgstr "Всё в порядке"
+
+#: templates/dashboard/order_detail.html:5
+msgid "Back"
+msgstr "Назад"
+
+#: templates/dashboard/order_detail.html:13
+msgid "Payment verification"
+msgstr "Проверка оплаты"
+
+#: templates/dashboard/order_detail.html:17
+msgid "Open PDF"
+msgstr "Открыть PDF"
+
+#: templates/dashboard/order_detail.html:18
+msgid "Receipt"
+msgstr "Чек"
+
+#: templates/dashboard/order_detail.html:19
+msgid "Customer note"
+msgstr "Примечание покупателя"
+
+#: templates/dashboard/order_detail.html:22
+msgid "The customer has not uploaded a receipt yet."
+msgstr "Покупатель ещё не загрузил чек."
+
+#: templates/dashboard/order_detail.html:23
+msgid "Amount due"
+msgstr "К оплате"
+
+#: templates/dashboard/order_detail.html:26
+#: templates/dashboard/payments.html:20
+msgid "Comment (required to reject)"
+msgstr "Комментарий (обязателен при отклонении)"
+
+#: templates/dashboard/order_detail.html:28
+#: templates/dashboard/payments.html:21
+msgid "Confirm that the money has been received in the account?"
+msgstr "Подтвердить, что деньги поступили на счёт?"
+
+#: templates/dashboard/order_detail.html:28
+msgid "Confirm payment"
+msgstr "Подтвердить оплату"
+
+#: templates/dashboard/order_detail.html:29
+#: templates/dashboard/payments.html:21
+msgid "Reject"
+msgstr "Отклонить"
+
+#: templates/dashboard/order_detail.html:31
+msgid ""
+"Confirm only after you have checked that the money has actually arrived in "
+"the bank account."
+msgstr ""
+"Подтверждайте только после того, как убедились, что деньги действительно "
+"поступили на банковский счёт."
+
+#: templates/dashboard/order_detail.html:33
+msgid "Reviewed by"
+msgstr "Проверил"
+
+#: templates/dashboard/order_detail.html:39 templates/orders/checkout.html:58
+#: templates/orders/detail.html:40
+msgid "Goods"
+msgstr "Товары"
+
+#: templates/dashboard/order_detail.html:46
+msgid "Change status"
+msgstr "Изменить статус"
+
+#: templates/dashboard/order_detail.html:50
+msgid "Update status"
+msgstr "Обновить статус"
+
+#: templates/dashboard/order_detail.html:52
+msgid "Waiting for payment verification before the order can be confirmed."
+msgstr "Перед подтверждением заказа нужно проверить оплату."
+
+#: templates/dashboard/order_detail.html:52
+msgid "No status changes are available."
+msgstr "Доступных изменений статуса нет."
+
+#: templates/dashboard/order_detail.html:54
+msgid "Confirm that the cash has been received from the customer?"
+msgstr "Подтвердить получение наличных от покупателя?"
+
+#: templates/dashboard/order_detail.html:56
+msgid "Cash received"
+msgstr "Наличные получены"
+
+#: templates/dashboard/order_detail.html:61
+msgid "Customer & delivery"
+msgstr "Покупатель и доставка"
+
+#: templates/dashboard/order_detail.html:62 templates/orders/checkout.html:11
+#: templates/orders/detail.html:61 templates/payments/pay.html:25
+msgid "Recipient"
+msgstr "Получатель"
+
+#: templates/dashboard/order_detail.html:65
+msgid "Delivery status"
+msgstr "Статус доставки"
+
+#: templates/dashboard/order_detail.html:69
+msgid "Save delivery"
+msgstr "Сохранить доставку"
+
+#: templates/dashboard/order_detail.html:74 templates/orders/detail.html:68
+msgid "Status history"
+msgstr "История статусов"
+
+#: templates/dashboard/orders.html:6
+msgid "Number, phone, name, email"
+msgstr "Номер, телефон, имя, email"
+
+#: templates/dashboard/orders.html:7
+msgid "All statuses"
+msgstr "Все статусы"
+
+#: templates/dashboard/orders.html:8
+msgid "Payment: all"
+msgstr "Оплата: все"
+
+#: templates/dashboard/orders.html:9
+msgid "Method: all"
+msgstr "Способ: все"
+
+#: templates/dashboard/orders.html:10
+msgid "Oldest"
+msgstr "Сначала старые"
+
+#: templates/dashboard/orders.html:10
+msgid "Total ↓"
+msgstr "Сумма ↓"
+
+#: templates/dashboard/orders.html:10
+msgid "Total ↑"
+msgstr "Сумма ↑"
+
+#: templates/dashboard/orders.html:11 templates/dashboard/users.html:9
+msgid "Find"
+msgstr "Найти"
+
+#: templates/dashboard/orders.html:14 templates/orders/detail.html:2
+#: templates/orders/detail.html:6
+msgid "Order"
+msgstr "Заказ"
+
+#: templates/dashboard/orders.html:14 templates/dashboard/users.html:12
+msgid "Status"
+msgstr "Статус"
+
+#: templates/dashboard/orders.html:14 templates/payments/pay.html:2
+#: templates/payments/pay.html:6
+msgid "Payment"
+msgstr "Оплата"
+
+#: templates/dashboard/orders.html:21
+msgid "No orders found"
+msgstr "Заказы не найдены"
+
+#: templates/dashboard/payments.html:26
+msgid "No payments in this list"
+msgstr "В этом списке нет платежей"
+
+#: templates/dashboard/product_form.html:2
+#: templates/dashboard/product_form.html:5
+msgid "New product"
+msgstr "Новый товар"
+
+#: templates/dashboard/product_form.html:10
+msgid "Main"
+msgstr "Основное"
+
+#: templates/dashboard/product_form.html:14
+msgid "Descriptions"
+msgstr "Описания"
+
+#: templates/dashboard/product_form.html:27
+#: templates/dashboard/products.html:11
+msgid "Name"
+msgstr "Название"
+
+#: templates/dashboard/product_form.html:27
+msgid "Value"
+msgstr "Значение"
+
+#: templates/dashboard/product_form.html:29
+#: templates/dashboard/product_form.html:48
+msgid "delete"
+msgstr "удалить"
+
+#: templates/dashboard/product_form.html:33
+msgid "3D configurator data"
+msgstr "Данные для 3D-конструктора"
+
+#: templates/dashboard/product_form.html:36
+msgid "Examples"
+msgstr "Примеры"
+
+#: templates/dashboard/product_form.html:40
+msgid "Price & stock"
+msgstr "Цена и остаток"
+
+#: templates/dashboard/product_form.html:44
+msgid "Photos"
+msgstr "Фотографии"
+
+#: templates/dashboard/product_form.html:50
+msgid "JPG, PNG or WEBP, up to 8 MB. Save to add more."
+msgstr "JPG, PNG или WEBP, до 8 МБ. Сохраните, чтобы добавить ещё."
+
+#: templates/dashboard/product_form.html:52
+msgid "Save product"
+msgstr "Сохранить товар"
+
+#: templates/dashboard/products.html:4
+msgid "Add product"
+msgstr "Добавить товар"
+
+#: templates/dashboard/products.html:6
+msgid "Name or SKU"
+msgstr "Название или артикул"
+
+#: templates/dashboard/products.html:8
+msgid "All brands"
+msgstr "Все бренды"
+
+#: templates/dashboard/products.html:9
+msgid "Any stock"
+msgstr "Любой остаток"
+
+#: templates/dashboard/products.html:9
+msgid "Low (≤3)"
+msgstr "Мало (≤3)"
+
+#: templates/dashboard/products.html:11
+msgid "Price ↑"
+msgstr "Цена ↑"
+
+#: templates/dashboard/products.html:11
+msgid "Price ↓"
+msgstr "Цена ↓"
+
+#: templates/dashboard/products.html:11
+msgid "Stock ↑"
+msgstr "Остаток ↑"
+
+#: templates/dashboard/products.html:11
+msgid "Best sellers"
+msgstr "Хиты продаж"
+
+#: templates/dashboard/products.html:15
+msgid "Product"
+msgstr "Товар"
+
+#: templates/dashboard/products.html:15 templates/dashboard/products.html:20
+msgid "Old price"
+msgstr "Старая цена"
+
+#: templates/dashboard/products.html:15 templates/dashboard/products.html:21
+msgid "Stock"
+msgstr "Остаток"
+
+#: templates/dashboard/products.html:15 templates/dashboard/products.html:22
+msgid "Published"
+msgstr "Опубликован"
+
+#: templates/dashboard/products.html:19
+msgid "Price"
+msgstr "Цена"
+
+#: templates/dashboard/products.html:24
+msgid "View on site"
+msgstr "Открыть на сайте"
+
+#: templates/dashboard/products.html:25
+msgid "No products found"
+msgstr "Товары не найдены"
+
+#: templates/dashboard/users.html:6
+msgid "Email, name or phone"
+msgstr "Email, имя или телефон"
+
+#: templates/dashboard/users.html:7
+msgid "All roles"
+msgstr "Все роли"
+
+#: templates/dashboard/users.html:7
+msgid "Customers"
+msgstr "Покупатели"
+
+#: templates/dashboard/users.html:7
+msgid "Managers"
+msgstr "Менеджеры"
+
+#: templates/dashboard/users.html:7
+msgid "Couriers"
+msgstr "Курьеры"
+
+#: templates/dashboard/users.html:7
+msgid "Administrators"
+msgstr "Администраторы"
+
+#: templates/dashboard/users.html:8
+msgid "Most orders"
+msgstr "Больше всего заказов"
+
+#: templates/dashboard/users.html:12
+msgid "User"
+msgstr "Пользователь"
+
+#: templates/dashboard/users.html:19
+msgid "You"
+msgstr "Вы"
+
+#: templates/dashboard/users.html:20
+msgid "Blocked"
+msgstr "Заблокирован"
+
+#: templates/errors/403.html:2 templates/errors/403.html:7
+msgid "Access denied"
+msgstr "Доступ запрещён"
+
+#: templates/errors/403.html:7
+msgid "You do not have permission to view this page."
+msgstr "У вас нет прав для просмотра этой страницы."
+
+#: templates/errors/403.html:8 templates/errors/404.html:8
+#: templates/errors/500.html:8
+msgid "Go to the home page"
+msgstr "На главную"
+
+#: templates/errors/404.html:2 templates/errors/404.html:7
+msgid "Page not found"
+msgstr "Страница не найдена"
+
+#: templates/errors/404.html:7
+msgid "The page you are looking for does not exist or has been moved."
+msgstr "Страница, которую вы ищете, не существует или была перемещена."
+
+#: templates/errors/500.html:2 templates/errors/500.html:7
+msgid "Server error"
+msgstr "Ошибка сервера"
+
+#: templates/errors/500.html:7
+msgid "Something went wrong on our side. We are already working on it."
+msgstr "На нашей стороне что-то пошло не так. Мы уже работаем над этим."
+
+#: templates/includes/pagination.html:2
+msgid "Pages"
+msgstr "Страницы"
+
+#: templates/includes/pagination.html:4
+msgid "Previous"
+msgstr "Назад"
+
+#: templates/includes/pagination.html:9
+msgid "Next"
+msgstr "Вперёд"
+
+#: templates/notifications/list.html:5
+msgid "Mark all as read"
+msgstr "Отметить все как прочитанные"
+
+#: templates/notifications/list.html:16
+msgid "No notifications yet"
+msgstr "Уведомлений пока нет"
+
+#: templates/orders/checkout.html:2 templates/orders/checkout.html:5
+msgid "Checkout"
+msgstr "Оформление заказа"
+
+#: templates/orders/checkout.html:42
+msgid ""
+"Transfer to the store's bank card or account, then upload a photo of the "
+"receipt. The order is confirmed after a manager verifies the payment."
+msgstr ""
+"Переведите деньги на карту или счёт магазина, затем загрузите фото чека. "
+"Заказ подтверждается после проверки оплаты менеджером."
+
+#: templates/orders/checkout.html:42
+msgid ""
+"Pay the courier in cash when you receive the order. A manager will call you "
+"to confirm."
+msgstr ""
+"Оплатите курьеру наличными при получении заказа. Менеджер позвонит вам для "
+"подтверждения."
+
+#: templates/orders/checkout.html:61
+msgid "Place order"
+msgstr "Оформить заказ"
+
+#: templates/orders/checkout.html:62
+msgid ""
+"Prices of all items, including PC builds, are fixed at the moment the order "
+"is placed."
+msgstr ""
+"Цены всех позиций, включая сборки ПК, фиксируются в момент оформления "
+"заказа."
+
+#: templates/orders/checkout.html:76
+msgid "TJS"
+msgstr "смн"
+
+#: templates/orders/checkout.html:81 templates/orders/detail.html:41
+msgid "Free"
+msgstr "Бесплатно"
+
+#: templates/orders/checkout.html:83
+msgid "Delivery time:"
+msgstr "Срок доставки:"
+
+#: templates/orders/checkout.html:83
+msgid "days"
+msgstr "дн."
+
+#: templates/orders/detail.html:8
+msgid "Placed"
+msgstr "Оформлен"
+
+#: templates/orders/detail.html:26
+msgid ""
+"The payment was not confirmed. Please check the details and upload a new "
+"receipt."
+msgstr "Оплата не подтверждена. Проверьте реквизиты и загрузите новый чек."
+
+#: templates/orders/detail.html:26
+msgid "The order is awaiting payment by bank transfer."
+msgstr "Заказ ожидает оплаты банковским переводом."
+
+#: templates/orders/detail.html:27
+msgid "Pay and upload receipt"
+msgstr "Оплатить и загрузить чек"
+
+#: templates/orders/detail.html:30
+msgid ""
+"Receipt received — the manager is verifying the payment. The order will be "
+"confirmed only after the money is received."
+msgstr ""
+"Чек получен — менеджер проверяет оплату. Заказ будет подтверждён только "
+"после поступления денег."
+
+#: templates/orders/detail.html:32
+msgid "Payment in cash upon receipt. Please prepare the exact amount:"
+msgstr "Оплата наличными при получении. Пожалуйста, подготовьте сумму:"
+
+#: templates/orders/detail.html:46
+msgid "Payment receipts"
+msgstr "Чеки об оплате"
+
+#: templates/orders/detail.html:64
+msgid "Planned delivery date"
+msgstr "Плановая дата доставки"
+
+#: templates/orders/detail.html:73
+msgid "Cancel this order?"
+msgstr "Отменить этот заказ?"
+
+#: templates/orders/detail.html:73
+msgid "Cancel order"
+msgstr "Отменить заказ"
+
+#: templates/payments/pay.html:7
+msgid "Payment by bank transfer"
+msgstr "Оплата банковским переводом"
+
+#: templates/payments/pay.html:8
+#, python-format
+msgid ""
+"Order %(num)s has been created. Transfer the amount using the details below "
+"and upload the receipt."
+msgstr ""
+"Заказ %(num)s создан. Переведите сумму по реквизитам ниже и загрузите чек."
+
+#: templates/payments/pay.html:14
+msgid "Amount to pay"
+msgstr "Сумма к оплате"
+
+#: templates/payments/pay.html:18
+msgid "Payment purpose / comment"
+msgstr "Назначение платежа / комментарий"
+
+#: templates/payments/pay.html:26
+msgid "Card number"
+msgstr "Номер карты"
+
+#: templates/payments/pay.html:27
+msgid "Account number"
+msgstr "Номер счёта"
+
+#: templates/payments/pay.html:28
+msgid "Phone for transfer"
+msgstr "Телефон для перевода"
+
+#: templates/payments/pay.html:32
+msgid ""
+"Payment details have not been configured by the store yet. Please contact us"
+" by phone — your order is saved."
+msgstr ""
+"Магазин ещё не настроил реквизиты для оплаты. Пожалуйста, свяжитесь с нами "
+"по телефону — ваш заказ сохранён."
+
+#: templates/payments/pay.html:35
+msgid "How to pay"
+msgstr "Как оплатить"
+
+#: templates/payments/pay.html:37
+msgid "Open your bank's mobile app or visit a branch."
+msgstr "Откройте мобильное приложение банка или посетите отделение."
+
+#: templates/payments/pay.html:38
+msgid "Transfer the exact amount to the details above."
+msgstr "Переведите точную сумму по реквизитам выше."
+
+#: templates/payments/pay.html:39
+msgid "In the comment, specify the order number."
+msgstr "В комментарии укажите номер заказа."
+
+#: templates/payments/pay.html:40
+msgid "Take a screenshot or photo of the receipt and upload it on this page."
+msgstr "Сделайте скриншот или фото чека и загрузите его на этой странице."
+
+#: templates/payments/pay.html:41
+msgid ""
+"The manager will verify the payment and confirm the order. You will receive "
+"a notification."
+msgstr "Менеджер проверит оплату и подтвердит заказ. Вы получите уведомление."
+
+#: templates/payments/pay.html:48
+msgid "Payment confirmation"
+msgstr "Подтверждение оплаты"
+
+#: templates/payments/pay.html:52
+msgid "The previous receipt was rejected"
+msgstr "Предыдущий чек отклонён"
+
+#: templates/payments/pay.html:54
+#, python-format
+msgid "The file is too large. Maximum size is %(max_mb)s MB."
+msgstr "Файл слишком большой. Максимальный размер — %(max_mb)s МБ."
+
+#: templates/payments/pay.html:55
+msgid "Receipt file"
+msgstr "Файл чека"
+
+#: templates/payments/pay.html:57
+msgid "Upload a photo or screenshot of the receipt"
+msgstr "Загрузите фото или скриншот чека"
+
+#: templates/payments/pay.html:58
+#, python-format
+msgid "JPG, PNG, WEBP or PDF, up to %(max_mb)s MB"
+msgstr "JPG, PNG, WEBP или PDF, до %(max_mb)s МБ"
+
+#: templates/payments/pay.html:62
+msgid "Send for verification"
+msgstr "Отправить на проверку"
+
+#: templates/payments/pay.html:64
+msgid ""
+"Uploading a receipt does not mean the payment is received: the order is "
+"confirmed only after a manager checks the transfer. We never ask for your "
+"card details."
+msgstr ""
+"Загрузка чека не означает, что оплата получена: заказ подтверждается только "
+"после проверки перевода менеджером. Мы никогда не запрашиваем данные вашей "
+"карты."
+
+#: templates/payments/pay.html:67
+msgid ""
+"The manager is checking your payment. This usually takes up to 2 hours "
+"during working hours."
+msgstr ""
+"Менеджер проверяет вашу оплату. Обычно это занимает до 2 часов в рабочее "
+"время."
+
+#: templates/payments/pay.html:69
+msgid "Payment confirmed. Thank you!"
+msgstr "Оплата подтверждена. Спасибо!"
+
+#: templates/payments/pay.html:71
+msgid "Uploaded receipts"
+msgstr "Загруженные чеки"
+
+#: templates/payments/pay.html:73
+msgid "Go to order"
+msgstr "Перейти к заказу"

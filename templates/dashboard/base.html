@@ -1,0 +1,28 @@
+{% extends "base.html" %}{% load i18n %}
+{% block body_class %}dash-page{% endblock %}
+{% block main %}
+<div class="dash">
+  <aside class="dash-side">
+    <div class="small-caps px-2 mb-2">{% translate "Admin panel" %}</div>
+    <nav class="cabinet-nav">
+      {% if "admin" in staff_roles or "manager" in staff_roles %}
+      <a href="{% url 'dashboard:index' %}" class="{% if nav == 'index' %}active{% endif %}"><i class="bi bi-speedometer2"></i>{% translate "Overview" %}</a>
+      <a href="{% url 'dashboard:orders' %}" class="{% if nav == 'orders' %}active{% endif %}"><i class="bi bi-receipt"></i>{% translate "Orders" %}</a>
+      <a href="{% url 'dashboard:payments' %}" class="{% if nav == 'payments' %}active{% endif %}"><i class="bi bi-patch-check"></i>{% translate "Receipt review" %}</a>
+      {% endif %}
+      <a href="{% url 'dashboard:deliveries' %}" class="{% if nav == 'deliveries' %}active{% endif %}"><i class="bi bi-truck"></i>{% translate "Deliveries" %}</a>
+      {% if "admin" in staff_roles or "manager" in staff_roles %}
+      <a href="{% url 'dashboard:products' %}" class="{% if nav == 'products' %}active{% endif %}"><i class="bi bi-box-seam"></i>{% translate "Products, prices & stock" %}</a>
+      <a href="{% url 'dashboard:categories' %}" class="{% if nav == 'categories' %}active{% endif %}"><i class="bi bi-diagram-3"></i>{% translate "Categories" %}</a>
+      {% endif %}
+      {% if "admin" in staff_roles %}
+      <a href="{% url 'dashboard:users' %}" class="{% if nav == 'users' %}active{% endif %}"><i class="bi bi-people"></i>{% translate "Users & roles" %}</a>
+      <a href="{% url 'dashboard:bank_accounts' %}" class="{% if nav == 'bank' %}active{% endif %}"><i class="bi bi-bank"></i>{% translate "Payment details" %}</a>
+      <a href="{% url 'dashboard:cities' %}" class="{% if nav == 'cities' %}active{% endif %}"><i class="bi bi-geo"></i>{% translate "Delivery tariffs" %}</a>
+      {% if user.is_superuser %}<a href="{% url 'admin:index' %}"><i class="bi bi-database-gear"></i>Django admin</a>{% endif %}
+      {% endif %}
+    </nav>
+  </aside>
+  <div class="dash-main">{% block dash %}{% endblock %}</div>
+</div>
+{% endblock %}

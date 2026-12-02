@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Contacts" %}{% endblock %}
+{% block main %}
+<div class="container-xl">
+  <div class="page-head"><h1 class="h2">{% translate "Contacts" %}</h1><p class="text-muted-2">{% translate "We are happy to help you choose components and assemble a PC." %}</p></div>
+  <div class="row g-3 row-cols-1 row-cols-md-3">
+    <div class="col"><div class="feature"><div class="ico"><i class="bi bi-telephone"></i></div><h3>{% translate "Phone" %}</h3><p><a href="tel:{{ STORE_PHONE|cut:' ' }}">{{ STORE_PHONE }}</a><br>{% translate "Mon–Sat 9:00–20:00" %}</p></div></div>
+    <div class="col"><div class="feature"><div class="ico"><i class="bi bi-envelope"></i></div><h3>Email</h3><p><a href="mailto:{{ STORE_EMAIL }}">{{ STORE_EMAIL }}</a><br>{% translate "We reply within one business day" %}</p></div></div>
+    <div class="col"><div class="feature"><div class="ico"><i class="bi bi-geo-alt"></i></div><h3>{% translate "Address" %}</h3><p>{% if STORE_ADDRESS %}{{ STORE_ADDRESS }}{% else %}{% translate "Dushanbe, Tajikistan" %}{% endif %}<br>{% translate "Pickup and warranty service" %}</p></div></div>
+  </div>
+</div>
+{% endblock %}

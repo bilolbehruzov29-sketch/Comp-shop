@@ -1,0 +1,24 @@
+{% extends "dashboard/base.html" %}{% load i18n store %}
+{% block title %}{% translate "Orders" %}{% endblock %}
+{% block dash %}
+<h1 class="h3 mb-3">{% translate "Orders" %}</h1>
+<form class="surface p-3 mb-3 row g-2 align-items-end" method="get">
+  <div class="col-md-3"><input class="form-control" name="q" value="{{ q }}" placeholder="{% translate 'Number, phone, name, email' %}"></div>
+  <div class="col-6 col-md-2"><select class="form-select" name="status"><option value="">{% translate "All statuses" %}</option>{% for k, l in statuses %}<option value="{{ k }}" {% if request.GET.status == k %}selected{% endif %}>{{ l }}</option>{% endfor %}</select></div>
+  <div class="col-6 col-md-2"><select class="form-select" name="payment_status"><option value="">{% translate "Payment: all" %}</option>{% for k, l in payment_statuses %}<option value="{{ k }}" {% if request.GET.payment_status == k %}selected{% endif %}>{{ l }}</option>{% endfor %}</select></div>
+  <div class="col-6 col-md-2"><select class="form-select" name="payment_method"><option value="">{% translate "Method: all" %}</option>{% for k, l in methods %}<option value="{{ k }}" {% if request.GET.payment_method == k %}selected{% endif %}>{{ l }}</option>{% endfor %}</select></div>
+  <div class="col-6 col-md-1"><select class="form-select" name="sort"><option value="new" {% if sort == 'new' %}selected{% endif %}>{% translate "Newest" %}</option><option value="old" {% if sort == 'old' %}selected{% endif %}>{% translate "Oldest" %}</option><option value="total_desc" {% if sort == 'total_desc' %}selected{% endif %}>{% translate "Total ↓" %}</option><option value="total_asc" {% if sort == 'total_asc' %}selected{% endif %}>{% translate "Total ↑" %}</option></select></div>
+  <div class="col-md-2 d-flex gap-2"><button class="btn btn-accent flex-fill" type="submit">{% translate "Find" %}</button><a class="btn btn-ghost" href="{% url 'dashboard:orders' %}"><i class="bi bi-x-lg"></i></a></div>
+</form>
+<div class="surface p-2 table-wrap"><table class="table table-hover mb-0">
+  <thead><tr><th>{% translate "Order" %}</th><th>{% translate "Customer" %}</th><th>{% translate "City" %}</th><th>{% translate "Status" %}</th><th>{% translate "Payment" %}</th><th class="text-end">{% translate "Total" %}</th></tr></thead>
+  <tbody>{% for o in orders %}
+    <tr><td><a href="{% url 'dashboard:order' o.number %}"><b>{{ o.number }}</b></a><div class="small text-muted-2">{{ o.created_at|date:"d.m.Y H:i" }}</div></td>
+      <td>{{ o.full_name }}<div class="small text-muted-2">{{ o.phone|phone }}</div></td><td>{{ o.city }}</td>
+      <td><span class="status-pill st-{{ o.status }}">{{ o.get_status_display }}</span></td>
+      <td><span class="status-pill st-{{ o.payment_status }}">{{ o.get_payment_status_display }}</span><div class="small text-muted-2">{{ o.get_payment_method_display }}</div></td>
+      <td class="text-end fw-semi text-nowrap">{{ o.total|money }}</td></tr>
+  {% empty %}<tr><td colspan="6" class="text-center text-muted-2 py-4">{% translate "No orders found" %}</td></tr>{% endfor %}</tbody>
+</table></div>
+{% include "includes/pagination.html" %}
+{% endblock %}

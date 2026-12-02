@@ -1,0 +1,88 @@
+{% extends "base.html" %}{% load i18n static store %}
+{% block title %}{% translate "Checkout" %}{% endblock %}
+{% block main %}
+<div class="container-xl">
+  <div class="page-head"><h1 class="h2 mb-0">{% translate "Checkout" %}</h1></div>
+  <form method="post" novalidate>{% csrf_token %}
+  <div class="row g-4">
+    <div class="col-lg-8 d-flex flex-column gap-4">
+      {% if form.non_field_errors %}<div class="alert alert-danger">{{ form.non_field_errors }}</div>{% endif %}
+      <section class="surface p-4">
+        <h2 class="h5 d-flex align-items-center gap-2 mb-3"><span class="step-dot">1</span> {% translate "Recipient" %}</h2>
+        <div class="row">
+          <div class="col-md-6">{% include "forms/field.html" with field=form.first_name %}</div>
+          <div class="col-md-6">{% include "forms/field.html" with field=form.last_name %}</div>
+          <div class="col-md-6">{% include "forms/field.html" with field=form.phone %}</div>
+        </div>
+      </section>
+      <section class="surface p-4">
+        <h2 class="h5 d-flex align-items-center gap-2 mb-3"><span class="step-dot">2</span> {% translate "Delivery address" %}</h2>
+        {% if addresses %}
+        <div class="d-flex flex-wrap gap-2 mb-3">
+          {% for a in addresses %}<button type="button" class="chip {% if a.is_default %}active{% endif %}" data-address='{"city":"{{ a.city_id }}","district":"{{ a.district|escapejs }}","address":"{{ a.street|escapejs }}","apartment":"{{ a.apartment|escapejs }}","landmark":"{{ a.landmark|escapejs }}","phone":"{{ a.phone|escapejs }}"}'><i class="bi bi-geo-alt"></i> {{ a.label|default:a.city }} — {{ a.street|truncatechars:28 }}</button>{% endfor %}
+        </div>
+        {% endif %}
+        <div class="row">
+          <div class="col-md-6">{% include "forms/field.html" with field=form.city %}</div>
+          <div class="col-md-6">{% include "forms/field.html" with field=form.district %}</div>
+          <div class="col-md-8">{% include "forms/field.html" with field=form.address %}</div>
+          <div class="col-md-4">{% include "forms/field.html" with field=form.apartment %}</div>
+          <div class="col-12">{% include "forms/field.html" with field=form.landmark %}</div>
+          <div class="col-12">{% include "forms/field.html" with field=form.comment %}</div>
+          <div class="col-12">{% include "forms/field.html" with field=form.save_address %}</div>
+        </div>
+        <div class="small text-muted-2" id="cityInfo"></div>
+      </section>
+      <section class="surface p-4">
+        <h2 class="h5 d-flex align-items-center gap-2 mb-3"><span class="step-dot">3</span> {% translate "Payment method" %}</h2>
+        <div class="choice-grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+          {% for radio in form.payment_method %}
+          <label class="choice-card align-items-start" for="{{ radio.id_for_label }}">{{ radio.tag }}
+            <span><b class="d-block">{{ radio.choice_label }}</b>
+              <span class="small text-muted-2">{% if radio.data.value == "bank_transfer" %}{% translate "Transfer to the store's bank card or account, then upload a photo of the receipt. The order is confirmed after a manager verifies the payment." %}{% else %}{% translate "Pay the courier in cash when you receive the order. A manager will call you to confirm." %}{% endif %}</span></span>
+          </label>
+          {% endfor %}
+        </div>
+        {% for e in form.payment_method.errors %}<div class="invalid-feedback d-block">{{ e }}</div>{% endfor %}
+      </section>
+    </div>
+    <div class="col-lg-4">
+      <div class="surface p-4 sticky-summary">
+        <h2 class="h5 mb-3">{% translate "Your order" %}</h2>
+        {% for line in lines %}
+        <div class="d-flex justify-content-between gap-2 small py-2 border-bottom" style="border-color:var(--line)!important">
+          <span class="text-2">{% if line.is_build %}<i class="bi bi-box text-green"></i> {{ line.build.name }}{% else %}{{ line.product.name }}{% endif %} × {{ line.quantity }}</span>
+          <span class="text-nowrap fw-semi">{{ line.line_total|money }}</span>
+        </div>
+        {% endfor %}
+        <div class="summary-row mt-2"><span>{% translate "Goods" %}</span><span>{{ subtotal|money }}</span></div>
+        <div class="summary-row"><span>{% translate "Delivery" %}</span><span id="deliveryCost">—</span></div>
+        <div class="summary-row total"><span>{% translate "Total" %}</span><span id="grandTotal">{{ subtotal|money }}</span></div>
+        <button class="btn btn-accent btn-lg w-100 mt-3" type="submit"><i class="bi bi-check2-circle"></i> {% translate "Place order" %}</button>
+        <p class="small text-muted-2 mt-2 mb-0">{% translate "Prices of all items, including PC builds, are fixed at the moment the order is placed." %}</p>
+      </div>
+    </div>
+  </div>
+  </form>
+</div>
+{{ cities_json|json_script:"cities-data" }}
+{% endblock %}
+{% block extra_js %}
+<script>
+(function () {
+  const cities = JSON.parse(document.getElementById('cities-data').textContent);
+  const subtotal = {{ subtotal|stringformat:".2f" }}, free = {{ free_threshold }};
+  const sel = document.getElementById('id_city');
+  const fmt = v => Math.round(v).toLocaleString('ru-RU').replace(/,/g, ' ') + ' {{ _("TJS")|escapejs }}';
+  const upd = () => {
+    const c = cities[sel.value];
+    if (!c) { document.getElementById('deliveryCost').textContent = '—'; document.getElementById('cityInfo').textContent = ''; return; }
+    const cost = (c.region === 'dushanbe' && subtotal >= free) ? 0 : c.cost;
+    document.getElementById('deliveryCost').textContent = cost ? fmt(cost) : '{{ _("Free")|escapejs }}';
+    document.getElementById('grandTotal').textContent = fmt(subtotal + cost);
+    document.getElementById('cityInfo').innerHTML = '<i class="bi bi-truck"></i> {{ _("Delivery time:")|escapejs }} ' + c.days + ' {{ _("days")|escapejs }}';
+  };
+  sel.addEventListener('change', upd); upd();
+})();
+</script>
+{% endblock %}

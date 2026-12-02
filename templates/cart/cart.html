@@ -1,0 +1,57 @@
+{% extends "base.html" %}{% load i18n static store %}
+{% block title %}{% translate "Cart" %}{% endblock %}
+{% block main %}
+<div class="container-xl">
+  <div class="page-head"><h1 class="h2 mb-0">{% translate "Cart" %}</h1></div>
+  {% if lines %}
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <div class="surface px-3 px-md-4">
+        {% for line in lines %}
+        <div class="cart-line" data-line>
+          {% if line.is_build %}
+          <div class="cart-thumb">{% with img=line.build.thumbnail %}<img src="{% if img %}{{ img.image.url }}{% else %}{% static 'img/products/gaming_pc.svg' %}{% endif %}" alt="">{% endwith %}</div>
+          <div class="min-w-0">
+            <div class="d-flex align-items-center gap-2 flex-wrap"><span class="badge-soft badge-new"><i class="bi bi-box"></i> {% translate "PC build" %}</span><b>{{ line.build.name }}</b></div>
+            <div class="build-parts">{% for it in line.build.items.all %}<span title="{{ it.get_slot_display }}">{{ it.product.name }}{% if it.quantity > 1 %} ×{{ it.quantity }}{% endif %}</span>{% endfor %}</div>
+            <div class="small text-muted-2 mt-1"><i class="bi bi-tools"></i> {% translate "Assembly and testing included" %}</div>
+            {% for name in line.stock_problems %}<div class="small text-red mt-1"><i class="bi bi-exclamation-circle"></i> {% blocktranslate %}{{ name }}: not enough in stock{% endblocktranslate %}</div>{% endfor %}
+          </div>
+          {% else %}
+          <a class="cart-thumb" href="{{ line.product.get_absolute_url }}">{% with img=line.product.main_image %}<img src="{% if img %}{{ img.image.url }}{% else %}{% static line.product.illustration %}{% endif %}" alt="">{% endwith %}</a>
+          <div class="min-w-0">
+            <div class="p-brand">{{ line.product.brand.name }}</div>
+            <a class="fw-semi text-body d-block" href="{{ line.product.get_absolute_url }}">{{ line.product.name }}</a>
+            <div class="small text-muted-2">{{ line.unit_price|money }} / {% translate "pcs." %}</div>
+            {% if line.available %}<span class="stock in small">{% translate "In stock" %}</span>{% else %}<span class="stock out small">{% blocktranslate with n=line.product.stock %}Available: {{ n }} pcs.{% endblocktranslate %}</span>{% endif %}
+          </div>
+          {% endif %}
+          <div class="line-actions text-end d-flex flex-column align-items-end gap-2">
+            <div class="price" data-line-total>{{ line.line_total|money }}</div>
+            <div class="d-flex align-items-center gap-2">
+              <form method="post" action="{% url 'cart:update' line.pk %}" data-cart-update>{% csrf_token %}
+                <div class="qty"><button type="button" data-qty="-1" aria-label="−"><i class="bi bi-dash"></i></button><input type="number" name="quantity" value="{{ line.quantity }}" min="1" max="{{ line.max_quantity }}" aria-label="{% translate 'Quantity' %}"><button type="button" data-qty="1" aria-label="+"><i class="bi bi-plus"></i></button></div>
+              </form>
+              <form method="post" action="{% url 'cart:remove' line.pk %}">{% csrf_token %}<button class="btn btn-icon sm btn-soft" type="submit" aria-label="{% translate 'Remove' %}" title="{% translate 'Remove' %}"><i class="bi bi-trash3"></i></button></form>
+            </div>
+          </div>
+        </div>
+        {% endfor %}
+      </div>
+      <a class="link-arrow mt-3" href="{% url 'catalog:index' %}"><i class="bi bi-arrow-left"></i> {% translate "Continue shopping" %}</a>
+    </div>
+    <div class="col-lg-4"><div class="surface p-4 sticky-summary" id="cartSummary">{% include "cart/_summary.html" %}</div></div>
+  </div>
+  {% else %}
+  <div class="surface empty-state">
+    <div class="ico"><i class="bi bi-bag"></i></div>
+    <h2 class="h4">{% translate "Your cart is empty" %}</h2>
+    <p class="text-muted-2">{% translate "Choose components in the catalog or assemble a PC in the 3D configurator." %}</p>
+    <div class="d-flex flex-wrap justify-content-center gap-2">
+      <a class="btn btn-accent" href="{% url 'catalog:index' %}">{% translate "View catalog" %}</a>
+      <a class="btn btn-ghost" href="{% url 'builder:page' %}"><i class="bi bi-box"></i> {% translate "Build a computer" %}</a>
+    </div>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

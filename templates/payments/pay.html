@@ -1,0 +1,78 @@
+{% extends "base.html" %}{% load i18n static store %}
+{% block title %}{% translate "Payment" %} {{ order.number }}{% endblock %}
+{% block main %}
+<div class="container-xl" style="max-width:1080px">
+  <div class="page-head">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="{% url 'orders:mine' %}">{% translate "My orders" %}</a></li><li class="breadcrumb-item"><a href="{{ order.get_absolute_url }}">{{ order.number }}</a></li><li class="breadcrumb-item active">{% translate "Payment" %}</li></ol></nav>
+    <h1 class="h2 mb-1">{% translate "Payment by bank transfer" %}</h1>
+    <p class="text-muted-2 mb-0">{% blocktranslate with num=order.number %}Order {{ num }} has been created. Transfer the amount using the details below and upload the receipt.{% endblocktranslate %}</p>
+  </div>
+  <div class="row g-4">
+    <div class="col-lg-7 d-flex flex-column gap-4">
+      <div class="surface p-4">
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+          <div><div class="small-caps">{% translate "Amount to pay" %}</div><div class="big-total">{{ order.payment.amount|money }}</div></div>
+          <button class="copy-btn" type="button" data-copy="{{ order.payment.amount|floatformat:2 }}"><i class="bi bi-clipboard"></i> {% translate "Copy" %}</button>
+        </div>
+        <div class="d-flex justify-content-between align-items-center mt-3 pt-3 border-top" style="border-color:var(--line)!important">
+          <div><div class="small text-muted-2">{% translate "Payment purpose / comment" %}</div><b class="font-monospace">{{ order.number }}</b></div>
+          <button class="copy-btn" type="button" data-copy="{{ order.number }}"><i class="bi bi-clipboard"></i> {% translate "Copy" %}</button>
+        </div>
+      </div>
+      {% for acc in accounts %}
+      <div class="req-card">
+        <div class="d-flex align-items-center gap-2 mb-2"><i class="bi bi-bank fs-4 text-accent"></i><h2 class="h5 mb-0">{{ acc.bank_name }}</h2></div>
+        <div class="req-row"><div><div class="lbl">{% translate "Recipient" %}</div><div class="val">{{ acc.recipient }}</div></div><button class="copy-btn" type="button" data-copy="{{ acc.recipient }}"><i class="bi bi-clipboard"></i> {% translate "Copy" %}</button></div>
+        {% if acc.card_number %}<div class="req-row"><div><div class="lbl">{% translate "Card number" %}</div><div class="val">{{ acc.card_number }}</div></div><button class="copy-btn" type="button" data-copy="{{ acc.card_number|cut:' ' }}"><i class="bi bi-clipboard"></i> {% translate "Copy" %}</button></div>{% endif %}
+        {% if acc.account_number %}<div class="req-row"><div><div class="lbl">{% translate "Account number" %}</div><div class="val">{{ acc.account_number }}</div></div><button class="copy-btn" type="button" data-copy="{{ acc.account_number }}"><i class="bi bi-clipboard"></i> {% translate "Copy" %}</button></div>{% endif %}
+        {% if acc.phone %}<div class="req-row"><div><div class="lbl">{% translate "Phone for transfer" %}</div><div class="val">{{ acc.phone }}</div></div><button class="copy-btn" type="button" data-copy="{{ acc.phone|cut:' ' }}"><i class="bi bi-clipboard"></i> {% translate "Copy" %}</button></div>{% endif %}
+        {% if acc.instructions %}<div class="small text-2 mt-2"><i class="bi bi-info-circle"></i> {{ acc.instructions }}</div>{% endif %}
+      </div>
+      {% empty %}
+      <div class="alert alert-warning"><i class="bi bi-exclamation-triangle"></i> {% translate "Payment details have not been configured by the store yet. Please contact us by phone — your order is saved." %} <a href="tel:{{ STORE_PHONE|cut:' ' }}">{{ STORE_PHONE }}</a></div>
+      {% endfor %}
+      <div class="surface p-4">
+        <h2 class="h6">{% translate "How to pay" %}</h2>
+        <ol class="text-2 small mb-0 ps-3" style="line-height:1.9">
+          <li>{% translate "Open your bank's mobile app or visit a branch." %}</li>
+          <li>{% translate "Transfer the exact amount to the details above." %}</li>
+          <li>{% translate "In the comment, specify the order number." %}</li>
+          <li>{% translate "Take a screenshot or photo of the receipt and upload it on this page." %}</li>
+          <li>{% translate "The manager will verify the payment and confirm the order. You will receive a notification." %}</li>
+        </ol>
+      </div>
+    </div>
+    <div class="col-lg-5">
+      <div class="surface p-4 sticky-summary">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="h5 mb-0">{% translate "Payment confirmation" %}</h2>
+          <span class="status-pill st-{{ order.payment_status }}">{{ order.get_payment_status_display }}</span>
+        </div>
+        {% if order.can_upload_receipt %}
+        {% if order.payment_status == "rejected" %}<div class="alert alert-danger small">{% translate "The previous receipt was rejected" %}{% if order.payment.admin_comment %}: {{ order.payment.admin_comment }}{% endif %}</div>{% endif %}
+        <form method="post" enctype="multipart/form-data">{% csrf_token %}
+          <div class="dropzone mb-3" data-max-mb="{{ max_mb }}" data-too-big="{% blocktranslate %}The file is too large. Maximum size is {{ max_mb }} MB.{% endblocktranslate %}">
+            <input type="file" name="file" accept="image/jpeg,image/png,image/webp,application/pdf" required aria-label="{% translate 'Receipt file' %}">
+            <i class="bi bi-cloud-arrow-up fs-1 text-accent"></i>
+            <div class="fw-semi mt-2">{% translate "Upload a photo or screenshot of the receipt" %}</div>
+            <div class="small text-muted-2" data-file-info>{% blocktranslate %}JPG, PNG, WEBP or PDF, up to {{ max_mb }} MB{% endblocktranslate %}</div>
+          </div>
+          {% for e in form.file.errors %}<div class="alert alert-danger small">{{ e }}</div>{% endfor %}
+          {% include "forms/field.html" with field=form.note %}
+          <button class="btn btn-accent btn-lg w-100" type="submit"><i class="bi bi-send"></i> {% translate "Send for verification" %}</button>
+        </form>
+        <p class="small text-muted-2 mt-3 mb-0"><i class="bi bi-shield-lock"></i> {% translate "Uploading a receipt does not mean the payment is received: the order is confirmed only after a manager checks the transfer. We never ask for your card details." %}</p>
+        {% elif order.payment_status == "pending_review" %}
+        <div class="text-center py-3"><div class="empty-state p-0"><div class="ico"><i class="bi bi-hourglass-split"></i></div></div>
+          <h3 class="h6">{% translate "Awaiting verification" %}</h3><p class="small text-muted-2">{% translate "The manager is checking your payment. This usually takes up to 2 hours during working hours." %}</p></div>
+        {% elif order.payment_status == "confirmed" %}
+        <div class="alert alert-success mb-0"><i class="bi bi-check-circle"></i> {% translate "Payment confirmed. Thank you!" %}</div>
+        {% endif %}
+        {% if receipts %}<hr><div class="small-caps mb-2">{% translate "Uploaded receipts" %}</div>
+        {% for r in receipts %}<div class="d-flex justify-content-between small py-1"><a href="{% url 'payments:receipt' r.pk %}" target="_blank" rel="noopener">{{ r.uploaded_at|date:"d.m H:i" }} · {{ r.original_name|truncatechars:22 }}</a><span class="status-pill st-{{ r.status }}">{{ r.get_status_display }}</span></div>{% endfor %}{% endif %}
+        <a class="btn btn-ghost w-100 mt-3" href="{{ order.get_absolute_url }}">{% translate "Go to order" %}</a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

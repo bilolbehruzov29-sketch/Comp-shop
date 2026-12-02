@@ -1,0 +1,43 @@
+{% extends "cabinet/base.html" %}{% load i18n store %}
+{% block title %}{% translate "Phone verification" %}{% endblock %}
+{% block cabinet %}
+<h1 class="h3 mb-3">{% translate "Phone verification" %}</h1>
+<div class="row g-4">
+  <div class="col-xl-7">
+    {% if not sms_available %}
+    <div class="alert alert-warning"><i class="bi bi-exclamation-triangle"></i> {% translate "The SMS service is not connected yet, so we cannot send a verification code right now. You can still place orders — the manager will confirm your number by phone." %}</div>
+    {% elif sms_simulated %}
+    <div class="alert alert-info small"><i class="bi bi-terminal"></i> {% translate "Development mode: no real SMS provider is connected. Codes are written to the server log and are NOT sent to the phone." %}</div>
+    {% endif %}
+    <form class="surface p-4 mb-4" method="post">{% csrf_token %}<input type="hidden" name="action" value="send">
+      <h2 class="h6 d-flex align-items-center gap-2"><span class="step-dot">1</span> {% translate "Enter your phone number" %}</h2>
+      {% include "forms/field.html" with field=request_form.phone %}
+      <button class="btn btn-accent" type="submit" {% if not sms_available or resend_in %}disabled{% endif %} data-resend="{{ resend_in }}">
+        {% if active %}{% translate "Send the code again" %}{% else %}{% translate "Send code" %}{% endif %}{% if resend_in %} ({{ resend_in }} {% translate "sec" %}){% endif %}
+      </button>
+    </form>
+    {% if active %}
+    <form class="surface p-4" method="post">{% csrf_token %}<input type="hidden" name="action" value="verify">
+      <h2 class="h6 d-flex align-items-center gap-2"><span class="step-dot">2</span> {% blocktranslate with phone=active.phone|phone %}Enter the code sent to {{ phone }}{% endblocktranslate %}</h2>
+      <input class="form-control otp-input my-3" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" required placeholder="••••••" aria-label="{% translate 'Code from SMS' %}">
+      <button class="btn btn-green w-100" type="submit">{% translate "Confirm" %}</button>
+      <div class="small text-muted-2 mt-2">{% blocktranslate with t=active.expires_at|time:"H:i" %}The code is valid until {{ t }}.{% endblocktranslate %}</div>
+    </form>
+    {% endif %}
+  </div>
+  <div class="col-xl-5"><div class="surface p-4 small text-2">
+    <h2 class="h6">{% translate "Why verify your phone?" %}</h2>
+    <ul class="ps-3 mb-0" style="line-height:1.9">
+      <li>{% translate "Order status and delivery SMS notifications" %}</li>
+      <li>{% translate "Faster order confirmation" %}</li>
+      <li>{% translate "Account protection" %}</li>
+    </ul>
+    <hr>
+    <div class="text-muted-2"><i class="bi bi-shield-lock"></i> {% translate "The code is valid for 5 minutes. After 5 wrong attempts the code is blocked. Codes are stored only in hashed form." %}</div>
+  </div></div>
+</div>
+{% endblock %}
+{% block extra_js %}<script>
+document.querySelectorAll('[data-resend]').forEach(b => { let s = +b.dataset.resend; if (!s) return;
+  const lbl = b.textContent.replace(/\s*\(\d+.*\)\s*$/, ''); const t = setInterval(() => { s--; b.textContent = s > 0 ? `${lbl} (${s})` : lbl; if (s <= 0) { b.disabled = false; clearInterval(t); } }, 1000); });
+</script>{% endblock %}

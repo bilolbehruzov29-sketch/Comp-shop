@@ -1,0 +1,28 @@
+{% extends "cabinet/base.html" %}{% load i18n store %}
+{% block title %}{% translate "Settings" %}{% endblock %}
+{% block cabinet %}
+<h1 class="h3 mb-3">{% translate "Settings" %}</h1>
+<form class="surface p-4 mb-4" method="post">{% csrf_token %}
+  <div class="row"><div class="col-md-6">{% include "forms/field.html" with field=form.language %}</div></div>
+  {% include "forms/field.html" with field=form.theme %}
+  <fieldset class="mb-3">
+    <legend class="form-label">{{ form.accent.label|capfirst }}</legend>
+    <div class="accent-choice">
+      {% for radio in form.accent %}<label for="{{ radio.id_for_label }}">{{ radio.tag }}<span class="sw" style="background:{{ swatches|get_item:radio.data.value }}"></span>{{ radio.choice_label }}</label>{% endfor %}
+    </div>
+    <div class="form-text">{% translate "The colour is applied instantly; press Save to keep it in your account." %}</div>
+  </fieldset>
+  <div class="small-caps mt-2 mb-2">{% translate "Notifications" %}</div>
+  {% include "forms/field.html" with field=form.notify_email %}
+  {% include "forms/field.html" with field=form.notify_sms %}
+  <button class="btn btn-accent" type="submit">{% translate "Save" %}</button>
+</form>
+<div class="surface p-4">
+  <h2 class="h5">{% translate "Security" %}</h2>
+  <div class="d-flex flex-wrap gap-2">
+    <a class="btn btn-ghost btn-sm" href="{% url 'account_change_password' %}"><i class="bi bi-key"></i> {% translate "Change password" %}</a>
+    <a class="btn btn-ghost btn-sm" href="{% url 'account_email' %}"><i class="bi bi-envelope"></i> {% translate "Email addresses" %}</a>
+    {% if google_enabled %}<a class="btn btn-ghost btn-sm" href="{% url 'socialaccount_connections' %}"><i class="bi bi-google"></i> {% translate "Connected accounts" %}</a>{% endif %}
+  </div>
+</div>
+{% endblock %}

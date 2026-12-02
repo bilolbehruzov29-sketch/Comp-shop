@@ -1,0 +1,78 @@
+{% extends "base.html" %}{% load i18n static store %}
+{% block title %}{{ title }}{% endblock %}
+{% block main %}
+<div class="container-xl">
+  <div class="page-head">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="{% url 'core:home' %}">{% translate "Home" %}</a></li>
+      {% if category %}<li class="breadcrumb-item"><a href="{% url 'catalog:index' %}">{% translate "Catalog" %}</a></li><li class="breadcrumb-item active">{{ category.name }}</li>
+      {% else %}<li class="breadcrumb-item active">{% translate "Catalog" %}</li>{% endif %}
+    </ol></nav>
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3">
+      <div>
+        <h1 class="h2 mb-1">{{ title }}{% if state.q %}: «{{ state.q }}»{% endif %}</h1>
+        {% if category.description %}<p class="text-muted-2 mb-0">{{ category.description }}</p>{% endif %}
+      </div>
+      {% if category and category.kind in "cpu gpu motherboard ram ssd psu case cooler" %}
+      <a class="btn btn-green btn-sm" href="{% url 'builder:page' %}?slot={{ category.kind }}"><i class="bi bi-box"></i> {% translate "Pick in the 3D configurator" %}</a>
+      {% endif %}
+    </div>
+    {% if not category %}
+    <div class="d-flex gap-2 overflow-auto mt-3 pb-1">
+      <a class="chip {% if not group %}active{% endif %}" href="{% url 'catalog:index' %}">{% translate "All" %}</a>
+      {% for c in categories_components %}<a class="chip" href="{{ c.get_absolute_url }}">{{ c.name }}</a>{% endfor %}
+      {% for c in categories_ready %}<a class="chip" href="{{ c.get_absolute_url }}">{{ c.name }}</a>{% endfor %}
+    </div>
+    {% endif %}
+  </div>
+
+  <div class="row g-4">
+    <div class="col-lg-3">
+      <button class="btn btn-soft w-100 d-lg-none mb-2" type="button" data-bs-toggle="collapse" data-bs-target="#filtersBox" aria-expanded="false"><i class="bi bi-sliders"></i> {% translate "Filters" %}</button>
+      <div class="collapse d-lg-block" id="filtersBox">
+        <form id="filterForm" class="surface p-3 filters" method="get" action="{{ request.path }}">
+          {% if state.q %}<input type="hidden" name="q" value="{{ state.q }}">{% endif %}
+          {% if group %}<input type="hidden" name="group" value="{{ group }}">{% endif %}
+          <input type="hidden" name="sort" value="{{ state.sort }}">
+          <div class="filter-block pt-0">
+            <div class="filter-title">{% translate "Price, TJS" %}</div>
+            <div class="d-flex gap-2">
+              <input class="form-control form-control-sm" type="number" name="price_min" min="0" value="{{ state.price_min }}" placeholder="{% translate 'from' %} {{ price_bounds.lo|floatformat:0 }}" aria-label="{% translate 'Minimum price' %}">
+              <input class="form-control form-control-sm" type="number" name="price_max" min="0" value="{{ state.price_max }}" placeholder="{% translate 'to' %} {{ price_bounds.hi|floatformat:0 }}" aria-label="{% translate 'Maximum price' %}">
+            </div>
+          </div>
+          <div class="filter-block">
+            <div class="form-check form-switch mb-2"><input class="form-check-input" type="checkbox" name="in_stock" value="1" id="fStock" {% if state.in_stock %}checked{% endif %}><label class="form-check-label" for="fStock">{% translate "In stock only" %}</label></div>
+            <div class="form-check form-switch"><input class="form-check-input" type="checkbox" name="special" value="1" id="fSpecial" {% if state.special %}checked{% endif %}><label class="form-check-label" for="fSpecial">{% translate "Special offers" %}</label></div>
+          </div>
+          {% if brands %}
+          <div class="filter-block">
+            <div class="filter-title">{% translate "Manufacturer" %}</div>
+            <div class="filter-list">
+              {% for b in brands %}<label><input class="form-check-input mt-0" type="checkbox" name="brand" value="{{ b.slug }}" {% if b.slug in state.brands %}checked{% endif %}> {{ b.name }}<span class="cnt">{{ b.n }}</span></label>{% endfor %}
+            </div>
+          </div>
+          {% endif %}
+          {% for key, label, values in facets %}
+          <div class="filter-block">
+            <div class="filter-title">{{ label }}</div>
+            <div class="filter-list">
+              {% with selected=state.facets|get_item:key %}
+              {% for v in values %}<label><input class="form-check-input mt-0" type="checkbox" name="f_{{ key }}" value="{{ v }}" {% if selected and v|stringformat:"s" in selected %}checked{% endif %}> {{ v }}</label>{% endfor %}
+              {% endwith %}
+            </div>
+          </div>
+          {% endfor %}
+          <div class="d-flex gap-2 pt-3">
+            <button class="btn btn-accent btn-sm flex-fill" type="submit">{% translate "Apply" %}</button>
+            <a class="btn btn-ghost btn-sm" href="{{ request.path }}{% if state.q %}?q={{ state.q|urlencode }}{% endif %}">{% translate "Reset" %}</a>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="col-lg-9" id="results">
+      {% include "catalog/_results.html" %}
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,201 @@
+{% load static i18n store %}<!DOCTYPE html>
+{% get_current_language as LANG %}{% get_available_languages as LANGS %}
+<html lang="{{ LANG }}" data-theme="{{ theme }}" data-bs-theme="{{ theme }}" data-accent="{{ accent }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{% block title %}{% translate "Computers and components" %}{% endblock %} — {{ STORE_NAME }}</title>
+  <meta name="description" content="{% block meta_description %}{% translate "TECHSTORE — premium computers, laptops and PC components in Tajikistan. 3D PC configurator, delivery across the country." %}{% endblock %}">
+  <meta name="theme-color" content="#111214">
+  <link rel="icon" href="{% static 'img/favicon.svg' %}" type="image/svg+xml">
+  <script>
+    (function () {
+      try {
+        var m = document.cookie.match(/(?:^|; )theme=(dark|light)/);
+        var t = m ? m[1] : (localStorage.getItem('theme') || 'dark');
+        document.documentElement.setAttribute('data-theme', t);
+        document.documentElement.setAttribute('data-bs-theme', t);
+        var a = document.cookie.match(/(?:^|; )accent=([a-z]+)/);
+        if (a) document.documentElement.setAttribute('data-accent', a[1]);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preload" href="{% static 'vendor/fonts/inter-cyrillic-400-normal.woff2' %}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{% static 'vendor/bootstrap/bootstrap.min.css' %}">
+  <link rel="stylesheet" href="{% static 'vendor/bootstrap-icons/bootstrap-icons.min.css' %}">
+  <link rel="stylesheet" href="{% static 'css/app.css' %}">
+  {% block extra_head %}{% endblock %}
+</head>
+<body class="{% block body_class %}{% endblock %}" data-csrf="{{ csrf_token }}">
+<a class="visually-hidden-focusable" href="#main">{% translate "Skip to content" %}</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="topbar d-none d-lg-block">
+    <div class="container-xl d-flex justify-content-between py-1">
+      <div class="d-flex gap-3">
+        <span><i class="bi bi-geo-alt"></i> {% translate "Delivery across Tajikistan" %}</span>
+        <a href="{% url 'core:delivery' %}">{% translate "Delivery & payment" %}</a>
+        <a href="{% url 'core:contacts' %}">{% translate "Contacts" %}</a>
+      </div>
+      <div class="d-flex gap-3">
+        <a href="tel:{{ STORE_PHONE|cut:' ' }}"><i class="bi bi-telephone"></i> {{ STORE_PHONE }}</a>
+        <span>{% translate "Mon–Sat 9:00–20:00" %}</span>
+      </div>
+    </div>
+  </div>
+  <div class="container-xl position-relative">
+    <div class="header-row">
+      <button class="btn btn-icon btn-soft d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-label="{% translate 'Menu' %}"><i class="bi bi-list"></i></button>
+      <a class="brand" href="{% url 'core:home' %}"><span class="brand-mark"><i class="bi bi-cpu"></i></span><span>TECH<span class="dot">·</span>STORE</span></a>
+      <button class="btn btn-soft d-none d-lg-inline-flex" type="button" id="megaToggle" aria-expanded="false" aria-controls="megaMenu"><i class="bi bi-grid-3x3-gap"></i> {% translate "Catalog" %}</button>
+      <form class="header-search desktop" action="{% url 'catalog:index' %}" method="get" role="search">
+        <i class="bi bi-search"></i>
+        <input class="form-control" type="search" name="q" value="{{ request.GET.q|default:'' }}" placeholder="{% translate 'Search: RTX 4070, Ryzen 7, SSD 1TB…' %}" aria-label="{% translate 'Search' %}">
+      </form>
+      <div class="header-actions">
+        <form action="{% url 'set_language' %}" method="post" class="lang-switch d-none d-md-flex" aria-label="{% translate 'Language' %}">
+          {% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}">
+          {% for code, name in LANGS %}<button type="submit" name="language" value="{{ code }}" class="{% if code == LANG %}active{% endif %}" title="{{ name }}">{{ code }}</button>{% endfor %}
+        </form>
+        <div class="dropdown">
+          <button class="btn btn-icon" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="{% translate 'Colour scheme' %}" title="{% translate 'Colour scheme' %}"><i class="bi bi-palette"></i></button>
+          <div class="dropdown-menu dropdown-menu-end">
+            <div class="small-caps px-2 pt-1">{% translate "Colour scheme" %}</div>
+            <div class="accent-dots">{% for key, label, sw in accents %}<button type="button" class="accent-dot {% if key == accent %}active{% endif %}" data-accent-set="{{ key }}" style="background:{{ sw }}" title="{{ label }}" aria-label="{{ label }}"></button>{% endfor %}</div>
+          </div>
+        </div>
+        <button class="btn btn-icon theme-toggle" type="button" data-theme-toggle aria-label="{% translate 'Switch theme' %}" title="{% translate 'Switch theme' %}"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+        <a class="btn btn-icon d-none d-sm-inline-flex" href="{% url 'catalog:favorites' %}" aria-label="{% translate 'Favorites' %}" title="{% translate 'Favorites' %}"><i class="bi bi-heart"></i></a>
+        <a class="btn btn-icon" href="{% url 'cart:detail' %}" aria-label="{% translate 'Cart' %}" title="{% translate 'Cart' %}"><i class="bi bi-bag"></i><span class="count-badge" data-cart-count {% if not cart_count %}hidden{% endif %}>{{ cart_count }}</span></a>
+        {% if user.is_authenticated %}
+        <div class="dropdown">
+          <button class="btn btn-icon" data-bs-toggle="dropdown" aria-expanded="false" aria-label="{% translate 'Account' %}"><i class="bi bi-person-circle"></i>{% if unread_notifications %}<span class="count-badge">{{ unread_notifications }}</span>{% endif %}</button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li class="px-3 py-2"><div class="fw-semi">{{ user.display_name }}</div><div class="small text-muted-2">{{ user.email }}</div></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="{% url 'accounts:profile' %}"><i class="bi bi-person"></i>{% translate "My account" %}</a></li>
+            <li><a class="dropdown-item" href="{% url 'orders:mine' %}"><i class="bi bi-box-seam"></i>{% translate "My orders" %}</a></li>
+            <li><a class="dropdown-item" href="{% url 'builder:mine' %}"><i class="bi bi-pc-display"></i>{% translate "My PC builds" %}</a></li>
+            <li><a class="dropdown-item" href="{% url 'notifications:list' %}"><i class="bi bi-bell"></i>{% translate "Notifications" %}{% if unread_notifications %} <span class="badge-soft badge-new ms-auto">{{ unread_notifications }}</span>{% endif %}</a></li>
+            {% if staff_roles %}<li><a class="dropdown-item" href="{% url 'dashboard:index' %}"><i class="bi bi-speedometer2"></i>{% translate "Admin panel" %}</a></li>{% endif %}
+            <li><hr class="dropdown-divider"></li>
+            <li><form method="post" action="{% url 'account_logout' %}">{% csrf_token %}<button class="dropdown-item" type="submit"><i class="bi bi-box-arrow-right"></i>{% translate "Sign out" %}</button></form></li>
+          </ul>
+        </div>
+        {% else %}
+        <a class="btn btn-accent btn-sm ms-1 d-none d-sm-inline-flex" href="{% url 'account_login' %}?next={{ request.get_full_path|urlencode }}">{% translate "Sign in" %}</a>
+        <a class="btn btn-icon d-sm-none" href="{% url 'account_login' %}" aria-label="{% translate 'Sign in' %}"><i class="bi bi-person"></i></a>
+        {% endif %}
+      </div>
+    </div>
+    <nav class="nav-strip d-none d-lg-flex" aria-label="{% translate 'Categories' %}">
+      <a class="builder-link" href="{% url 'builder:page' %}"><i class="bi bi-box"></i> {% translate "Build your PC in 3D" %}</a>
+      {% for c in nav_categories %}{% if c.kind in "gpu cpu motherboard ram ssd monitor laptop gaming_pc" %}<a href="{{ c.get_absolute_url }}" class="{% if category and category.pk == c.pk %}active{% endif %}">{{ c.name }}</a>{% endif %}{% endfor %}
+      <a href="{% url 'catalog:index' %}?special=1">{% translate "Special offers" %}</a>
+    </nav>
+  </div>
+  <div class="mega" id="megaMenu">
+    <div class="container-xl py-4">
+      <div class="row g-4">
+        <div class="col-lg-8">
+          <div class="small-caps mb-2">{% translate "Components & peripherals" %}</div>
+          <div class="mega-grid">{% for c in nav_components %}<a class="mega-link" href="{{ c.get_absolute_url }}"><span class="ico"><i class="bi bi-{{ c.icon }}"></i></span>{{ c.name }}</a>{% endfor %}</div>
+        </div>
+        <div class="col-lg-4">
+          <div class="small-caps mb-2">{% translate "Ready-made systems" %}</div>
+          <div class="mega-grid" style="grid-template-columns:1fr">{% for c in nav_ready %}<a class="mega-link" href="{{ c.get_absolute_url }}"><span class="ico"><i class="bi bi-{{ c.icon }}"></i></span>{{ c.name }}</a>{% endfor %}</div>
+          <a class="btn btn-green w-100 mt-3" href="{% url 'builder:page' %}"><i class="bi bi-box"></i> {% translate "Build your PC in 3D" %}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+  <div class="offcanvas-header border-bottom">
+    <a class="brand" href="{% url 'core:home' %}" id="mobileMenuLabel"><span class="brand-mark"><i class="bi bi-cpu"></i></span>TECH<span class="dot">·</span>STORE</a>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="{% translate 'Close' %}"></button>
+  </div>
+  <div class="offcanvas-body">
+    <form class="header-search mb-3" action="{% url 'catalog:index' %}" method="get" style="max-width:none">
+      <i class="bi bi-search"></i><input class="form-control" type="search" name="q" placeholder="{% translate 'Search' %}…">
+    </form>
+    <form action="{% url 'set_language' %}" method="post" class="lang-switch mb-3 d-inline-flex">
+      {% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}">
+      {% for code, name in LANGS %}<button type="submit" name="language" value="{{ code }}" class="{% if code == LANG %}active{% endif %}">{{ name }}</button>{% endfor %}
+    </form>
+    <a class="btn btn-green w-100 mb-3" href="{% url 'builder:page' %}"><i class="bi bi-box"></i> {% translate "Build your PC in 3D" %}</a>
+    <div class="small-caps mb-2">{% translate "Components & peripherals" %}</div>
+    <div class="cabinet-nav mb-3">{% for c in nav_components %}<a href="{{ c.get_absolute_url }}"><i class="bi bi-{{ c.icon }}"></i>{{ c.name }}</a>{% endfor %}</div>
+    <div class="small-caps mb-2">{% translate "Ready-made systems" %}</div>
+    <div class="cabinet-nav mb-3">{% for c in nav_ready %}<a href="{{ c.get_absolute_url }}"><i class="bi bi-{{ c.icon }}"></i>{{ c.name }}</a>{% endfor %}</div>
+    <div class="cabinet-nav border-top pt-3">
+      <a href="{% url 'core:delivery' %}"><i class="bi bi-truck"></i>{% translate "Delivery & payment" %}</a>
+      <a href="{% url 'core:contacts' %}"><i class="bi bi-telephone"></i>{% translate "Contacts" %}</a>
+    </div>
+  </div>
+</div>
+
+<main id="main" class="page-fade">
+  {% block main %}{% endblock %}
+</main>
+
+<footer class="site-footer">
+  <div class="container-xl">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <a class="brand mb-3" href="{% url 'core:home' %}"><span class="brand-mark"><i class="bi bi-cpu"></i></span>TECH<span class="dot">·</span>STORE</a>
+        <p class="text-muted-2 mt-3" style="max-width:340px">{% translate "Premium computers, laptops and components. Assembly, testing and delivery across Tajikistan." %}</p>
+        <div class="d-flex flex-wrap gap-2">
+          <span class="pay-chip"><i class="bi bi-bank"></i>{% translate "Bank transfer" %}</span>
+          <span class="pay-chip"><i class="bi bi-cash-coin"></i>{% translate "Cash on delivery" %}</span>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>{% translate "Catalog" %}</h6>
+        {% for c in nav_components|slice:":6" %}<div><a href="{{ c.get_absolute_url }}">{{ c.name }}</a></div>{% endfor %}
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>{% translate "Systems" %}</h6>
+        {% for c in nav_ready %}<div><a href="{{ c.get_absolute_url }}">{{ c.name }}</a></div>{% endfor %}
+        <div><a href="{% url 'builder:page' %}">{% translate "PC configurator" %}</a></div>
+      </div>
+      <div class="col-lg-4">
+        <h6>{% translate "Contacts" %}</h6>
+        <div><a href="tel:{{ STORE_PHONE|cut:' ' }}"><i class="bi bi-telephone me-2"></i>{{ STORE_PHONE }}</a></div>
+        <div><a href="mailto:{{ STORE_EMAIL }}"><i class="bi bi-envelope me-2"></i>{{ STORE_EMAIL }}</a></div>
+        <div class="text-2 py-1"><i class="bi bi-geo-alt me-2"></i>{% if STORE_ADDRESS %}{{ STORE_ADDRESS }}{% else %}{% translate "Dushanbe, Tajikistan" %}{% endif %}</div>
+        <div class="text-2 py-1"><i class="bi bi-clock me-2"></i>{% translate "Mon–Sat 9:00–20:00" %}</div>
+        <div><a href="{% url 'core:delivery' %}"><i class="bi bi-truck me-2"></i>{% translate "Delivery & payment" %}</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between gap-2">
+      <span>© {% now "Y" %} {{ STORE_NAME }}. {% translate "All prices are in Tajik somoni (TJS)." %}</span>
+      <span>{% translate "Made in Tajikistan" %} · <i class="bi bi-heart-fill text-green"></i></span>
+    </div>
+  </div>
+</footer>
+
+<nav class="mobile-nav" aria-label="{% translate 'Mobile navigation' %}">
+  <a href="{% url 'core:home' %}" class="{% if request.resolver_match.url_name == 'home' %}active{% endif %}"><i class="bi bi-house"></i>{% translate "Home" %}</a>
+  <a href="{% url 'catalog:index' %}" class="{% if request.resolver_match.app_name == 'catalog' %}active{% endif %}"><i class="bi bi-grid"></i>{% translate "Catalog" %}</a>
+  <a href="{% url 'builder:page' %}" class="builder {% if request.resolver_match.app_name == 'builder' %}active{% endif %}"><i class="bi bi-box"></i>{% translate "3D build" %}</a>
+  <a href="{% url 'cart:detail' %}" class="{% if request.resolver_match.app_name == 'cart' %}active{% endif %}"><i class="bi bi-bag"></i>{% translate "Cart" %}<span class="count-badge" data-cart-count {% if not cart_count %}hidden{% endif %}>{{ cart_count }}</span></a>
+  <a href="{% if user.is_authenticated %}{% url 'accounts:profile' %}{% else %}{% url 'account_login' %}{% endif %}" class="{% if request.resolver_match.app_name == 'accounts' %}active{% endif %}"><i class="bi bi-person"></i>{% translate "Account" %}</a>
+</nav>
+
+<div class="toast-stack" id="toasts" aria-live="polite">
+  {% for message in messages %}
+  <div class="toast-item {{ message.tags }}" data-autohide><i class="bi {% if message.level_tag == 'success' %}bi-check-circle-fill{% elif message.level_tag == 'error' %}bi-x-circle-fill{% elif message.level_tag == 'warning' %}bi-exclamation-triangle-fill{% else %}bi-info-circle-fill{% endif %}"></i><div>{{ message }}</div></div>
+  {% endfor %}
+</div>
+
+<script src="{% static 'vendor/bootstrap/bootstrap.bundle.min.js' %}"></script>
+<script>window.TS = { i18n: {
+  added: "{% translate 'Added to cart' %}", error: "{% translate 'Something went wrong. Please try again.' %}",
+  copied: "{% translate 'Copied' %}", copy: "{% translate 'Copy' %}", login: "{% translate 'Sign in to add products to favorites.' %}"
+}, loginUrl: "{% url 'account_login' %}" };</script>
+<script src="{% static 'js/app.js' %}"></script>
+{% block extra_js %}{% endblock %}
+</body>
+</html>

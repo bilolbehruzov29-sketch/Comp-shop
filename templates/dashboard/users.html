@@ -1,0 +1,24 @@
+{% extends "dashboard/base.html" %}{% load i18n store %}
+{% block title %}{% translate "Users & roles" %}{% endblock %}
+{% block dash %}
+<h1 class="h3 mb-3">{% translate "Users & roles" %}</h1>
+<form class="surface p-3 mb-3 row g-2" method="get">
+  <div class="col-md-5"><input class="form-control" name="q" value="{{ q }}" placeholder="{% translate 'Email, name or phone' %}"></div>
+  <div class="col-6 col-md-3"><select class="form-select" name="role"><option value="">{% translate "All roles" %}</option><option value="customer" {% if role == 'customer' %}selected{% endif %}>{% translate "Customers" %}</option><option value="manager" {% if role == 'manager' %}selected{% endif %}>{% translate "Managers" %}</option><option value="courier" {% if role == 'courier' %}selected{% endif %}>{% translate "Couriers" %}</option><option value="admin" {% if role == 'admin' %}selected{% endif %}>{% translate "Administrators" %}</option></select></div>
+  <div class="col-6 col-md-2"><select class="form-select" name="sort"><option value="-date_joined" {% if sort == '-date_joined' %}selected{% endif %}>{% translate "Newest" %}</option><option value="email" {% if sort == 'email' %}selected{% endif %}>Email</option><option value="-n_orders" {% if sort == '-n_orders' %}selected{% endif %}>{% translate "Most orders" %}</option></select></div>
+  <div class="col-md-2"><button class="btn btn-accent w-100" type="submit">{% translate "Find" %}</button></div>
+</form>
+<div class="surface p-2 table-wrap"><table class="table table-hover mb-0">
+  <thead><tr><th>{% translate "User" %}</th><th>{% translate "Phone" %}</th><th>{% translate "Orders" %}</th><th>{% translate "Role" %}</th><th>{% translate "Status" %}</th></tr></thead>
+  <tbody>{% for u in users %}<tr>
+    <td><b>{{ u.get_full_name|default:"—" }}</b><div class="small text-muted-2">{{ u.email }} · {{ u.date_joined|date:"d.m.Y" }}</div></td>
+    <td class="small">{{ u.phone|phone|default:"—" }}{% if u.phone_verified %} <i class="bi bi-patch-check-fill text-green"></i>{% endif %}</td>
+    <td>{{ u.n_orders }}</td>
+    <td>{% if u != user %}<form method="post" action="{% url 'dashboard:user_update' u.pk %}" class="d-flex gap-1">{% csrf_token %}<input type="hidden" name="action" value="role"><input type="hidden" name="next" value="{{ request.get_full_path }}">
+      <select class="form-select form-select-sm" name="role" style="min-width:140px">{% for k, l in role_form.fields.role.choices %}<option value="{{ k }}" {% if u.role == k %}selected{% endif %}>{{ l }}</option>{% endfor %}</select>
+      <button class="btn btn-soft btn-sm" type="submit"><i class="bi bi-check2"></i></button></form>{% else %}<span class="badge-soft badge-info">{% translate "You" %}</span>{% endif %}</td>
+    <td>{% if u != user %}<form method="post" action="{% url 'dashboard:user_update' u.pk %}">{% csrf_token %}<input type="hidden" name="action" value="toggle_active"><input type="hidden" name="next" value="{{ request.get_full_path }}"><button class="btn btn-sm {% if u.is_active %}btn-soft{% else %}btn-outline-danger{% endif %}" type="submit">{% if u.is_active %}{% translate "Active" %}{% else %}{% translate "Blocked" %}{% endif %}</button></form>{% endif %}</td>
+  </tr>{% endfor %}</tbody>
+</table></div>
+{% include "includes/pagination.html" %}
+{% endblock %}

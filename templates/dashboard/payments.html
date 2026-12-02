@@ -1,0 +1,30 @@
+{% extends "dashboard/base.html" %}{% load i18n store %}
+{% block title %}{% translate "Receipt review" %}{% endblock %}
+{% block dash %}
+<h1 class="h3 mb-3">{% translate "Receipt review" %}</h1>
+<div class="d-flex flex-wrap gap-2 mb-3">
+  <a class="chip {% if state == 'pending' %}active{% endif %}" href="?state=pending">{% translate "Awaiting verification" %}</a>
+  {% for k, l in payment_statuses %}{% if k != 'pending_review' %}<a class="chip {% if state == k %}active{% endif %}" href="?state={{ k }}">{{ l }}</a>{% endif %}{% endfor %}
+  <a class="chip {% if state == 'all' %}active{% endif %}" href="?state=all">{% translate "All" %}</a>
+</div>
+<div class="row g-3 row-cols-1 row-cols-lg-2">
+{% for o in orders %}
+  <div class="col"><div class="surface p-4 h-100">
+    <div class="d-flex justify-content-between align-items-start mb-2"><div><a href="{% url 'dashboard:order' o.number %}"><b>{{ o.number }}</b></a><div class="small text-muted-2">{{ o.full_name }} · {{ o.phone|phone }}</div></div><div class="text-end"><div class="price">{{ o.payment.amount|money }}</div><span class="status-pill st-{{ o.payment_status }}">{{ o.get_payment_status_display }}</span></div></div>
+    {% with r=o.payment.receipts.all.0 %}{% if r %}
+      {% if r.is_pdf %}<a class="btn btn-ghost btn-sm" href="{% url 'payments:receipt' r.pk %}" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i> PDF</a>{% else %}<a href="{% url 'payments:receipt' r.pk %}" target="_blank" rel="noopener"><img class="receipt-thumb" style="max-height:220px" src="{% url 'payments:receipt' r.pk %}" alt="" loading="lazy"></a>{% endif %}
+      <div class="small text-muted-2 mt-1">{{ r.uploaded_at|date:"d.m.Y H:i" }}{% if r.note %} · {{ r.note }}{% endif %}</div>
+    {% endif %}{% endwith %}
+    {% if o.payment_status == "pending_review" %}
+    <form method="post" action="{% url 'dashboard:order_payment' o.number %}" class="mt-3">{% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}">
+      <input class="form-control form-control-sm mb-2" name="comment" placeholder="{% translate 'Comment (required to reject)' %}">
+      <div class="d-flex gap-2"><button class="btn btn-green btn-sm" name="action" value="confirm" onclick="return confirm('{% translate "Confirm that the money has been received in the account?" %}')"><i class="bi bi-check2"></i> {% translate "Confirm" %}</button><button class="btn btn-outline-danger btn-sm" name="action" value="reject"><i class="bi bi-x"></i> {% translate "Reject" %}</button></div>
+    </form>
+    {% endif %}
+  </div></div>
+{% empty %}
+  <div class="col-12"><div class="surface empty-state"><div class="ico"><i class="bi bi-patch-check"></i></div><div class="text-muted-2">{% translate "No payments in this list" %}</div></div></div>
+{% endfor %}
+</div>
+{% include "includes/pagination.html" %}
+{% endblock %}

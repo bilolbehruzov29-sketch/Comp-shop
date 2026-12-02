@@ -1,0 +1,38 @@
+{% extends "cabinet/base.html" %}{% load i18n store %}
+{% block title %}{% translate "My details" %}{% endblock %}
+{% block cabinet %}
+<h1 class="h3 mb-3">{% blocktranslate with name=user.first_name|default:user.display_name %}Hello, {{ name }}!{% endblocktranslate %}</h1>
+<div class="row g-3 mb-4 row-cols-2 row-cols-md-4">
+  <div class="col"><a class="stat-card d-block text-body" href="{% url 'orders:mine' %}"><div class="v">{{ stats.active }}</div><div class="l">{% translate "Active orders" %}</div></a></div>
+  <div class="col"><a class="stat-card d-block text-body" href="{% url 'orders:history' %}"><div class="v">{{ stats.orders }}</div><div class="l">{% translate "Total orders" %}</div></a></div>
+  <div class="col"><a class="stat-card d-block text-body" href="{% url 'builder:mine' %}"><div class="v">{{ stats.builds }}</div><div class="l">{% translate "PC builds" %}</div></a></div>
+  <div class="col"><a class="stat-card d-block text-body" href="{% url 'catalog:favorites' %}"><div class="v">{{ stats.favorites }}</div><div class="l">{% translate "Favorites" %}</div></a></div>
+</div>
+<div class="row g-4">
+  <div class="col-xl-7">
+    <form class="surface p-4" method="post">{% csrf_token %}
+      <h2 class="h5 mb-3">{% translate "Personal details" %}</h2>
+      <div class="row"><div class="col-md-6">{% include "forms/field.html" with field=form.first_name %}</div><div class="col-md-6">{% include "forms/field.html" with field=form.last_name %}</div>
+      <div class="col-md-6">{% include "forms/field.html" with field=extra.birth_date %}</div></div>
+      <div class="mb-3"><label class="form-label">{% translate "Email" %}</label>
+        <div class="d-flex gap-2"><input class="form-control" value="{{ user.email }}" disabled><a class="btn btn-ghost text-nowrap" href="{% url 'account_email' %}">{% translate "Change" %}</a></div></div>
+      <div class="d-flex flex-wrap gap-2"><button class="btn btn-accent" type="submit">{% translate "Save" %}</button>
+        <a class="btn btn-ghost" href="{% url 'account_change_password' %}"><i class="bi bi-key"></i> {% translate "Change password" %}</a></div>
+    </form>
+  </div>
+  <div class="col-xl-5">
+    <div class="surface p-4 mb-4">
+      <h2 class="h5 mb-3">{% translate "Phone number" %}</h2>
+      {% if user.phone %}<div class="fs-5 fw-semi mb-2">{{ user.phone|phone }}</div>{% endif %}
+      {% if user.phone_verified %}<span class="badge-soft badge-new"><i class="bi bi-patch-check-fill"></i> {% translate "Verified" %}</span>
+      {% else %}<span class="badge-soft badge-warn"><i class="bi bi-exclamation-circle"></i> {% translate "Not verified" %}</span>{% endif %}
+      <div class="mt-3"><a class="btn btn-ghost btn-sm" href="{% url 'accounts:phone' %}">{% if user.phone_verified %}{% translate "Change number" %}{% else %}{% translate "Verify by SMS" %}{% endif %}</a></div>
+    </div>
+    <div class="surface p-4">
+      <div class="d-flex justify-content-between align-items-center mb-2"><h2 class="h5 mb-0">{% translate "Recent orders" %}</h2><a class="small" href="{% url 'orders:mine' %}">{% translate "All" %}</a></div>
+      {% for o in recent_orders %}<a class="d-flex justify-content-between align-items-center py-2 text-body border-bottom" style="border-color:var(--line)!important" href="{{ o.get_absolute_url }}"><span><b>{{ o.number }}</b><div class="small text-muted-2">{{ o.created_at|date:"d.m.Y" }} · {{ o.total|money }}</div></span><span class="status-pill st-{{ o.status }}">{{ o.get_status_display }}</span></a>
+      {% empty %}<div class="text-muted-2 small">{% translate "You have no orders yet." %}</div>{% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

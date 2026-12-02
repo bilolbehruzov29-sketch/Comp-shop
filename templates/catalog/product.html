@@ -1,0 +1,115 @@
+{% extends "base.html" %}{% load i18n static store %}
+{% block title %}{{ product.name }}{% endblock %}
+{% block meta_description %}{{ product.short_description|default:product.name }}{% endblock %}
+{% block main %}
+<div class="container-xl">
+  <div class="page-head pb-2">
+    <nav aria-label="breadcrumb"><ol class="breadcrumb">
+      <li class="breadcrumb-item"><a href="{% url 'core:home' %}">{% translate "Home" %}</a></li>
+      <li class="breadcrumb-item"><a href="{{ product.category.get_absolute_url }}">{{ product.category.name }}</a></li>
+      <li class="breadcrumb-item active text-truncate" style="max-width:280px">{{ product.name }}</li>
+    </ol></nav>
+  </div>
+  <div class="row g-4 g-xl-5">
+    <div class="col-lg-7" data-gallery>
+      <div class="gallery-main" style="--accent-glow: {{ product.accent_color }}">
+        <div class="p-badges">
+          {% if product.is_special %}<span class="badge-soft badge-sale">−{{ product.discount_percent }}%</span>{% endif %}
+          {% if product.is_new %}<span class="badge-soft badge-new">{% translate "New" %}</span>{% endif %}
+        </div>
+        {% with img=product.main_image %}<img src="{% if img %}{{ img.image.url }}{% else %}{% static product.illustration %}{% endif %}" alt="{{ product.name }}" class="{% if img.is_render %}is-render{% endif %}">{% endwith %}
+      </div>
+      {% if product.images.all|length > 1 %}
+      <div class="gallery-thumbs">
+        {% for im in product.images.all %}<button type="button" class="{% if forloop.first %}active{% endif %}" data-src="{{ im.image.url }}" aria-label="{{ im.alt|default:product.name }}"><img src="{{ im.image.url }}" alt=""></button>{% endfor %}
+      </div>
+      {% endif %}
+    </div>
+    <div class="col-lg-5">
+      <div class="buy-box">
+        <div class="p-brand mb-2">{{ product.brand.name }} · {% translate "SKU" %} {{ product.sku }}</div>
+        <h1 class="h3 mb-2" style="font-family:var(--font);font-weight:700;letter-spacing:-.01em">{{ product.name }}</h1>
+        <div class="d-flex align-items-center gap-3 mb-3">
+          <span class="rating">{% for s in product.rating|stars %}<i class="bi {% if s == 'full' %}bi-star-fill{% elif s == 'half' %}bi-star-half{% else %}bi-star{% endif %}"></i>{% endfor %}<span class="n">{% if product.reviews_count %}{{ product.rating|floatformat:1 }} · {% blocktranslate count n=product.reviews_count %}{{ n }} review{% plural %}{{ n }} reviews{% endblocktranslate %}{% else %}{% translate "No reviews yet" %}{% endif %}</span></span>
+        </div>
+        {% if product.short_description %}<p class="text-2">{{ product.short_description }}</p>{% endif %}
+        <div class="surface p-4 mt-3">
+          {% if product.is_special %}<div class="price-old">{{ product.old_price|money }}</div>{% endif %}
+          <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+            <div class="price" style="font-size:2rem">{{ product.price|money }}</div>
+            {% if product.in_stock %}{% if product.low_stock %}<span class="stock low">{% blocktranslate count n=product.stock %}Only {{ n }} left{% plural %}Only {{ n }} left{% endblocktranslate %}</span>{% else %}<span class="stock in">{% translate "In stock" %}</span>{% endif %}{% else %}<span class="stock out">{% translate "Out of stock" %}</span>{% endif %}
+          </div>
+          {% if product.in_stock %}
+          <form method="post" action="{% url 'cart:add' product.pk %}" data-ajax-cart class="d-flex gap-2 flex-wrap">{% csrf_token %}
+            <div class="qty"><button type="button" data-qty="-1" aria-label="−"><i class="bi bi-dash"></i></button><input type="number" name="quantity" value="1" min="1" max="{{ product.stock|stringformat:'d' }}" aria-label="{% translate 'Quantity' %}"><button type="button" data-qty="1" aria-label="+"><i class="bi bi-plus"></i></button></div>
+            <button class="btn btn-accent btn-lg flex-fill" type="submit"><i class="bi bi-bag-plus"></i> {% translate "Add to cart" %}</button>
+            <button class="btn btn-ghost btn-icon fav-btn position-static {% if is_favorite %}active{% endif %}" style="width:52px;height:52px" type="button" data-fav="{% url 'catalog:toggle_favorite' product.pk %}" aria-label="{% translate 'Add to favorites' %}"><i class="bi bi-heart"></i></button>
+          </form>
+          {% else %}
+          <div class="alert alert-warning mb-0">{% translate "This product is temporarily out of stock. Add it to favorites to keep track of it." %}</div>
+          <button class="btn btn-ghost mt-3 fav-btn position-static w-100 {% if is_favorite %}active{% endif %}" style="height:auto;border-radius:999px" type="button" data-fav="{% url 'catalog:toggle_favorite' product.pk %}"><i class="bi bi-heart"></i> {% translate "Add to favorites" %}</button>
+          {% endif %}
+          {% if builder_slot %}<a class="btn btn-green w-100 mt-2" href="{% url 'builder:page' %}?add={{ product.pk }}&slot={{ builder_slot }}"><i class="bi bi-box"></i> {% translate "Add to the 3D configurator" %}</a>{% endif %}
+        </div>
+        <div class="row g-2 mt-2 small">
+          <div class="col-6"><div class="surface-2 p-3 h-100"><i class="bi bi-shield-check text-green"></i> {% blocktranslate count n=product.warranty_months %}Warranty {{ n }} month{% plural %}Warranty {{ n }} months{% endblocktranslate %}</div></div>
+          <div class="col-6"><div class="surface-2 p-3 h-100"><i class="bi bi-truck text-green"></i> {% translate "Delivery across Tajikistan" %}</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-5">
+    <ul class="nav nav-pills-soft mb-3" role="tablist">
+      <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tSpecs" type="button" role="tab">{% translate "Specifications" %}</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tDesc" type="button" role="tab">{% translate "Description" %}</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#reviews" type="button" role="tab">{% translate "Reviews" %} ({{ product.reviews_count }})</button></li>
+    </ul>
+    <div class="tab-content">
+      <div class="tab-pane fade show active" id="tSpecs" role="tabpanel">
+        <div class="surface p-4"><table class="spec-table"><tbody>
+          <tr><td>{% translate "Manufacturer" %}</td><td>{{ product.brand.name }}{% if product.brand.country %} ({{ product.brand.country }}){% endif %}</td></tr>
+          {% for s in specs %}<tr><td>{{ s.name }}</td><td>{{ s.value }}</td></tr>{% endfor %}
+        </tbody></table></div>
+      </div>
+      <div class="tab-pane fade" id="tDesc" role="tabpanel"><div class="surface p-4 text-2" style="line-height:1.75">{{ product.description|linebreaks }}</div></div>
+      <div class="tab-pane fade" id="reviews" role="tabpanel">
+        <div class="row g-4">
+          <div class="col-lg-7"><div class="surface p-4">
+            {% for r in reviews %}
+            <div class="review"><div class="d-flex gap-3">
+              <div class="avatar">{{ r.user.display_name|slice:":1"|upper }}</div>
+              <div class="flex-fill">
+                <div class="d-flex justify-content-between flex-wrap gap-2"><b>{{ r.user.display_name }}</b><span class="small text-muted-2">{{ r.created_at|date:"d.m.Y" }}</span></div>
+                <div class="rating mb-1">{% for s in r.rating|stars %}<i class="bi {% if s == 'full' %}bi-star-fill{% else %}bi-star{% endif %}"></i>{% endfor %}{% if r.is_verified_purchase %}<span class="badge-soft badge-new ms-2">{% translate "Verified purchase" %}</span>{% endif %}</div>
+                <div class="text-2">{{ r.text|linebreaksbr }}</div>
+              </div>
+            </div></div>
+            {% empty %}<div class="text-muted-2">{% translate "No reviews yet. Be the first!" %}</div>{% endfor %}
+          </div></div>
+          <div class="col-lg-5"><div class="surface p-4">
+            {% if user.is_authenticated %}
+            <h3 class="h6">{% if user_review %}{% translate "Edit your review" %}{% else %}{% translate "Write a review" %}{% endif %}</h3>
+            <form method="post" action="{% url 'catalog:review' product.slug %}">{% csrf_token %}
+              <div class="star-input mb-2">{% for v, l in review_form.fields.rating.choices %}<input type="radio" name="rating" id="star{{ v }}" value="{{ v }}" {% if review_form.rating.value|stringformat:"s" == v|stringformat:"s" %}checked{% endif %} required><label for="star{{ v }}" title="{{ v }}"><i class="bi bi-star-fill"></i></label>{% endfor %}</div>
+              {% include "forms/field.html" with field=review_form.text %}
+              <button class="btn btn-accent" type="submit">{% translate "Publish" %}</button>
+            </form>
+            {% else %}
+            <p class="text-muted-2">{% translate "Sign in to leave a review." %}</p>
+            <a class="btn btn-accent" href="{% url 'account_login' %}?next={{ request.path|urlencode }}">{% translate "Sign in" %}</a>
+            {% endif %}
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {% if related %}
+  <section class="section pb-0">
+    <div class="section-head"><h2>{% translate "Similar products" %}</h2></div>
+    {% include "includes/product_grid.html" with products=related wide=True %}
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

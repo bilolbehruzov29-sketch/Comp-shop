@@ -1,0 +1,28 @@
+{% extends "base.html" %}{% load i18n %}
+{% block main %}
+<div class="container-xl py-4">
+  <div class="row g-4">
+    <div class="col-lg-3">
+      <div class="surface p-3">
+        <div class="d-flex align-items-center gap-3 p-2 mb-2">
+          <div class="avatar" style="width:48px;height:48px;font-size:1.2rem">{{ user.display_name|slice:":1"|upper }}</div>
+          <div class="min-w-0"><div class="fw-semi text-truncate">{{ user.display_name }}</div><div class="small text-muted-2 text-truncate">{{ user.email }}</div></div>
+        </div>
+        <nav class="cabinet-nav" aria-label="{% translate 'Account' %}">
+          <a href="{% url 'accounts:profile' %}" class="{% if section == 'profile' %}active{% endif %}"><i class="bi bi-person"></i>{% translate "My details" %}</a>
+          <a href="{% url 'orders:mine' %}" class="{% if section == 'orders' %}active{% endif %}"><i class="bi bi-box-seam"></i>{% translate "My orders" %}</a>
+          <a href="{% url 'orders:history' %}" class="{% if section == 'history' %}active{% endif %}"><i class="bi bi-clock-history"></i>{% translate "Purchase history" %}</a>
+          <a href="{% url 'builder:mine' %}" class="{% if section == 'builds' %}active{% endif %}"><i class="bi bi-pc-display"></i>{% translate "My PC builds" %}</a>
+          <a href="{% url 'catalog:favorites' %}" class="{% if section == 'favorites' %}active{% endif %}"><i class="bi bi-heart"></i>{% translate "Favorites" %}</a>
+          <a href="{% url 'accounts:addresses' %}" class="{% if section == 'addresses' %}active{% endif %}"><i class="bi bi-geo-alt"></i>{% translate "Delivery addresses" %}</a>
+          <a href="{% url 'notifications:list' %}" class="{% if section == 'notifications' %}active{% endif %}"><i class="bi bi-bell"></i>{% translate "Notifications" %}{% if unread_notifications %}<span class="badge-soft badge-new ms-auto">{{ unread_notifications }}</span>{% endif %}</a>
+          <a href="{% url 'accounts:settings' %}" class="{% if section == 'settings' %}active{% endif %}"><i class="bi bi-gear"></i>{% translate "Settings" %}</a>
+          {% if staff_roles %}<a href="{% url 'dashboard:index' %}"><i class="bi bi-speedometer2"></i>{% translate "Admin panel" %}</a>{% endif %}
+          <form method="post" action="{% url 'account_logout' %}">{% csrf_token %}<button class="btn w-100 justify-content-start text-red px-3" type="submit" style="border-radius:12px"><i class="bi bi-box-arrow-right"></i>{% translate "Sign out" %}</button></form>
+        </nav>
+      </div>
+    </div>
+    <div class="col-lg-9">{% block cabinet %}{% endblock %}</div>
+  </div>
+</div>
+{% endblock %}

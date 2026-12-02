@@ -1,0 +1,10 @@
+{% extends "cabinet/base.html" %}{% load i18n %}
+{% block title %}{% translate "Favorites" %}{% endblock %}
+{% block cabinet %}
+<h1 class="h3 mb-3">{% translate "Favorites" %}</h1>
+{% if products %}
+<div class="row g-3 row-cols-2 row-cols-md-3">{% for p in products %}<div class="col" data-remove-on-unfav>{% include "includes/product_card.html" %}</div>{% endfor %}</div>
+{% else %}
+<div class="surface empty-state"><div class="ico"><i class="bi bi-heart"></i></div><h2 class="h5">{% translate "Your favorites list is empty" %}</h2><p class="text-muted-2">{% translate "Tap the heart on a product card to save it here." %}</p><a class="btn btn-accent" href="{% url 'catalog:index' %}">{% translate "Go to catalog" %}</a></div>
+{% endif %}
+{% endblock %}
